@@ -1,1 +1,1 @@
-Welcome to the Hackflight wiki!
+Welcome to the Hackflight wiki! Although the Hackflight firmware is platform-independent, our focus has shifted to the Arduino-compatible STM32L4 Ladybug Flight Controller.  So getting up and flying with this controller will be the focus here.
