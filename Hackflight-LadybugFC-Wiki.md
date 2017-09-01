@@ -9,7 +9,7 @@ Once you've installed the Arduino IDE, launch it and do the following:
 
  1. Go into <b>File/Preferences</b>
  2. Add ```https://github.com/simondlevy/arduino-STM32L4/blob/master/package_STM32L4_boards_index.json``` as an "Additional Board Manager URL"
- 3. Open the Boards Manager from the Tools -> Board menu and install "STM32L4 Boards by Tlera Corp"
+ 3. Open the Boards Manager from the <b>Tools/Board</b> menu and install "STM32L4 Boards by Tlera Corp"
 
 ## Arduino libraries
 
