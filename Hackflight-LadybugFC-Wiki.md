@@ -8,7 +8,7 @@ If you haven't already installed the latest version of the [Arduino IDE](https:/
 Once you've installed the Arduino IDE, launch it and do the following:
 
  1. Go into <b>File/Preferences</b>
- 2. Add ```https://github.com/grumpyoldpizza/arduino-STM32L4/blob/master/package_STM32L4_boards_index.json``` as an "Additional Board Manager URL"
+ 2. Add ```https://grumpyoldpizza.github.io/arduino-STM32L4/package_STM32L4_boards_index.json``` as an "Additional Board Manager URL"
  3. Open the Boards Manager from the <b>Tools/Board</b> menu and install "STM32L4 Boards by Tlera Corp"
 
 ## Arduino libraries
