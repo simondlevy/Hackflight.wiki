@@ -10,8 +10,6 @@ Once you've installed the Arduino IDE, launch it and do the following:
  1. Go into File/Preferences
  2. Add ```https://grumpyoldpizza.github.io/arduino-STM32L4/package_STM32L4_boards_index.json``` as an "Additional Board Manager URL"
  3. Open the Boards Manager from the Tools -> Board menu and install "STM32L4 Boards by Tlera Corp"
- 4. Select your STM32L4 board from the Tools -> Board menu
-
 
 In addition to the firmware in the <b>include</b> directory of this repository, you'll need a couple of Arduino libraries.  As usual, these be cloned into your Arduino libraries folder; typically, <b>Documents/Arduino/libraries</b>.
 
