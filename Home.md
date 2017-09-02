@@ -34,6 +34,8 @@ containing <b>cores</b>, <b>drivers</b>, <b>libraries</b>, etc. (At the time we'
 
 <img src="images/blinky.png" width=500>
 
+<p>
+
 Of course, no Arduino setup can be complete until you test your board with the beloved
 Blink sketch! Launch the Arduino IDE, under <b>Tools/Board</b> choose 
 <b>Ladybug-L432KC</b>, and under <b>Tools/Port</b> select the serial port on which your
