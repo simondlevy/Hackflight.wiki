@@ -9,8 +9,8 @@ Once you've installed the Arduino IDE, you'll need to install the [arduino-STM32
 
 Drilling down from that folder, you'll see <b>packages/grumpyoldpizza/hardware/stm32l4/\<VERSION\></b>, containing <b>cores</b>, <b>drivers</b>, <b>libraries</b>, etc. (At the time I'm writing this, \<VERSION\> is 0.0.26). For the final stage in this Arduino setup step, you're going to replace the contents of this folder with a special version of the arduino-STM32L4 support library that Thomas wrote to support the Ladybug Flight Controller.  Clone that replacement version from [this repository](https://github.com/simondlevy/arduino-STM32L4) and copy/paste the entire contents into the \<VERSION\> folder.  
 
-## Arduino libraries
+## EM7180 SENtral Sensor Hub library
 
-Next you'll need a couple of Arduino libraries.  As usual, these should be cloned into your Arduino libraries folder; typically, <b>Documents/Arduino/libraries</b>.
+As usual, these should be 
 
-First, clone our [library](https://github.com/simondlevy/EM7180) for the EM7180 SENtral Sensor Fusion Solution chip that's onboard the LadybugFC.  This EM7180 on your LadybugFC has already been flashed with its own firmware for fusing the the accelerometer, gyrometer, and magnetometer into a set of [quaternion](http://www.chrobotics.com/library/understanding-quaternions) readings from which the vehicle's orientation (roll, pitch, yaw) will be [computed](https://github.com/simondlevy/Hackflight/blob/master/ladybug/hackflight/ladybug.hpp#L169-L184) by the Ladybug firmware. 
+The EM7180 SENtral Sensor Hub on your LadybugFC SENtral Sension Fusion has already been flashed with its own firmware for fusing the the accelerometer, gyrometer, and magnetometer into a set of [quaternion](http://www.chrobotics.com/library/understanding-quaternions) readings from which the vehicle's orientation (roll, pitch, yaw) will be [computed](https://github.com/simondlevy/Hackflight/blob/master/ladybug/hackflight/ladybug.hpp#L169-L184) by the LadybugFC firmware. To get the EM7180 to talk to your LadybugFC (or other Arduino-compatible board), we've provided a [library](https://github.com/simondlevy/EM7180) that you can clone cloned into your Arduino libraries folder (typically, <b>Documents/Arduino/libraries</b>).
