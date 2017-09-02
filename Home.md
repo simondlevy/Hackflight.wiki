@@ -1,3 +1,5 @@
+<img src="blinky.png">
+
 Welcome to the Hackflight wiki! Although the Hackflight firmware is
 hardware-independent, our focus has shifted to the Arduino-compatible,
 STM32L4-based
