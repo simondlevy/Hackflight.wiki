@@ -8,7 +8,7 @@ asterisk (*).
 
 ## Arduino setup
 
-<img src="images/blinky.png" width=500>
+<img src="images/screenshot.png" width=500>
 
 <p>
 
@@ -31,6 +31,8 @@ Drilling down from that folder, you'll see
 containing <b>cores</b>, <b>drivers</b>, <b>libraries</b>, etc. (At the time we're writing this, \<VERSION\> is 0.0.26). For the final stage in this Arduino setup step, you're going to replace the contents of this folder with a special version of the arduino-STM32L4 support library that Thomas wrote to support the Ladybug Flight Controller.  Clone that replacement version from [this repository](https://github.com/simondlevy/arduino-STM32L4) and copy/paste the entire contents into the \<VERSION\> folder.  
 
 ## Blinky
+
+<img src="images/blinky.png" width=500>
 
 Of course, no Arduino setup can be complete until you test your board with the beloved
 Blink sketch! Launch the Arduino IDE, under <b>Tools/Board</b> choose 
