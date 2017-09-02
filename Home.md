@@ -1,4 +1,4 @@
-<img src="images/blinky.png">
+<img src="images/blinky.png" width=500>
 
 Welcome to the Hackflight wiki! Although the Hackflight firmware is
 hardware-independent, our focus has shifted to the Arduino-compatible,
