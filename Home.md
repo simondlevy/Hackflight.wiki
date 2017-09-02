@@ -14,7 +14,7 @@ asterisk (*).
 
 If you haven't already installed the latest version of the [Arduino
 IDE](https://www.arduino.cc/en/Main/Software), you should do that now.  Please
-consider donating to the Arduino Foundation as part of the download.
+consider donating to the Arduino Foundation as part of the download!
 
 Once you've installed the Arduino IDE, you'll need to install the
 [arduino-STM32L4](https://github.com/GrumpyOldPizza/arduino-STM32L4) support
