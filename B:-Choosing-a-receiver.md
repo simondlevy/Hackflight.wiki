@@ -1,5 +1,4 @@
-<img src="images/lemonrx.png">
-<img src="images/frskyrx.png" width=300>
+<img src="images/receivers.png">
 
 Through its [Board](https://github.com/simondlevy/Hackflight/blob/master/include/board.hpp) abstraction mechanism, Hackflight allows you to use different kinds of R/C receivers (and potentially other kinds of wireless controllers).  Currently, we are supporting the protocols used in the two most popular micro-copter receivers, for which you show now clone the appropriate repository into your Arduino libraries folder:
 
