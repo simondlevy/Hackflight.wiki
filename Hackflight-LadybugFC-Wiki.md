@@ -11,6 +11,4 @@ Drilling down from that folder, you'll see <b>packages/grumpyoldpizza/hardware/s
 
 ## EM7180 SENtral Sensor Hub library
 
-As usual, these should be 
-
 The EM7180 SENtral Sensor Hub on your LadybugFC SENtral Sension Fusion has already been flashed with its own firmware for fusing the the accelerometer, gyrometer, and magnetometer into a set of [quaternion](http://www.chrobotics.com/library/understanding-quaternions) readings from which the vehicle's orientation (roll, pitch, yaw) will be [computed](https://github.com/simondlevy/Hackflight/blob/master/ladybug/hackflight/ladybug.hpp#L169-L184) by the LadybugFC firmware. To get the EM7180 to talk to your LadybugFC (or other Arduino-compatible board), we've provided a [library](https://github.com/simondlevy/EM7180) that you can clone cloned into your Arduino libraries folder (typically, <b>Documents/Arduino/libraries</b>).
