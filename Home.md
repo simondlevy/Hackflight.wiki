@@ -1,5 +1,3 @@
-<img src="images/blinky.png" width=500>
-
 Welcome to the Hackflight wiki! Although the Hackflight firmware is
 hardware-independent, our focus has shifted to the Arduino-compatible,
 STM32L4-based
@@ -9,6 +7,8 @@ here.  Steps that are optional but highly recommended are indicated with an
 asterisk (*).
 
 ## Arduino setup
+
+<img src="images/blinky.png" width=500>
 
 If you haven't already installed the latest version of the [Arduino
 IDE](https://www.arduino.cc/en/Main/Software), you should do that now.  Please
