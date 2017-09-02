@@ -5,7 +5,7 @@ Welcome to the Hackflight wiki! Although the Hackflight firmware is platform-ind
 
 If you haven't already installed the latest version of the [Arduino IDE](https://www.arduino.cc/en/Main/Software), you should do that now.  Please consider donating to the Arduino Foundation as part of the download.
 
-Once you've installed the Arduino IDE, you'll need to install the [arduino-STM32L4](https://github.com/GrumpyOldPizza/arduino-STM32L4) support library from Thomas "GrumpyOldPizza" Roell, following the instructions in his README.  This will put a bunch of new files in your <b>Arduino15</b> folder (on my Windows 10 computer it's in <b>C:\Users\<USERNAME>\AppData\Local\Arduino15<b>, and on my Linux computer its in <b>~/.arduino15</b>).  Drilling down from that folder, you'll see <b>packages/grumpyoldpizza/hardware/stm32l4/0.0.26<b>. 
+Once you've installed the Arduino IDE, you'll need to install the [arduino-STM32L4](https://github.com/GrumpyOldPizza/arduino-STM32L4) support library from Thomas "GrumpyOldPizza" Roell, following the instructions in his README.  This will put a bunch of new files in your <b>Arduino15</b> folder (on my Windows 10 computer it's in <b>C:\Users\<USERNAME>\AppData\Local\Arduino15</b>, and on my Linux computer its in <b>~/.arduino15</b>).  Drilling down from that folder, you'll see <b>packages/grumpyoldpizza/hardware/stm32l4/0.0.26<b>. 
 
 ## Arduino libraries
 
