@@ -38,4 +38,5 @@ that it reads
 ```int led = A1;```
 
 Flash the Blink sketch, and the little Blue LED on the LadybugFC should start blinking on and
-off.
+off.  If you can't flash the sketch (countdown 10 9 .. 1 FAIL), disconnect the LadybugFC,
+reconnect it while holding down the Boot button (labeled <b>BTN</b>), and try again.
