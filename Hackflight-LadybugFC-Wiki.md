@@ -5,11 +5,9 @@ Welcome to the Hackflight wiki! Although the Hackflight firmware is platform-ind
 
 If you haven't already installed the latest version of the [Arduino IDE](https://www.arduino.cc/en/Main/Software), you should do that now.  Please consider donating to the Arduino Foundation as part of the download.
 
-Once you've installed the Arduino IDE, launch it and do the following:
+Once you've installed the Arduino IDE, you'll need to install the [arduino-STM32L4](https://github.com/GrumpyOldPizza/arduino-STM32L4) support library from Thomas "GrumpyOldPizza" Roell, following the instructions in his README.  
 
- 1. Go into <b>File/Preferences</b>
- 2. Add ```https://grumpyoldpizza.github.io/arduino-STM32L4/package_STM32L4_boards_index.json``` as an "Additional Board Manager URL"
- 3. Open the Boards Manager from the <b>Tools/Board</b> menu and install "STM32L4 Boards by Tlera Corp"
+After you've done that, 
 
 ## Arduino libraries
 
