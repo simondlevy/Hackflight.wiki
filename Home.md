@@ -10,6 +10,8 @@ asterisk (*).
 
 <img src="images/blinky.png" width=500>
 
+<p>
+
 If you haven't already installed the latest version of the [Arduino
 IDE](https://www.arduino.cc/en/Main/Software), you should do that now.  Please
 consider donating to the Arduino Foundation as part of the download.
