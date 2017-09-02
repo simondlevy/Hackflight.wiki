@@ -1,7 +1,5 @@
 <img src="images/em7180.png">
 
-<p>
-
 The EM7180 SENtral Sensor Hub onboard your LadybugFC has already been flashed
 with its own firmware for fusing the the accelerometer, gyrometer, and
 magnetometer into a set of
