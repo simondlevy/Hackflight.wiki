@@ -1,1 +1,8 @@
-Through its [Board](https://github.com/simondlevy/Hackflight/blob/master/include/board.hpp) abstraction mechanism, Hackflight allows you to use different kinds of R/C receivers (and potentially other kinds of wireless controllers).  Currently, we are supporting the receiver protocols used in the two most popular micro-copter receivers: (1) the DSMX serial receiver protocol used in the [Lemon RX DSMX Satellite Receiver](https://www.amazon.com/gp/product/B00SUM3H6O/ref=oh_aui_search_detailpage?ie=UTF8&psc=1); and (2) the (C)PPM protocol used in the FrSky-compatible [MicroFrX receiver](https://www.getfpv.com/microfrx-receiver-8-ch-ppm-receiver-for-frsky-accst.html).
+Through its [Board](https://github.com/simondlevy/Hackflight/blob/master/include/board.hpp) abstraction mechanism, Hackflight allows you to use different kinds of R/C receivers (and potentially other kinds of wireless controllers).  Currently, we are supporting the protocols used in the two most popular micro-copter receivers, for which you show now clone the appropriate repository into your Arduino libraries folder:
+
+1. DSMX serial receiver protocol used in the [Lemon RX DSMX Satellite Receiver](https://www.amazon.com/gp/product/B00SUM3H6O/ref=oh_aui_search_detailpage?ie=UTF8&psc=1): 
+use [SpektrumDSM](https://github.com/simondlevy/SpektrumDSM)
+
+2. (C)PPM protocol used in the FrSky-compatible [MicroFrX receiver](https://www.getfpv.com/microfrx-receiver-8-ch-ppm-receiver-for-frsky-accst.html): use [BreezyCPPM](https://github.com/simondlevy/BreezyCPPM)
+
+Later in this wiki we will show you how to wire up one of these receivers to your LadybugFC.  The point of cloning the repository first is to enable you to flash the Hackflight firmware, in the next step.
