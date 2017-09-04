@@ -15,7 +15,21 @@ battery connector and the receiver.
 
 Here's a photo of the board with all four motor connectors attached.  (The different coloring of
 the connectors on opposite sides is meaningless; those are just the connectors that I pulled out
-of the bag.)  Note that for the proper polarity, <b>the holes on the connectors face in<b>:
+of the bag.)  Note that for the proper polarity, <b>the holes on the connectors face in</b>:
 
 <img src="images/allfourmolex.png">
+
+Getting the connectors to stick to the board while you're soldering them can be frustrating, but
+I've found that daubing a tiny amount of cyanoacrylate adhesive ("Crazy Glue")
+on the bottom edge of the connector will keep them in place long enough for you
+to solder them.  To avoid smearing the adhesive on the electrical contacts, you can squeeze a
+drop of it onto a piece of paper, then use a thumb tack or pin to daub a tiny bit of adhesive onto
+the connector bottom (hat tip to [Steve
+Goryl](https://www.youtube.com/watch?v=HUGfP-KM3SQ) for suggesting this clever trick).
+
+<img src="images/allfourmolex.png">
+
+
+
+
 
