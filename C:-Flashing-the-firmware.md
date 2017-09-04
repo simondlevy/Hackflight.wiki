@@ -10,6 +10,8 @@ its startup sequence.
 
 ## Hackflight GCS*
 
+<img src="images/gcs.png">
+
 Although Hackflight was designed to be programmable entirely with Arduino, it
 is useful to get some visual feedback on things like vehicle orientation and RC
 receiver PWM values.  Consistent with our minimalist approach, we've provided a
