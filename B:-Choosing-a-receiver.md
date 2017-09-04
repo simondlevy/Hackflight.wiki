@@ -25,3 +25,12 @@ in the <b>hackflight.ino</b> main firmware sketch, to make sure that the
 <b>#include</b> for the type of receiver that you <i>are</i> using is uncommented. Doing this will
 cause the appropriate Arduino library to be included in your firmware.
 
+## What about PWM receivers?
+
+Although we have an Arduino [library](https://github.com/simondlevy/RXInterrupt)
+for working with PWM (one-wire-per-channel) receivers like the FrSky
+[VD5M](https://hobbyking.com/en_us/frsky-vd5m-2-4ghz-5ch-micro-receiver-telemetry-capable.html),
+we do not recommend using this kind of a receiver with the LadybugFC. We designed
+the LadybugFC with a special connector for single-wire receivers like the Lemon RX and MicroFrX.
+This design keeps the wiring clean, reduces weight, and saves the other pins for use with sensors.
+
