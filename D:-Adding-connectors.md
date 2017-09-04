@@ -1,3 +1,9 @@
+Now it's time to solder on the connectors you'll need to power the board, run the motors,
+and get the signal from the R/C receiver.  For a tiny board like this, we suggest using
+[.015" solder](https://www.amazon.com/gp/product/B005T8NL22/ref=oh_aui_search_detailpage?ie=UTF8&psc=1)
+and a [pencil-tip](https://www.amazon.com/gp/product/B0002BSP4K/ref=oh_aui_search_detailpage?ie=UTF8&psc=1)
+on your iron, to avoid the blobbing you can get with  thicker solder or a screwdriver tip.
+
 ## Motor connectors  *
 
 I you prefer to solder your motor wires directly to the flight controller, you can skip this step; 
