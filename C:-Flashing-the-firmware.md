@@ -10,7 +10,7 @@ its startup sequence.
 
 ## Hackflight GCS*
 
-<img src="images/gcs.png">
+<img src="images/gcs2.png">
 
 Although Hackflight was designed to be programmable entirely with Arduino, it
 is useful to get some visual feedback on things like vehicle orientation and RC
