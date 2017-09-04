@@ -27,7 +27,7 @@ drop of it onto a piece of paper, then use a thumb tack or pin to daub a tiny bi
 the connector bottom (hat tip to [Steve
 Goryl](https://www.youtube.com/watch?v=HUGfP-KM3SQ) for suggesting this clever trick).
 
-<img src="images/allfourmolex.png">
+<img src="images/crazyglue.png">
 
 
 
