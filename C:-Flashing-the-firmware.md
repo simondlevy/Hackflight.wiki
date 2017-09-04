@@ -1,12 +1,12 @@
 In keeping with our hardware-independent approach, we've put the core
 Hackflight firmware in its own folder, 
-[<b>include</b>](https://github.com/simondlevy/Hackflight/tree/master/include).  
-Since Arduino requires
-all firmware for a sketch to be in the same folder, you should copy the
-contents of the <b>include</b> folder into the <b>ladybug/hackflight</b>
-folder.  Then, using the Arduino IDE, open the <b>hackflight.ino</b> sketch and
-flash it onto your LadybugFC.  If everything's working, the blue LED on the
-board will flash rapidly for a moment, indicating its startup sequence. 
+[<b>include</b>](https://github.com/simondlevy/Hackflight/tree/master/include).  Since 
+Arduino requires all firmware for a sketch to be in the same folder, you should
+copy the contents of the <b>include</b> folder into the
+<b>ladybug/hackflight</b> folder.  Then, using the Arduino IDE, open the
+<b>hackflight.ino</b> sketch and flash it onto your LadybugFC.  If everything's
+working, the blue LED on the board will flash rapidly for a moment, indicating
+its startup sequence. 
 
 ## Hackflight GCS*
 
