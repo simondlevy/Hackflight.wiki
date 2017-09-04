@@ -17,7 +17,7 @@ receiver](https://www.getfpv.com/microfrx-receiver-8-ch-ppm-receiver-for-frsky-a
 use [BreezyCPPM](https://github.com/simondlevy/BreezyCPPM)
 
 Later in this wiki we will show you how to wire up one of these receivers to your LadybugFC.  
-The point of cloning the repository first is to enable you to flash the Hackflight firmware, in the next step.
+The point of cloning the repository now is to enable you to flash the Hackflight firmware, in the next step.
 Before flashing the firmware, you should examine the 
 [lines](https://github.com/simondlevy/Hackflight/blob/master/ladybug/hackflight/hackflight.ino#L25-L27)
 in the <b>hackflight.ino</b> main firmware sketch, to make sure that the
