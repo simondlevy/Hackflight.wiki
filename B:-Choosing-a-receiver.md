@@ -12,7 +12,7 @@ Arduino libraries folder:
 Receiver](https://www.amazon.com/gp/product/B00SUM3H6O/ref=oh_aui_search_detailpage?ie=UTF8&psc=1):
 use [SpektrumDSM](https://github.com/simondlevy/SpektrumDSM)
 
-2. (C)PPM protocol used in the FrSky-compatible [MicroFrX
+2. CPPM protocol used in the FrSky-compatible [MicroFrX
 receiver](https://www.getfpv.com/microfrx-receiver-8-ch-ppm-receiver-for-frsky-accst.html):
 use [BreezyCPPM](https://github.com/simondlevy/BreezyCPPM)
 
@@ -22,5 +22,6 @@ Before flashing the firmware, you should examine the
 [lines](https://github.com/simondlevy/Hackflight/blob/master/ladybug/hackflight/hackflight.ino#L25-L27)
 in the <b>hackflight.ino</b> main firmware sketch, to make sure that the
 <b>#include</b> for the type of receiver that you are <i>not</i> using is commented out, and the
-<b>#include</b> for the type of receiver that you <i>are</i> using is uncommented.
+<b>#include</b> for the type of receiver that you <i>are</i> using is uncommented. Doing this will
+cause the appropriate Arduino library to be included in your firmware.
 
