@@ -16,8 +16,8 @@ receiver PWM values.  Consistent with our minimalist approach, we've provided a
 simple, Python-based "Ground Control Station" (GCS) do support this.  To use
 this program you'll need to install MSPPG, a parser generator for the Multiwii
 Serial Protocol (MSP) messages used by the Hackflight firmware.  After cloning
-the Hackflight [repository](https://github.com/simondlevy/Hackflight), follow
-this [README](https://github.com/simondlevy/Hackflight/tree/master/parser) to
+the Hackflight repository, follow this
+[README](https://github.com/simondlevy/Hackflight/tree/master/parser) to
 install MSPPG on your computer.  Then use your favorite Python IDE (we prefer
 IDLE, which comes bundled with Python) to open and run the <b>hackflight.py</b>
 script in <b>gcs/python</b>.  Choose the port on which you're connected to your
