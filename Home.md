@@ -3,8 +3,10 @@ hardware-independent, our focus has shifted to the Arduino-compatible,
 STM32L4-based
 [Ladybug](http://diydrones.com/profiles/blogs/flight-of-the-ladybug) Flight
 Controller.  So getting up and flying with this controller will be the focus
-here.  Steps that are optional but highly recommended are indicated with an
-asterisk (*).
+here.  We suggest reading through the entire wiki before proceeding further.
+This will allow you to see what kinds of skills are required (soldering, Arduino)
+and what kinds of additional hardware you will need.  Steps that are optional
+but highly recommended are indicated with an asterisk (*).
 
 ## Arduino setup
 
