@@ -20,7 +20,7 @@ the Hackflight [repository](https://github.com/simondlevy/Hackflight), follow
 this [README](https://github.com/simondlevy/Hackflight/tree/master/parser) to
 install MSPPG on your computer.  Then use your favorite Python IDE (we prefer
 IDLE, which comes bundled with Python) to open and run the <b>hackflight.py</b>
-script in <b>gcs/python<b>.  Choose the port on which you're connected to your
+script in <b>gcs/python</b>.  Choose the port on which you're connected to your
 LadybugFC, click <b>Connect</b>, and you should be able to manipulate the board
 and see the orientation of your hypothetical quadcopter.
 
