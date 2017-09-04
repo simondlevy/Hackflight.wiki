@@ -19,6 +19,8 @@ of the bag.)  Note that for the proper polarity, <b>the holes on the connectors 
 
 <img src="images/allfourmolex.png">
 
+<p>
+
 Getting the connectors to stick to the board while you're soldering them can be frustrating, but
 I've found that daubing a tiny amount of cyanoacrylate adhesive ("Crazy Glue")
 on the bottom edge of the connector will keep them in place long enough for you
@@ -28,6 +30,15 @@ the connector bottom (hat tip to [Steve
 Goryl](https://www.youtube.com/watch?v=HUGfP-KM3SQ) for suggesting this clever trick).
 
 <img src="images/crazyglue.png">
+
+<p>
+
+To hold the board in place while you solder the connectors, you can use a 
+[Helping Hand](https://www.amazon.com/SE-MZ101B-Helping-Magnifying-Glass/dp/B000RB38X8/ref=sr_1_3?ie=UTF8&qid=1504559137&sr=8-3&keywords=helping+hands), but make sure to cushion the clip with some heat-shrink tubing, 
+and make sure it isn't gripping the delicate MOSFETs on the bottom side of the board:
+
+
+
 
 
 
