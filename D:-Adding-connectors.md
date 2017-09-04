@@ -15,7 +15,7 @@ battery connector and the receiver.
 
 Here's a photo of the board with all four motor connectors attached.  (The different coloring of
 the connectors on opposite sides is meaningless; those are just the connectors that I pulled out
-of the bag.)  Note that for the proper polarity, <b>the holes face in<b>:
+of the bag.)  Note that for the proper polarity, <b>the holes on the connectors face in<b>:
 
 <img src="images/allfourmolex.png">
 
