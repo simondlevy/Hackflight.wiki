@@ -12,3 +12,10 @@ however, we've found that using tiny
 makes it easier to swap out motors.  If you're going to use these connectors, you'll want to attach
 them now, because it will be more difficult to solder them to the board once you've attached the
 battery connector and the receiver.
+
+Here's a photo of the board with all four motor connectors attached.  (The different coloring of
+the connectors on opposite sides is meaningless; those are just the connectors that I pulled out
+of the bag.)  Note that for the proper polarity, <b>the holes face in<b>:
+
+<img src="images/allfourmolex.png">
+
