@@ -6,7 +6,7 @@ on your iron, to avoid the blobbing you can get with  thicker solder or a screwd
 
 ## Motor connectors  *
 
-I you prefer to solder your motor wires directly to the flight controller, you can skip this step; 
+If you prefer to solder your motor wires directly to the flight controller, you can skip this step; 
 however, we've found that using tiny 
 [Molex connectors](https://www.digikey.com/product-detail/en/molex-llc/0530470210/WM1731-ND/242853)
 makes it easier to swap out motors.  If you're going to use these connectors, you'll want to attach
@@ -37,4 +37,10 @@ To hold the board in place while you solder the connectors, you can use a
 [Helping Hand](https://www.amazon.com/SE-MZ101B-Helping-Magnifying-Glass/dp/B000RB38X8/ref=sr_1_3?ie=UTF8&qid=1504559137&sr=8-3&keywords=helping+hands), but make sure to cushion the clip with some 
 [heat-shrink tubing](https://www.amazon.com/gp/product/B00Q7V49RQ/ref=oh_aui_search_detailpage?ie=UTF8&psc=1),
 and make sure it isn't gripping the delicate MOSFETs on the bottom side of the board:
+
+<img src="images/helping-hand.png">
+
+<p>
+
+This image above shows one of the four connectors soldered onto the LadybugFC.
 
