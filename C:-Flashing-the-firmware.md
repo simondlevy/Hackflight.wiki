@@ -1,3 +1,5 @@
+<img src="images/firmware-flashing.png">
+
 In keeping with our hardware-independent approach, we've put the core
 Hackflight firmware in its own folder, 
 [<b>include</b>](https://github.com/simondlevy/Hackflight/tree/master/include).  Since 
