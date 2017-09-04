@@ -42,5 +42,15 @@ and make sure it isn't gripping the delicate MOSFETs on the bottom side of the b
 
 <p>
 
-This image above shows one of the four connectors soldered onto the LadybugFC.
+This image above shows one of the four connectors soldered onto the LadybugFC.  Note the clean separation
+between the two solder joints on the connector.  Even if you're careful, it's possible accidentally to solder
+a "bridge" between the two connector pins, causing a dangerous short-circuit:
+
+<img src="images/solder-bridge.png">
+
+<p>
+
+If this happens, you can usually remove the bridge by gently swiping the soldering tip between the bridged
+connectors.  For a really big, blobby bridge you may be better off using a 
+[solder sucker](https://www.amazon.com/gp/product/B003FHYL7I/ref=oh_aui_search_detailpage?ie=UTF8&psc=1) to remove all the solder and trying again.
 
