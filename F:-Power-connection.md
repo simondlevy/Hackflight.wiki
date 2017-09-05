@@ -21,3 +21,4 @@ of the wires soldered:
 
 <p>
 
+As with the receiver wires, you should strip off the protruding segment on the bottom after soldering.
