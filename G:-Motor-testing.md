@@ -28,3 +28,12 @@ red/blue wires, and motors 2 (right front) and 3 (left rear) are
 counter-clockwise, with black/white wires. For greater clarity, we've also
 removed the receiver from its cable.
 
+Once you've got your vehicle set up like this with the Ladybug powered by the
+battery and talking to your computer over USB, you can use
+Hackflight GCS to test the motors.  After clicking <b>Connect</b>, click the <b>Motors</b> 
+button.  Click the little checkbox to confirm that you've (wait for it ...) <b>REMOVED
+THE PROPELLER</b>), and you'll see an image like this:
+
+<img src="image/gcs-motors.png">
+
+<p>
