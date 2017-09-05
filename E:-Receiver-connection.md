@@ -41,5 +41,11 @@ solder:
 
 <img src="images/rxsoldering.png"> 
 
-<p>
+## CPPM
+
+Many modern CPPM receivers have a bind button you can hold down during power-up.  The FrSky Micro RX has a pair
+of pads on which you deliberately solder a bridge to put the receiver in bind mode:
+
+<img src="images/frskybind.png"> 
+
 
