@@ -14,8 +14,8 @@ For a DSMX receiver like the [Lemon RX DSMX Satellite
 Receiver](https://www.amazon.com/gp/product/B00SUM3H6O/ref=oh_aui_search_detailpage?ie=UTF8&psc=1),
 you will first need to bind the satellite receiver to your transmitter.  Here you have three choices:
 
-* Use a five-volt Arduino (Uno, Mega) and the [BindSpektrum]
-(https://github.com/simondlevy/SpektrumDSM/tree/master/examples/BindSpektrum) 
+* Use a five-volt Arduino (Uno, Mega) and the 
+[BindSpektrum](https://github.com/simondlevy/SpektrumDSM/tree/master/examples/BindSpektrum) 
 sketch from the example in our SpektrumDSM library.
 * Use the main receiver, as shown in [this video]().
 * Use Cleanflight with an ordinary flight controller, as shown in 
