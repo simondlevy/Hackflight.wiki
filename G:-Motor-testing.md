@@ -5,3 +5,9 @@ and props you use with LadybugFC are unlikely to cause the kind of serious injur
 ignoring this rule on a larger vehicle, testing with props on can still create problems, as they
 fly off into your face or snag delicate wires.  So if you're trying out your LadybugFC on an already-assembled
 vehicle, <i>remove the #$%@ propellers now!</i>
+
+Although you can use the LadybugFC with any brushed-motor quadcopter, we're going to use a 
+[modified version](https://www.thingiverse.com/thing:2519301)
+of the classic 3D Fly frame from Hovership, Inc.  We added a little block in center to allow you to mount the
+LadybugFC (or other micro FC) easily, with double-sided 
+[VHB tape](https://www.amazon.com/gp/product/B00XIMFZVQ/ref=oh_aui_search_detailpage?ie=UTF8&psc=1).  
