@@ -16,7 +16,7 @@ you will first need to bind the satellite receiver to your transmitter.  Here yo
 
 * Use a five-volt Arduino (Uno, Mega) and the 
 [BindSpektrum](https://github.com/simondlevy/SpektrumDSM/tree/master/examples/BindSpektrum) 
-sketch from the example in our SpektrumDSM library.
+sketch from the examples in our SpektrumDSM library.
 * Use the main receiver, as shown in [this video](https://www.youtube.com/watch?v=28o6O9QUiAI).
 * Use Cleanflight with an ordinary flight controller, as shown in 
 [this video](https://www.youtube.com/watch?v=JPOvgha9b4w).
