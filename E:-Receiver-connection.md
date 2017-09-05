@@ -24,5 +24,13 @@ sketch from the examples in our SpektrumDSM library.
 Once you've bound your receiver to your transmitter, you can wire the receiver to the LadybugRC. 
 Although you could use the cable that comes with the receiver, we prefer these awesome little 
 [cables](https://micro-motor-warehouse.com/collections/flight-controllers/products/alien-receiver-cable),
-whose color coding helps you avoding connecting the cable to the wrong pins.
+whose color coding helps you avoiding connecting the cable to the wrong pins.
 
+Snip off the plastic connector on one end of the cable (it doesn't matter which end), and pinch off
+3-4mm of insulation from the ends of the wires.  Twist the strands on each wire as tight as you can, and
+[tin](https://www.thespruce.com/tinning-stranded-electrical-wires-1152893) each one carefully, making sure
+not to add so much solder that the wire won't pass through the hole:
+
+<img src="images/rxwires.png"> 
+
+<p>
