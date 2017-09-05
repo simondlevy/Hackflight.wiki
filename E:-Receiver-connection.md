@@ -34,3 +34,12 @@ not to add so much solder that the wire won't pass through the hole:
 <img src="images/rxwires.png"> 
 
 <p>
+
+Now you can pass the wires through the holes in the board top-to-bottom, turn the board over, and solder
+them to the pads.  You can use the tip of a needle-nose pliers to keep the board in place while you
+solder:
+
+<img src="images/rxsoldering.png"> 
+
+<p>
+
