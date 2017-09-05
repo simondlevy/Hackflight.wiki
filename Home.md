@@ -39,7 +39,7 @@ containing <b>cores</b>, <b>drivers</b>, <b>libraries</b>, etc. (At the time we'
 <p>
 
 Of course, no Arduino setup can be complete until you test your board with the beloved
-Blink sketch! Launch the Arduino IDE, under <b>Tools/Board</b> choose 
+Blink sketch! Launch the Arduino IDE; then under <b>Tools/Board</b> choose 
 <b>Ladybug-L432KC</b>, and under <b>Tools/Port</b> select the serial port on which your
 LadybugFC is connected.  Under <b>File/Examples/01. Basics</b> chose <b>Blink</b>.  Save
 a copy of this sketch in a temporary location (like your Desktop), and modify line 13 so
