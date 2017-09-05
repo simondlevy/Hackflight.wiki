@@ -37,3 +37,8 @@ THE PROPELLERS</b>, and you'll see an image like this:
 <img src="images/gcs-motors.png">
 
 <p>
+
+Now you can click on the location of each motor and use the slider to run the motor from 0% through
+100% of its speed range (though there's probably no reason to go above 50%).  By placing your thumb
+on the motor shaft as it is spinning, you can ensure that the motor is spinning in the correct direction
+described above.
