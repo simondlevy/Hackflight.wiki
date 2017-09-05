@@ -57,8 +57,8 @@ exposed braid, and solder the tinned ends to the receiver:
 
 <p>
 
-Then you can strip, tin, and solder the other end of the wires to the receiver as in the image 
-[above](https://raw.githubusercontent.com/wiki/simondlevy/Hackflight/images/rxsoldering.png).
+Then you can strip, tin, and solder the other end of the wires to the receiver as in the image for the
+DSMX receiver [above](https://raw.githubusercontent.com/wiki/simondlevy/Hackflight/images/rxsoldering.png).
 
 To bind the receiver to your Taranis transmitter, plug the LadybugFC into a powered USB cable,
 turn on the the Taranis, and follow the bind procedure shown in this 
