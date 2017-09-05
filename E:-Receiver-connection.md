@@ -21,7 +21,7 @@ sketch from the examples in our SpektrumDSM library.
 * Use Cleanflight with an ordinary flight controller, as shown in 
 [this video](https://www.youtube.com/watch?v=JPOvgha9b4w).
 
-Once you've bound your receiver to your transmitter, you can wire the receiver to the LadybugRC. 
+Once you've bound your DSMX receiver to your transmitter, you can wire the receiver to the LadybugRC. 
 Although you could use the cable that comes with the receiver, we prefer these awesome little 
 [cables](https://micro-motor-warehouse.com/collections/flight-controllers/products/alien-receiver-cable),
 whose color coding helps you avoiding connecting the cable to the wrong pins.
