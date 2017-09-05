@@ -52,7 +52,7 @@ of pads on which you deliberately solder a bridge to put the receiver in bind mo
 
 Then you can solder on the wires that came with the receiver:
 
-<img src="images/frskwires.png"> 
+<img src="images/frsykwires.png"> 
 
 <p>
 
