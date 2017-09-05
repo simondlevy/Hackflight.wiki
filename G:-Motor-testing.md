@@ -18,7 +18,13 @@ used in the Hubsan X4 and similar entry-level vehicles.  Like the higher-perform
 these motors have a connector that will plug into the Molex connectors that we soldered onto the
 LadybugFC [earlier](https://github.com/simondlevy/Hackflight/wiki/D:-Motor-connectors).
 
-Here is the frame with the LadybugFC and motors attached.  Note that motors 1 (southeast) and 4 (northwest)
-are clockwise-spinning (red/blue wires), and motors 2 (southwest) and 3
+Here is the frame with the LadybugFC and motors attached:  
+<img src="motors.png">
 
+<p>
+
+Note that motors 1 (right rear) and 4 (front left) are clockwise-spinning, with
+red/blue wires, and motors 2 (right front) and 3 (left rear) are
+counter-clockwise, with black/white wires. For greater clarity, we've also
+removed the receiver from its cable.
 
