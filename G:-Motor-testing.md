@@ -13,7 +13,7 @@ LadybugFC (or other micro FC) easily, with double-sided
 [VHB tape](https://www.amazon.com/gp/product/B00XIMFZVQ/ref=oh_aui_search_detailpage?ie=UTF8&psc=1),
 providing enough clearance to plug in your USB cable.  This frame is made for the popular 8.5x20mm 
 [motors](https://www.amazon.com/gp/product/B01JQQ3U5K/ref=oh_aui_search_detailpage?ie=UTF8&psc=1) 
-used in the Hubsan X4 and similar vehicles.  Like the higher-performance brushed DC
+used in the Hubsan X4 and similar entry-level vehicles.  Like the higher-performance brushed DC
 [motors](https://micro-motor-warehouse.com/collections/all-motors) available today,
 these motors have a connector that will plug into the Molex connectors that we soldered onto the
 LadybugFC [earlier](https://github.com/simondlevy/Hackflight/wiki/D:-Motor-connectors).
