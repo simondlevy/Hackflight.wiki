@@ -1,4 +1,4 @@
-The LadybugFC is designed to be powered by a standard single-cell 3.7-volt lipo battery. Although there
+The LadybugFC is designed to be powered by a standard single-cell (1S) 3.7-volt lipo battery. Although there
 are many such batteries available, we have had good experiences with 
 [these](https://hobbyking.com/en_us/turnigy-nano-tech-750mah-1s-35-70c-lipo-pack-walkera-v120d02s-qr-infra-x-qr-w100s.html) 750mAh batteries that use Walkera-style 
 [connectors](https://www.amazon.com/gp/product/B00VRZ0GBK/ref=oh_aui_detailpage_o00_s00?ie=UTF8&psc=1). The
