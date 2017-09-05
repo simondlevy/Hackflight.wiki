@@ -50,7 +50,8 @@ of pads on which you deliberately solder a bridge to put the receiver in bind mo
 
 <p>
 
-Then you can solder on the wires that came with the receiver:
+Then you take on the wires that came with the receiver, strip off a little insulation at the end, tin the
+wires, and solder them to the receiver:
 
 <img src="images/frskywires.png"> 
 
