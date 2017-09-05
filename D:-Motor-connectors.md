@@ -20,7 +20,7 @@ of the bag.)  Note that for the proper polarity, <b>the holes on the connectors 
 <p>
 
 Getting the connectors to stick to the board while you're soldering them can be frustrating, but
-I've found that daubing a tiny amount of cyanoacrylate adhesive ("Crazy Glue")
+I've found that putting a tiny amount of cyanoacrylate adhesive ("Crazy Glue")
 on the bottom edge of the connector will keep them in place long enough for you
 to solder them.  To avoid smearing the adhesive on the electrical contacts, you can squeeze a
 drop of it onto a piece of paper, then use a thumb tack or pin to daub a tiny bit of adhesive onto
