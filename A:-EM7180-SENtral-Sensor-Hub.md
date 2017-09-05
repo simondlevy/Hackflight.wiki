@@ -7,7 +7,7 @@ with its own firmware for fusing the the accelerometer, gyrometer, and
 magnetometer into a set of
 [quaternion](http://www.chrobotics.com/library/understanding-quaternions)
 readings from which the vehicle's orientation (roll, pitch, yaw) will be
-[computed](https://github.com/simondlevy/Hackflight/blob/master/ladybug/hackflight/ladybug.hpp#L169-L184).
+[computed](https://github.com/simondlevy/Hackflight/blob/master/ladybug/hackflight/ladybug.hpp#L160-L175).
 To get the EM7180 to talk to your LadybugFC (or other Arduino-compatible
 board), we've provided a [library](https://github.com/simondlevy/EM7180) that
 you can clone into your Arduino libraries folder (typically,
