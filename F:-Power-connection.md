@@ -22,4 +22,4 @@ shows the board and connector, with one of the wires soldered:
 
 <p>
 
-As with the receiver wires, you should strip off the protruding segment on the bottom after soldering.
+As with the receiver wires, you should clip off the protruding segment on the bottom after soldering.
