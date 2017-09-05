@@ -21,5 +21,3 @@ of the wires soldered:
 
 <p>
 
-
-
