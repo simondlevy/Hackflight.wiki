@@ -79,4 +79,16 @@ the GCS, click the Connect button, then click the <b>Receiver</b> button.  You s
 
 <p>
 
+Moving the sticks on your transmitter should cause the corresponding channel-bars to move in the GCS.
+If the wrong bars are moving in the GCS, or you're not getting the full range of motion,
+you'll need to configure the mixer and/or servo setup on your transmitter.  For Spektrum transmitters
+we found [this video](https://www.youtube.com/watch?v=UAgq0ts0NWg) helpful.  For Taranis, we hit the
+<b>MENU</b> button, then hit the <b>PAGE</b> button five times, to get to the <b>MIXER</b> page, which we 
+setup as as follows:
 
+* CH1 100 Ail
+* CH2 100 Ele
+* CH3 100 Rud
+* CH4 100 Thr
+* CH5 100 SC
+ 
