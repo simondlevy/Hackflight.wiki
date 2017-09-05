@@ -20,7 +20,7 @@ its startup sequence.
 
 Although Hackflight was designed to be programmable entirely with Arduino, it
 is useful to get some visual feedback on things like vehicle orientation and RC
-receiver PWM values.  Consistent with our minimalist approach, we've provided a
+receiver channel values.  Consistent with our minimalist approach, we've provided a
 simple, Python-based "Ground Control Station" (GCS) do support this.  To use
 this program you'll need to install MSPPG, a parser generator for the Multiwii
 Serial Protocol (MSP) messages used by the Hackflight firmware.  After cloning
