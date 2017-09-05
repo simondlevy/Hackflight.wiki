@@ -7,13 +7,18 @@ on your iron, to avoid the blobbing you can get with  thicker solder or a screwd
 If you prefer to solder your motor wires directly to the flight controller, you can skip this step; 
 however, we've found that using tiny 
 [Molex connectors](https://www.digikey.com/product-detail/en/molex-llc/0530470210/WM1731-ND/242853)
-makes it easier to swap out motors.  If you're going to use these connectors, you'll want to attach
-them now, because it will be more difficult to solder them to the board once you've attached the
-battery connector and the receiver.
+makes it easier to swap out motors.  (As discussed 
+[here](https://www.rcgroups.com/forums/showthread.php?1493712-JST-connector-confusion-the-real-story), 
+you'll also see these connectors referred to as "JST" or "Picoblade", but we're
+sticking with the designation from our trusted supplier DigiKey.) If you're
+going to use these connectors, you'll want to attach them now, because it will
+be more difficult to solder them to the board once you've attached the battery
+connector and the receiver.
 
-Here's a photo of the board with all four motor connectors attached.  (The different coloring of
-the connectors on opposite sides is meaningless; those are just the connectors that I pulled out
-of the bag.)  Note that for the proper polarity, <b>the holes on the connectors face in</b>:
+Here's a photo of the board with all four motor connectors attached.  (The
+different coloring of the connectors on opposite sides is meaningless; those
+are just the connectors that I pulled out of the bag.)  Note that for the
+proper polarity, <b>the holes on the connectors face in</b>:
 
 <img src="images/allfourmolex.png">
 
