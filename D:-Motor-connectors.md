@@ -25,7 +25,7 @@ on the bottom edge of the connector will keep them in place long enough for you
 to solder them.  To avoid smearing the adhesive on the electrical contacts, you can squeeze a
 drop of it onto a piece of paper, then use a thumb tack or pin to daub a tiny bit of adhesive onto
 the connector bottom (hat tip to [Steve
-Goryl](https://www.youtube.com/watch?v=HUGfP-KM3SQ) for suggesting this clever trick).
+Goryl](https://www.youtube.com/watch?v=HUGfP-KM3SQ) for suggesting this technique).
 
 <img src="images/crazyglue.png">
 
