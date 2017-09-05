@@ -4,8 +4,6 @@ and get the signal from the R/C receiver.  For a tiny board like this, we sugges
 and a [pencil-tip](https://www.amazon.com/gp/product/B0002BSP4K/ref=oh_aui_search_detailpage?ie=UTF8&psc=1)
 on your iron, to avoid the blobbing you can get with  thicker solder or a screwdriver tip.
 
-## Motor connectors  *
-
 If you prefer to solder your motor wires directly to the flight controller, you can skip this step; 
 however, we've found that using tiny 
 [Molex connectors](https://www.digikey.com/product-detail/en/molex-llc/0530470210/WM1731-ND/242853)
