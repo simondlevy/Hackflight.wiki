@@ -63,5 +63,7 @@ Then you can strip, tin, and solder the other end of the wires to the receiver a
 To bind the receiver to your Taranis transmitter, plug the LadybugFC into a powered USB cable,
 turn on the the Taranis, and follow the bind procedure shown in this 
 [video](https://www.youtube.com/watch?v=IsVKLb29Xo8#t=01m36s).  (The receiver in the video is different,
-but the process is identical).  After binding, desolder the bridge on the receiver.
-Put your Taranis transmitter in 
+but the process is identical).  After binding, desolder the bridge on the receiver 
+(a 
+[solder sucker](https://www.amazon.com/gp/product/B003FHYL7I/ref=oh_aui_search_detailpage?ie=UTF8&psc=1)  
+is your best bet).
