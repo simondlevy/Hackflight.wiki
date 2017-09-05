@@ -50,12 +50,12 @@ of pads on which you deliberately solder a bridge to put the receiver in bind mo
 
 <p>
 
-Taking the wires that came with the receiver, pinch off a little insulation at both ends, tin the
+Taking the wires that came with the receiver, strip off a little insulation at the end by pinching, tin the
 exposed braid, and solder them to the receiver:
 
 <img src="images/frskywires.png"> 
 
 <p>
 
-Then you can solder the other end of the wires to the receiver as in the image 
+Then you can strip, tin, and solder the other end of the wires to the receiver as in the image 
 [above](https://raw.githubusercontent.com/wiki/simondlevy/Hackflight/images/rxsoldering.png).
