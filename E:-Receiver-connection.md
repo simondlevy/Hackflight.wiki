@@ -51,7 +51,7 @@ of pads on which you deliberately solder a bridge to put the receiver in bind mo
 <p>
 
 Taking the wires that came with the receiver, strip off a little insulation at the end by pinching, tin the
-exposed braid, and solder them to the receiver:
+exposed braid, and solder the tinned ends to the receiver:
 
 <img src="images/frskywires.png"> 
 
