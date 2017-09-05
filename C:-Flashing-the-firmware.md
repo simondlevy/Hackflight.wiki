@@ -14,7 +14,7 @@ its startup sequence.
 
 ## Hackflight GCS*
 
-<img src="images/gcs2.png">
+<img src="images/gcs-imu.png">
 
 <p>
 

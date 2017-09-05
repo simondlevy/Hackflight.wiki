@@ -67,3 +67,16 @@ but the process is identical).  After binding, desolder the bridge on the receiv
 (a 
 [solder sucker](https://www.amazon.com/gp/product/B003FHYL7I/ref=oh_aui_search_detailpage?ie=UTF8&psc=1)
 is your safest bet).
+
+## Testing
+
+Once you've connected your receiver to the LadybugFC, you should run a test to make sure they're communicating
+correctly.  As with the test for the EM7180 SENtral unit, we suggest using the Hackflight Ground Control Station
+to visualize what's going on.  Having connected your LadybugFC to your computer over USB, you can launch
+the GCS, click the Connect button, then click the <b>Receiver</b> button.  You should see something like this:
+
+<img src="images/gcs-rx.png"> 
+
+<p>
+
+
