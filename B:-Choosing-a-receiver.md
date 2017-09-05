@@ -4,9 +4,9 @@ Through its
 [Board](https://github.com/simondlevy/Hackflight/blob/master/include/board.hpp)
 abstraction mechanism, Hackflight allows you to use different kinds of R/C
 receivers (and potentially other kinds of wireless controllers).  Currently, we
-are supporting the protocols used in the two most popular micro-copter
-receivers, for which you should now clone the appropriate repository into your
-Arduino libraries folder:
+are supporting the protocols used in two popular micro-copter receivers, for
+which you should now clone the appropriate repository into your Arduino
+libraries folder:
 
 1. DSMX serial receiver protocol used in the [Lemon RX DSMX Satellite
 Receiver](https://www.amazon.com/gp/product/B00SUM3H6O/ref=oh_aui_search_detailpage?ie=UTF8&psc=1):
