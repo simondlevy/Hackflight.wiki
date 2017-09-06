@@ -11,7 +11,7 @@ Here's where we'll solder the female connectors to the board:
 
 <p>
 
-The connector wires are already tinned, but are a bit too short to go clean through the holes. 
+The connector wires are already tinned, but are a bit too short to go clear through the holes. 
 So all you need to do is pinch off another couple millimeters of insulation,
 and feed the wires through the board top-to-bottom.  The wires may seem to
 thick to go through the holes, but we've found that with a little patience, you
