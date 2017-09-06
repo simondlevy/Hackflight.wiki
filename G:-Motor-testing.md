@@ -46,4 +46,5 @@ described above.
 As before, if you prefer not to use the Ground Control Station, we've provided a 
 [sketch](https://github.com/simondlevy/Hackflight/blob/master/ladybug/motortest/motortest.ino)
 you can use to test the motors.  By un-commenting each <b>MOTOR_PIN</b> declaration at the
-top of the sketch, you can test each motor separately. 
+[top](https://github.com/simondlevy/Hackflight/blob/master/ladybug/motortest/motortest.ino#L24-L27) 
+of the sketch, you can spin each motor separately. 
