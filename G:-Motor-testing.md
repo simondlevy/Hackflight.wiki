@@ -42,3 +42,8 @@ Now you can click on the location of each motor and use the slider to run the mo
 100% of its speed range (though there's probably no reason to go above 50%).  By placing your thumb
 on the motor shaft as it is spinning, you can ensure that the motor is spinning in the correct direction
 described above.
+
+As before, if you prefer not to use the Ground Control Station, we've provided a 
+[sketch](https://github.com/simondlevy/Hackflight/blob/master/ladybug/motortest/motortest.ino)
+you can use to test the motors.  By un-commenting each <b>MOTOR_PIN</b> declaration at the
+top of the sketch, you can test each motor separately. 
