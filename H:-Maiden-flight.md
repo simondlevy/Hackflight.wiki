@@ -4,4 +4,16 @@ Here's the completed vehicle, ready for its maiden flight:
 
 <p>
 
+We used:
+
+* Four-inch [cable ties](https://www.amazon.com/gp/product/B0002GX1XA/ref=oh_aui_search_detailpage?ie=UTF8&psc=1)
+to secure the motor wires
+* Clear [0.5" heat-shrink tubing](https://www.mcmaster.com/#7856K17) to secure the motors
+* Double-sided [VHB tape](https://www.amazon.com/gp/product/B00XIMFZVQ/ref=oh_aui_search_detailpage?ie=UTF8&psc=1) to 
+secure the receiver
+* [3/4" Velcro tape](https://www.amazon.com/VELCRO-Brand-Thin-Fasteners-Tape/dp/B00006RSWT) to secure the battery 
+to the bottom of the vehicle
+
+
+
 
