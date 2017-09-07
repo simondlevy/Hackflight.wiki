@@ -8,7 +8,7 @@ vehicle, <i>remove the #$%@ propellers now!</i>
 
 Although you can use the LadybugFC with any brushed-motor quadcopter, we're going to use a 
 [modified version](https://www.thingiverse.com/thing:2519301)
-of the classic 3D Fly frame from Hovership, Inc.  We added a little block in center to allow you to mount the
+of the classic 3D Fly frame from Hovership, Inc.  We added a little block in the center to allow you to mount the
 LadybugFC (or other micro FC) easily, with double-sided 
 [VHB tape](https://www.amazon.com/gp/product/B00XIMFZVQ/ref=oh_aui_search_detailpage?ie=UTF8&psc=1),
 providing enough clearance to plug in your USB cable.  This frame is made for the popular 8.5x20mm 
