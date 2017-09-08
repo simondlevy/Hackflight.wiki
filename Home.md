@@ -6,7 +6,7 @@ So getting up and flying with this controller will be the focus
 here.  We suggest reading through the entire wiki first.  This will allow you
 to see what kinds of skills are required (soldering, Arduino) and what kinds of
 additional hardware you may need.  Steps that are optional but highly
-recommended are indicated with an asterisk (*).
+recommended are indicated with an asterisk.
 
 ## Arduino setup
 
@@ -19,8 +19,10 @@ IDE](https://www.arduino.cc/en/Main/Software), you should do that now.  Please
 consider donating to the Arduino Project as part of the download!
 
 Once you've installed the Arduino IDE, clone [this repository](https://github.com/simondlevy/grumpyoldpizza)
-into your <b>Arduino/hardware</b> folder.  Launch the Arduino IDE and under <b>Tools/Boards</b> you
-should see several new boards toward the bottom of the menu, including <b>Ladybug-L432KC</b>.
+into your <b>Arduino/hardware</b> folder. (Typically, your <b>Arduino</b> folder is in your <b>Documents</b>
+folder on Windows and OS X, and in your home folder on Linux.) Launch the
+Arduino IDE and under <b>Tools/Boards</b> you should see several new boards
+toward the bottom of the menu, including <b>Ladybug-L432KC</b>.
 
 ## Blinky
 
