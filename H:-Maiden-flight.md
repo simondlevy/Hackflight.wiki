@@ -18,4 +18,11 @@ Using one color of [propeller](https://www.amazon.com/gp/product/B01MSIB7WC/ref=
 the pitch of each propeller: the <i>leading edge</i> (high edge of the blade) of each propeller points in the
 direction it will spin to create lift.
 
+The default PID values used by the LaydbugFC firmware should be fine for a variety of micro-scale vehicles like the
+3D Fly.  To tune them, just edit the appropriate lines in 
+<a href="https://github.com/simondlevy/Hackflight/blob/master/ladybug/hackflight/ladybug.hpp#L78-L86">ladybug.hpp</a>.
+
+Once you've connected the battery to the LadybugFC and placed the vehicle on the ground, you can arm the board 
+in the 
+
 
