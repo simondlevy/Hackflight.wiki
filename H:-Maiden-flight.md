@@ -21,8 +21,15 @@ direction it will spin to create lift.
 The default PID values used by the LaydbugFC firmware should be fine for a variety of micro-scale vehicles like the
 3D Fly.  To tune them, just edit the appropriate lines in 
 <a href="https://github.com/simondlevy/Hackflight/blob/master/ladybug/hackflight/ladybug.hpp#L78-L86">ladybug.hpp</a>.
+We've found [this video](https://www.youtube.com/watch?v=30Au6sEv6-o) helpful for understanding the basics of PID tuning.
 
 Once you've connected the battery to the LadybugFC and placed the vehicle on the ground, you can arm the board 
-in the 
+in the most common way, by pushing the collective (left) stick to its extreme lower-right position.  Disarm
+by moving it to lower-left.  Flipping the auxiliary switch from its default position will put the vehicle
+into altitude-hold mode, using the barometer onboard the LadybugFC, using the PID parameters defined 
+<a href="https://github.com/simondlevy/Hackflight/blob/master/include/config.hpp#L109-L112">here</a>.  As we have not tested
+the altitude-hold feature, we suggest you use it with caution, staying ready to flip the switch back off quickly if 
+the vehicle starts to climb or drop.
 
-
+Happy flying!  In future posts to this wiki we'll talk more about altitude-hold, as well as the use of new
+features like optical flow.
