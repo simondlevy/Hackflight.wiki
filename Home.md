@@ -19,7 +19,7 @@ IDE](https://www.arduino.cc/en/Main/Software), you should do that now.  Please
 consider donating to the Arduino Project as part of the download!
 
 Once you've installed the Arduino IDE, clone [this repository](https://github.com/simondlevy/grumpyoldpizza)
-into your <b>Arduino/hardware</b> folder.  Open the Arduino IDE and under <b>Tools/Boards</b> you
+into your <b>Arduino/hardware</b> folder.  Launch the Arduino IDE and under <b>Tools/Boards</b> you
 should see several new boards toward the bottom of the menu, including <b>Ladybug-L432KC</b>.
 
 ## Blinky
@@ -29,7 +29,7 @@ should see several new boards toward the bottom of the menu, including <b>Ladybu
 <p>
 
 Of course, no Arduino setup can be complete until you test your board with the beloved
-Blink sketch! Launch the Arduino IDE; then under <b>Tools/Board</b> choose 
+Blink sketch! Having launched the Arduino IDE, under <b>Tools/Board</b> choose 
 <b>Ladybug-L432KC</b>, and under <b>Tools/Port</b> select the serial port on which your
 LadybugFC is connected.  Under <b>File/Examples/01. Basics</b> chose <b>Blink</b>.  Save
 a copy of this sketch in a temporary location (like your Desktop), and modify line 13 so
