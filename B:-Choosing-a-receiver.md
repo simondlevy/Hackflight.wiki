@@ -16,7 +16,7 @@ use [SpektrumDSM](https://github.com/simondlevy/SpektrumDSM)
 receiver](https://www.getfpv.com/microfrx-receiver-8-ch-ppm-receiver-for-frsky-accst.html):
 use [BreezyCPPM](https://github.com/simondlevy/BreezyCPPM)
 
-We are also looking into supporting the FrSky XM SBUS protocol used by another popular
+We are also looking into supporting the SBUS protocol used by another popular
 [micro-receiver](http://www.getfpv.com/frsky-xm-receiver.html).
 
 Later in this wiki we will show you how to wire up one of these receivers to your LadybugFC.  
