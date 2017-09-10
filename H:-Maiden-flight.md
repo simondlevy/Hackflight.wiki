@@ -24,8 +24,8 @@ The default PID values used by the LaydbugFC firmware should be fine for a varie
 We've found [this video](https://www.youtube.com/watch?v=30Au6sEv6-o) helpful for understanding the basics of PID tuning.
 
 Once you've connected the battery to the LadybugFC and placed the vehicle on the ground, you can arm the board 
-in the most common way, by pushing the collective (left) stick to its extreme lower-right position.  Disarm
-by moving it to lower-left.  Flipping the auxiliary switch from its default position will put the vehicle
+in the most common way, by pushing the collective (left) stick to its extreme lower-right position.  The LED will turn on, indicating that the board is armed.  Disarm
+by moving the same stick to lower-left.  Flipping the auxiliary switch from its default position will put the vehicle
 into altitude-hold mode, which uses the barometer onboard the LadybugFC and the PID parameters defined 
 <a href="https://github.com/simondlevy/Hackflight/blob/master/include/config.hpp#L109-L112">here</a>.  As we have not tested
 the altitude-hold feature, we suggest you use it with caution, staying alert to flip the switch back off quickly if 
