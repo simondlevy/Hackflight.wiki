@@ -17,6 +17,8 @@ recommended are indicated with an asterisk.
 If you haven't already installed the latest version of the [Arduino
 IDE](https://www.arduino.cc/en/Main/Software), you should do that now.  If you're running Windows 10, you should choose <b>Windows zip file for non admin install</b> (instead of the top-listed Windows installer, which will send you to the Windows app store).  Using the zip-file version will allow you to get the support for 32-bit Arduino boards that you're going to need to talk to the LadybugFC. Whichever OS you're running, please consider donating to the Arduino Project as part of the download!
 
+Once you've downloaded and unzipped the zipfile, you'll see a folder named <b>arduino-<VERSION></b> (at the time we're writing this, <VERSION> is 1-8.4). Put this folder some place sensible (ours is directly under our C: drive).  Windows users can then open the folder and double-click <b>arduino.exe</b> to launch the Arduino IDE.  Linux users can follow [these instructions](https://www.arduino.cc/en/Guide/Linux), and Mac OS X users can follow [these](https://www.arduino.cc/en/Guide/MacOSX).
+
 To get 32-bit Arduino support, go to <b>Tools/Board/Boards Manager ...</b> (top of the <b>Boards</b> menu), and select the box for <b>Arduino SAM Boards (32-bits ARM Cortex M3)</b>, and click the Install button.  Although the Ladybug is a ARM Cortex M4 board, this step will install the gnu-arm compiler that will work with Ladybug and other ARM Cortex boards.
 
 Once you've installed the Arduino IDE, clone [this repository](https://github.com/simondlevy/grumpyoldpizza)
