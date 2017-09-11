@@ -40,11 +40,9 @@ Next you're going to add some OS-specific support allowing your computer to talk
  7. Select ```WinUSB (v6.1.7600.16385)``` as new driver
  8. Click ```Replace Driver```
  9. Window 7s only:
-<ol>
- <li> Go to Arduino/hardware/grumpypoldpizza/stm32l4/drivers/windows
- <li> Right-click on ```dpinst_x86.exe``` (32 bit Windows) or ```dpinst_amd64.exe``` (64 bit Windows) and select ```Run as administrator```
- <li> Click on ```Install this driver software anyway``` at the ```Windows Security``` popup as the driver is unsigned
-</ol>
+ 9.1 Go to Arduino/hardware/grumpypoldpizza/stm32l4/drivers/windows
+ 9.2 Right-click on ```dpinst_x86.exe``` (32 bit Windows) or ```dpinst_amd64.exe``` (64 bit Windows) and select ```Run as administrator```
+ 9.3 Click on ```Install this driver software anyway``` at the ```Windows Security``` popup as the driver is unsigned
 
 Once you've installed the Arduino IDE, clone [this repository](https://github.com/simondlevy/grumpyoldpizza)
 into your <b>Arduino/hardware</b> folder. (Typically, your <b>Arduino</b> folder is in your <b>Documents</b>
