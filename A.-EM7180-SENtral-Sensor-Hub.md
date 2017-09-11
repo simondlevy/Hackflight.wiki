@@ -10,8 +10,7 @@ readings from which the vehicle's orientation (roll, pitch, yaw) will be
 [computed](https://github.com/simondlevy/Hackflight/blob/master/ladybug/hackflight/ladybug.hpp#L160-L175).
 To get the EM7180 to talk to your LadybugFC (or other Arduino-compatible
 board), we've provided a [library](https://github.com/simondlevy/EM7180) that
-you can clone into your Arduino libraries folder (typically,
-<b>Documents/Arduino/libraries</b>).  As usual with Arduino, you'll need to
+you can clone into your Arduino libraries folder.  As usual with Arduino, you'll need to
 close and re-open the Arduino IDE to access the new library.  Under
 <b>File/Examples</b>, you should see a new menu <b>EM1780</b>. 
 
