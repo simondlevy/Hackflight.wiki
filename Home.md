@@ -31,8 +31,6 @@ Next you're going to add some OS-specific support allowing your computer to talk
 
 #####  Windows
 
-###### STM32 BOOTLOADER driver setup for Tlera Corp boards
-
  1. Download [Zadig](http://zadig.akeo.ie)
  2. Plugin STM32L4 board and toggle the RESET button while holding down the BOOT button
  3. Let Windows finish searching for drivers
@@ -42,7 +40,7 @@ Next you're going to add some OS-specific support allowing your computer to talk
  7. Select ```WinUSB (v6.1.7600.16385)``` as new driver
  8. Click ```Replace Driver```
 
-###### USB Serial driver setup for Tlera Corp boards (Window XP / Windows 7 only)
+###### Windows XP / Windows 7
 
  1. Go to ~/AppData/Local/Arduino15/packages/grumpypoldpizza/hardware/stm32l4/```<VERSION>```/drivers/windows
  2. Right-click on ```dpinst_x86.exe``` (32 bit Windows) or ```dpinst_amd64.exe``` (64 bit Windows) and select ```Run as administrator```
