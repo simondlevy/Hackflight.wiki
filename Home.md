@@ -44,7 +44,7 @@ Next you're going to add some OS-specific support allowing your computer to talk
      2. Right-click on ```dpinst_x86.exe``` (32 bit Windows) or ```dpinst_amd64.exe``` (64 bit Windows) and select ```Run as administrator```
      3. Click on ```Install this driver software anyway``` at the ```Windows Security``` popup as the driver is unsigned
 
-Once you've installed the Arduino IDE, clone [this repository](https://github.com/simondlevy/grumpyoldpizza)
+Finally, clone [this repository](https://github.com/simondlevy/grumpyoldpizza)
 into your <b>Arduino/hardware</b> folder. (Typically, your <b>Arduino</b> folder is in your <b>Documents</b>
 folder on Windows and OS X, and in your home folder on Linux.  Keeping your hardware support and libraries in this folder, instead of in arduino-<i>VERSION</i>, will ensure that they persist after you download subsequent versions of the Arduino IDE.) Launch the
 Arduino IDE and under <b>Tools/Boards</b> you should see several new boards
