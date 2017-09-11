@@ -15,7 +15,7 @@ recommended are indicated with an asterisk.
 <p>
 
 If you haven't already installed the latest version of the [Arduino
-IDE](https://www.arduino.cc/en/Main/Software), you should do that now.  If you're running Windows 10, you choose <b>Windows zip file for non admin install</b>, to get the support for 32-bit Arduino boards that you're going to need to talk to the LadybugFC. Whichever OS you're running, please consider donating to the Arduino Project as part of the download!
+IDE](https://www.arduino.cc/en/Main/Software), you should do that now.  If you're running Windows 10, you should choose <b>Windows zip file for non admin install</b> (instead of the top-listed Windows installer, which will send you to the Windows app store).  Using the zip-file version will allow you to get the support for 32-bit Arduino boards that you're going to need to talk to the LadybugFC. Whichever OS you're running, please consider donating to the Arduino Project as part of the download!
 
 Once you've installed the Arduino IDE, clone [this repository](https://github.com/simondlevy/grumpyoldpizza)
 into your <b>Arduino/hardware</b> folder. (Typically, your <b>Arduino</b> folder is in your <b>Documents</b>
