@@ -21,6 +21,34 @@ Once you've downloaded and unzipped the zipfile, you'll see a folder named <b>ar
 
 To get 32-bit Arduino support, go to <b>Tools/Board/Boards Manager ...</b> (top of the <b>Boards</b> menu), and select the box for <b>Arduino SAM Boards (32-bits ARM Cortex M3)</b>, and click the Install button.  Although the Ladybug is a ARM Cortex M4 board, this step will install the gnu-arm compiler that will work with Ladybug and other ARM Cortex boards.
 
+Next you're going to add some OS-specific support allowing your computer to talk to the LadybugFC:
+
+##### Linux
+
+ 1. Go to ~/.arduino15/packages/grumpyoldpizza/hardware/stm32l4/```<VERSION>```/drivers/linux/
+ 2. sudo cp *.rules /etc/udev/rules.d
+ 3. reboot
+
+#####  Windows
+
+###### STM32 BOOTLOADER driver setup for Tlera Corp boards
+
+ 1. Download [Zadig](http://zadig.akeo.ie)
+ 2. Plugin STM32L4 board and toggle the RESET button while holding down the BOOT button
+ 3. Let Windows finish searching for drivers
+ 4. Start ```Zadig```
+ 5. Select ```Options -> List All Devices```
+ 6. Select ```STM32 BOOTLOADER``` from the device dropdown
+ 7. Select ```WinUSB (v6.1.7600.16385)``` as new driver
+ 8. Click ```Replace Driver```
+
+###### USB Serial driver setup for Tlera Corp boards (Window XP / Windows 7 only)
+
+ 1. Go to ~/AppData/Local/Arduino15/packages/grumpypoldpizza/hardware/stm32l4/```<VERSION>```/drivers/windows
+ 2. Right-click on ```dpinst_x86.exe``` (32 bit Windows) or ```dpinst_amd64.exe``` (64 bit Windows) and select ```Run as administrator```
+ 3. Click on ```Install this driver software anyway``` at the ```Windows Security``` popup as the driver is unsigned
+
+
 Once you've installed the Arduino IDE, clone [this repository](https://github.com/simondlevy/grumpyoldpizza)
 into your <b>Arduino/hardware</b> folder. (Typically, your <b>Arduino</b> folder is in your <b>Documents</b>
 folder on Windows and OS X, and in your home folder on Linux.  Keeping your hardware support and libraries in this folder, instead of in arduino-<i>VERSION</i>, will ensure that they persist after you download subsequent versions of the Arduino IDE.) Launch the
