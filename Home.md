@@ -21,7 +21,7 @@ To get 32-bit Arduino support, go to <b>Tools/Board/Boards Manager ...</b> (top 
 
 Next, clone [this repository](https://github.com/simondlevy/grumpyoldpizza)
 into your <b>Arduino/hardware</b> folder. (Typically, your <b>Arduino</b> folder is in your <b>Documents</b>
-folder on Windows and OS X, and in your home folder on Linux.  Keeping your hardware support and libraries in this folder, instead of in arduino-<i>VERSION</i>, will ensure that they persist after you download subsequent versions of the Arduino IDE.) Launch the Arduino IDE and under <b>Tools/Boards</b> you should see several new boards
+folder on Windows and OS X, and in your home folder on Linux.  Keeping your hardware support and libraries in this folder, instead of in the Arduino IDE installation folder, will ensure that they persist after you download subsequent versions of the Arduino IDE.) Launch the Arduino IDE and under <b>Tools/Boards</b> you should see several new boards
 toward the bottom of the menu, including <b>Ladybug-L432KC</b>.
 
 Finally, you're going to add some OS-specific support allowing your computer to talk to the LadybugFC:
