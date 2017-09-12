@@ -15,9 +15,7 @@ recommended are indicated with an asterisk.
 <p>
 
 If you haven't already installed the latest version of the [Arduino
-IDE](https://www.arduino.cc/en/Main/Software), you should do that now.  If you're running Windows, you should choose to top-listed item, <b>Windows installer</b> (instead the Windows app store).  Whichever OS you're running, please consider donating to the Arduino Project as part of the download!
-
-Once you've downloaded and unzipped the zipfile, you'll see a folder named <b>arduino-<i>VERSION</i></b> (at the time we're writing this, <i>VERSION</i> is 1-8.4). Put this folder some place sensible (ours is directly under our C: drive).  Windows users can then open the folder and double-click <b>arduino.exe</b> to launch the Arduino IDE.  Linux users can follow [these instructions](https://www.arduino.cc/en/Guide/Linux), and Mac OS X users can follow [these](https://www.arduino.cc/en/Guide/MacOSX).
+IDE](https://www.arduino.cc/en/Main/Software), you should do that now.  If you're running Windows, you should choose to top-listed item, <b>Windows installer</b> (instead the Windows app store).  Linux users can follow [these instructions](https://www.arduino.cc/en/Guide/Linux), and Mac OS X users can follow [these](https://www.arduino.cc/en/Guide/MacOSX). Whichever OS you're running, please consider donating to the Arduino Project as part of the download!
 
 To get 32-bit Arduino support, go to <b>Tools/Board/Boards Manager ...</b> (top of the <b>Boards</b> menu), and select the box for <b>Arduino SAM Boards (32-bits ARM Cortex M3)</b>, and click the Install button.  Although the Ladybug is a ARM Cortex M4 board, this step will install the gnu-arm compiler that will work with Ladybug and other ARM Cortex boards.
 
