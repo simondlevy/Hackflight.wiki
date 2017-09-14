@@ -24,7 +24,7 @@ receiver channel values.  Consistent with our minimalist approach, we've provide
 simple, Python-based "Ground Control Station" (GCS) do support this.  To use
 this program you'll need to install:
 
-* Python2.7 (We're working on a Python3 version!)
+* Python 2.7 (We're working on a Python3 version!)
 
 * MSPPG, a parser generator for the Multiwii
 Serial Protocol (MSP) messages used by the Hackflight firmware.  After cloning
