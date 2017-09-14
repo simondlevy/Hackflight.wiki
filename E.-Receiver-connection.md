@@ -82,14 +82,12 @@ the GCS, click the Connect button, then click the <b>Receiver</b> button.  You s
 Moving the sticks and auxiliary switch on your transmitter should cause the corresponding channel-bars to move in the GCS.
 If the wrong bars are moving in the GCS, or you're not getting the full range of motion,
 you'll need to configure the mixer and/or servo setup on your transmitter.  For Spektrum transmitters
-we found [this video](https://www.youtube.com/watch?v=UAgq0ts0NWg) helpful.  For Taranis, we hit the
-<b>MENU</b> button, then hit the <b>PAGE</b> button five times to get to the <b>MIXER</b> page, which we 
-setup as as follows:
+we found [this video](https://www.youtube.com/watch?v=UAgq0ts0NWg) helpful.  For Taranis, we're using the latest Open-TX firmware, which defaults to the TAER (Throttle-Aileron-Elevator-Rudder) channel setup.  By clicking the <b>Menu</b> and then clicking the <b>Page</b> button five times, we can add a switch to the mix (we use SC, because it's convenient for right-handed access), yielding the following mix:
 
-* CH1 100 Ail
-* CH2 100 Ele
-* CH3 100 Rud
-* CH4 100 Thr
+* CH1 100 Thr
+* CH2 100 Ael
+* CH3 100 Ele
+* CH4 100 Rud
 * CH5 100 SC
 
 If you don't want to use the GCS, you can flash one of the example sketches from the receiver library
