@@ -24,15 +24,17 @@ receiver channel values.  Consistent with our minimalist approach, we've provide
 simple, Python-based "Ground Control Station" (GCS) do support this.  To use
 this program you'll need to install:
 
+* Python2.7 (We're working on a Python3 version!)
+
 * MSPPG, a parser generator for the Multiwii
 Serial Protocol (MSP) messages used by the Hackflight firmware.  After cloning
 the Hackflight repository, follow this
 [README](https://github.com/simondlevy/Hackflight/tree/master/parser) to
 install MSPPG on your computer.  
 
-* NumPy
+* NumPy for Python 2.7
 
-* pySerial
+* pySerial for Python 2.7
 
 Then use your favorite Python IDE (we prefer
 IDLE, which comes bundled with Python) to open and run the <b>hackflight.py</b>
