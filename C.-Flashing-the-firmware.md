@@ -29,7 +29,9 @@ Serial Protocol (MSP) messages used by the Hackflight firmware.  After cloning
 the Hackflight repository, follow this
 [README](https://github.com/simondlevy/Hackflight/tree/master/parser) to
 install MSPPG on your computer.  
+
 *NumPy
+
 *pySerial
 
 Then use your favorite Python IDE (we prefer
