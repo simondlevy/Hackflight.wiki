@@ -67,4 +67,6 @@ Flash the modified Blink sketch, and the little Blue LED on the LadybugFC should
 off.  If you can't flash the sketch (countdown <i>10 9 .. 1 FAIL</i>), disconnect the LadybugFC,
 reconnect it while holding down the Boot button (labeled <b>BTN</b>), and try again.
 
+<hr>
+
 <b>Next</b>: [EM7810 SENtral Sensor Hub](https://github.com/simondlevy/Hackflight/wiki/A.-EM7180-SENtral-Sensor-Hub)
