@@ -37,3 +37,6 @@ we do not recommend using this kind of a receiver with the LadybugFC. We designe
 the LadybugFC with a dedicated connector for single-wire receivers like the Lemon RX and MicroFrX.
 This design keeps the wiring clean, reduces weight, and saves the other pins for use with sensors.
 
+<hr>
+
+<b>Next</b>: [Flashing the firmware](https://github.com/simondlevy/Hackflight/wiki/C.-Flashing-the-firmware)
