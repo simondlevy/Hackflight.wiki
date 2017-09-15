@@ -32,8 +32,6 @@ the Hackflight repository, follow this
 [README](https://github.com/simondlevy/Hackflight/tree/master/parser) to
 install MSPPG on your computer.  
 
-* NumPy for Python 2.7
-
 * pySerial for Python 2.7
 
 Then use your favorite Python IDE (we prefer
