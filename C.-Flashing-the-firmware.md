@@ -23,8 +23,9 @@ is useful to get some visual feedback on things like vehicle orientation and RC
 receiver channel values.  Consistent with our minimalist approach, we've provided a
 simple "Ground Control Station" (GCS) to support this.  
 
-To run the GCS on Windows, download and unzip [this file](http://home.wlu.edu/~levys/hackflight-gcs.zip), open it, and click on <b>hackflight.exe</b>.  For other operating
-systems, you'll need to install:
+To run the GCS on Windows, download and unzip [this file](http://home.wlu.edu/~levys/hackflight-gcs.zip), open it, and click on <b>hackflight.exe</b>.  (Windows may ask you if it's okay to run the program.)  You'll 
+
+For other operating systems (or to develop GCS yourself), you'll need to install:
 
 * Python 2.7 (We're working on a Python3 version!)
 
