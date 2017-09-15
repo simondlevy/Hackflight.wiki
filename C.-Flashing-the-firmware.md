@@ -23,7 +23,7 @@ is useful to get some visual feedback on things like vehicle orientation and RC
 receiver channel values.  Consistent with our minimalist approach, we've provided a
 simple "Ground Control Station" (GCS) to support this.  
 
-To run the GCS on Windows, download and unzip [this file](http://home.wlu.edu/~levys/hackflight-gcs.zip), open it, and click on <b>hackflight.exe</b>.  Windows will probably ask you if it's okay to run the program (<b>Windows protected your PC / More info / Run anyway</b>).  Choose the port on which you're connected to your LadybugFC, click <b>Connect</b>, and you should be able to manipulate the board and see the orientation of your hypothetical quadcopter.  Once that's working, you'll probably want to make put a shortcut to hackflight.exe on your Desktop.
+To run the GCS on Windows, download and unzip [this file](http://home.wlu.edu/~levys/hackflight-gcs.zip), open it, and click on <b>hackflight.exe</b>.  Windows will probably ask you if it's okay to run the program (<b>Windows protected your PC / More info / Run anyway</b>).  Choose the port on which you're connected to your LadybugFC, click <b>Connect</b>, and you should be able to manipulate the board and see the orientation of your hypothetical quadcopter.  Once that's working, you'll probably want to put a shortcut to hackflight.exe on your Desktop.
 
 For other operating systems (or to develop GCS yourself), you'll need to install:
 
