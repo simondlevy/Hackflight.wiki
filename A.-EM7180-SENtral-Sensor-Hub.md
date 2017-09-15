@@ -32,3 +32,7 @@ you'll want to calibrate it to get the full
 of accuracy provided by the EM7180.  Using the Arduino IDE, flash the sketch in
 <b>File/Examples/EM7180/WarmStartAccCal</b> onto your LadybugFC.  Follow the
 directions in the tutorial to complete the calibration.
+
+<hr>
+
+<b>Next</b>: [Choosing a Receiver](https://github.com/simondlevy/Hackflight/wiki/B.-Choosing-a-Receiver)
