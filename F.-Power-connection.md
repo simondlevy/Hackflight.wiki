@@ -23,3 +23,7 @@ shows the board and connector, with one of the wires soldered:
 <p>
 
 As with the receiver wires, you should clip off the protruding segment on the bottom after soldering.
+
+<hr>
+
+<b>Next</b>: [Motor testing](https://github.com/simondlevy/Hackflight/wiki/G.-Motor-testing)
