@@ -95,3 +95,7 @@ you downloaded [earlier](https://github.com/simondlevy/Hackflight/wiki/B:-Choosi
 <b>File/Examples/SpektrumDSM/ReadSpektrum</b> or <b>File/Examples/BreezyCPPM/RXTest</b>.  Then launch
 the serial monitor and move the transmitter sticks to see the channel values coming into your LadybugFC.  Don't 
 forget to go back and flash the Hackflight sketch again once you're done!
+
+<hr>
+
+<b>Next</b>: [Power connection](https://github.com/simondlevy/Hackflight/wiki/F.-Power-connection)
