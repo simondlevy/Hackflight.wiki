@@ -39,5 +39,7 @@ install MSPPG on your computer.
 
 Then use your favorite Python IDE (we prefer IDLE, which comes bundled with Python) to open and run the <b>hackflight.py</b> script in <b>gcs/python</b>.  
 
+<hr>
 
+<b>Next</b>: [Motor connectors](https://github.com/simondlevy/Hackflight/wiki/D.-Motor-connectors)
 
