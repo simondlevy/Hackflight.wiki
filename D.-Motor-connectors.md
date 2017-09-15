@@ -56,3 +56,6 @@ If this happens, you can usually remove the bridge by gently swiping the solderi
 connectors.  For a really big, blobby bridge you may be better off using a 
 [solder sucker](https://www.amazon.com/gp/product/B003FHYL7I/ref=oh_aui_search_detailpage?ie=UTF8&psc=1) to remove all the solder and trying again.
 
+<hr>
+
+<b>Next</b>: [Receiver connector](https://github.com/simondlevy/Hackflight/wiki/A.-Receiver-connection)
