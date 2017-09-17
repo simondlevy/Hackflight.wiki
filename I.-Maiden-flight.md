@@ -18,11 +18,6 @@ Using one color of [propeller](https://www.amazon.com/gp/product/B01MSIB7WC/ref=
 the pitch of each propeller: the <i>leading edge</i> (high edge of the blade) of each propeller points in the
 direction it will spin to create lift.
 
-The default PID values used by the LaydbugFC firmware should be fine for a variety of micro-scale vehicles like the
-3D Fly.  To tune them, just edit the appropriate lines in 
-<a href="https://github.com/simondlevy/Hackflight/blob/master/ladybug/hackflight/ladybug.hpp#L78-L86">ladybug.hpp</a>.
-We've found [this video](https://www.youtube.com/watch?v=30Au6sEv6-o) helpful for understanding the basics of PID tuning.
-
 Once you've connected the battery to the LadybugFC and placed the vehicle on the ground, you can arm the board 
 in the most common way, by pushing the collective (left) stick to its extreme lower-right position.  The LED will turn on, indicating that the board is armed.  Disarm
 by moving the same stick to lower-left.  Flipping the auxiliary switch from its default position will put the vehicle
