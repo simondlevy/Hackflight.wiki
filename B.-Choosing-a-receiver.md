@@ -39,4 +39,4 @@ This design keeps the wiring clean, reduces weight, and saves the other pins for
 
 <hr>
 
-<b>Next</b>: [Flashing the firmware](https://github.com/simondlevy/Hackflight/wiki/C.-Flashing-the-firmware)
+<b>Next</b>: [Setting PID parameters](https://github.com/simondlevy/Hackflight/wiki/C.-Setting-PID-parameters)
