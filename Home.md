@@ -19,12 +19,23 @@ recommended are indicated with an asterisk.
 If you haven't already installed the latest version of the [Arduino
 IDE](https://www.arduino.cc/en/Main/Software), you should do that now.  If you're running Windows, you should choose to top-listed item, <b>Windows installer</b> (instead of the Windows app store).  Linux users can follow [these instructions](https://www.arduino.cc/en/Guide/Linux), and Mac OS X users can follow [these](https://www.arduino.cc/en/Guide/MacOSX). Whichever OS you're running, please consider donating to the Arduino Project as part of the download!
 
-To get 32-bit Arduino support, go to <b>Tools/Board/Boards Manager ...</b> (top of the <b>Boards</b> menu), and select the box for <b>Arduino SAM Boards (32-bits ARM Cortex M3)</b>, and click the Install button.  Although the Ladybug is a ARM Cortex M4 board, this step will install the gnu-arm compiler that will work with Ladybug and other ARM Cortex boards.
+To get 32-bit Arduino support, go to <b>Tools/Board/Boards Manager ...</b> (top
+of the <b>Boards</b> menu), and select the box for <b>Arduino SAM Boards
+(32-bits ARM Cortex M3)</b>, and click the Install button.  Although the
+Ladybug is a ARM Cortex M4 board, this step will install the gnu-arm compiler
+that will work with Ladybug and other ARM Cortex boards.
 
-Next, clone [this repository](https://github.com/simondlevy/grumpyoldpizza)
-into your <b>Arduino/hardware</b> folder. (Typically, your <b>Arduino</b> folder is in your <b>Documents</b>
-folder on Windows and OS X, and in your home folder on Linux.  Keeping your hardware support and libraries in this folder, instead of in the Arduino IDE installation folder, will ensure that they persist after you download subsequent versions of the Arduino IDE.) Launch the Arduino IDE and under <b>Tools/Boards</b> you should see several new boards
-toward the bottom of the menu, including <b>Ladybug-L432KC</b>.
+If you haven't already cloned the Hackflight
+[repository](https://github.com/simondlevy/Hackflight) into your
+<b>Arduino/libraries</b> folder, do that now. (Typically, your <b>Arduino</b>
+folder is in your <b>Documents</b> folder on Windows and OS X, and in your home
+folder on Linux.  Keeping your hardware support and libraries in this folder,
+instead of in the Arduino IDE installation folder, will ensure that they
+persist after you download subsequent versions of the Arduino IDE.) Next, clone
+[this repository](https://github.com/simondlevy/grumpyoldpizza) into your
+<b>Arduino/hardware</b> folder. Launch the Arduino IDE and under
+<b>Tools/Boards</b> you should see several new boards toward the bottom of the
+menu, including <b>Ladybug-L432KC</b>.
 
 Finally, you're going to add some OS-specific support allowing your computer to talk to the LadybugFC:
 
