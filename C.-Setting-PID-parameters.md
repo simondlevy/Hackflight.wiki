@@ -1,14 +1,15 @@
-To make it easier to adapt the firmware to different vehicles, we've place the PID parameters in their
-own [file](https://github.com/simondlevy/Hackflight/blob/master/ladybug/hackflight/3dfly.hpp).
-These values should be fine for a variety of micro-scale vehicles like the 3D
-Fly.  As with the receiver-selection code, we import this file at the top of
-[hackflight.ino](https://github.com/simondlevy/Hackflight/blob/master/ladybug/hackflight/hackflight.ino#L25-L26),
+To make it easier to adapt the firmware to different vehicles, we've place the PID parameter declarations in a
+C++ [Model](https://github.com/simondlevy/Hackflight/blob/master/include/model.hpp) class, which you can 
+subclass to set the actual values for a model (airframe) like the 
+[3D Fly](https://github.com/simondlevy/Hackflight/blob/master/ladybug/hackflight/3dfly.hpp#L31-L46).
+As with the receiver-selection code, we import this file at the top of
+[hackflight.ino](https://github.com/simondlevy/Hackflight/blob/master/ladybug/hackflight/hackflight.ino#L27-L30),
 making it easy to maintain a separate PID file for each vehicle.
 We've found [this video](https://www.youtube.com/watch?v=30Au6sEv6-o) helpful for understanding the basics of PID tuning.
 
 As as alternative or addition to using the trim tabs on our transmitters, we also find it useful to be able to trim-out the vehicle 
-with some parameters, which you can also [adjust](https://github.com/simondlevy/Hackflight/blob/master/ladybug/hackflight/3dfly.hpp#L37-L41)
-in this file. 
+with some parameters, which you can also [set](https://github.com/simondlevy/Hackflight/blob/master/include/model.hpp#L41-L42)
+to override their default of zero.
 
 <hr>
 
