@@ -3,7 +3,7 @@
 <p>
 
 To make it easier to adapt the firmware to different vehicles, we've place the PID parameter declarations in a
-C++ [Model](https://github.com/simondlevy/Hackflight/blob/master/include/model.hpp) class, which you can 
+C++ [Model](https://github.com/simondlevy/Hackflight/blob/master/src/model.hpp) class, which you can 
 subclass to set the actual values for a model (airframe) like the 
 [3D Fly](https://github.com/simondlevy/Hackflight/blob/master/ladybug/hackflight/3dfly.hpp#L31-L46).
 As with the receiver-selection code, we import this file at the top of
