@@ -1,3 +1,5 @@
+<img src="pid.png">
+
 To make it easier to adapt the firmware to different vehicles, we've place the PID parameter declarations in a
 C++ [Model](https://github.com/simondlevy/Hackflight/blob/master/include/model.hpp) class, which you can 
 subclass to set the actual values for a model (airframe) like the 
