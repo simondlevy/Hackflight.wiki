@@ -22,7 +22,7 @@ We are also looking into supporting the SBUS protocol used by another popular
 Later in this wiki we will show you how to wire up one of these receivers to your LadybugFC.  
 The point of cloning the repository now is to enable you to flash the Hackflight firmware in the next step.
 Before flashing the firmware, you should examine the 
-[lines](https://github.com/simondlevy/Hackflight/blob/master/ladybug/hackflight/hackflight.ino#L25-L27)
+[lines](https://github.com/simondlevy/Hackflight/blob/master/ladybug/hackflight/hackflight.ino#L32-L38)
 in the <b>hackflight.ino</b> main firmware sketch, to make sure that the
 <b>#include</b> for the type of receiver that you are <i>not</i> using is commented out, and the
 <b>#include</b> for the type of receiver that you <i>are</i> using is uncommented. Doing this will
