@@ -7,8 +7,8 @@ As with the receiver-selection code, we import this file at the top of
 making it easy to maintain a separate PID file for each vehicle.
 We've found [this video](https://www.youtube.com/watch?v=30Au6sEv6-o) helpful for understanding the basics of PID tuning.
 
-As as alternative or addition to using the trim tabs on our transmitters, we also find it useful to be able to trim-out the vehicle 
-with some parameters, which you can also [set](https://github.com/simondlevy/Hackflight/blob/master/include/model.hpp#L41-L42)
+As as alternative or addition to using the trim tabs on our transmitters, we find it useful to be able to trim-out the vehicle 
+with another set of parameters, which you can also [set](https://github.com/simondlevy/Hackflight/blob/master/include/model.hpp#L41-L42)
 to override their default of zero.
 
 <hr>
