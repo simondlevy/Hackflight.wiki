@@ -1,4 +1,4 @@
-<img src="images/firmware-flashing.png">
+<img src="images/flashing.png">
 
 <p>
 
