@@ -1,7 +1,7 @@
 <img src="images/receivers.png">
 
-Through its
-[Receiver](https://github.com/simondlevy/Hackflight/blob/master/include/receiver.hpp)
+Through the virtual methods in its
+[Receiver](https://github.com/simondlevy/Hackflight/blob/master/include/receiver.hpp#L64-L67)
 class, Hackflight allows you to use different kinds of R/C
 receivers (and potentially other kinds of wireless controllers).  Currently, we
 are supporting the protocols used in two popular micro-copter receivers, for
