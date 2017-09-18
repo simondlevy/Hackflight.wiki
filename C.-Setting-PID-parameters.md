@@ -1,4 +1,6 @@
-<img src="images/pids.png">
+<img src="images/pids.png" width=500>
+
+<p>
 
 To make it easier to adapt the firmware to different vehicles, we've place the PID parameter declarations in a
 C++ [Model](https://github.com/simondlevy/Hackflight/blob/master/include/model.hpp) class, which you can 
