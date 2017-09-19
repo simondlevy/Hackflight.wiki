@@ -41,7 +41,7 @@ Finally, you're going to add some OS-specific support allowing your computer to 
 
 ##### Linux
 
- 1. Go to Arduino/hardware/grumpyoldpizza/stm32l4//drivers/linux/
+ 1. Go to Arduino/hardware/grumpyoldpizza/stm32l4/drivers/linux/
  2. sudo cp *.rules /etc/udev/rules.d
  3. reboot
 
