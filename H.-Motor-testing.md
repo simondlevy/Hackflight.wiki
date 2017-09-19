@@ -46,7 +46,7 @@ on the motor shaft as it is spinning, you can ensure that the motor is spinning 
 described above.
 
 As before, if you prefer not to use the Ground Control Station, we've provided a 
-[sketch](https://github.com/simondlevy/Hackflight/blob/master/examples/motortest/motortest/motortest.ino)
+[sketch](https://github.com/simondlevy/Hackflight/blob/master/examples/motortest/motortest.ino)
 you can use to test the motors.  By un-commenting each <b>MOTOR_PIN</b> declaration at the
 [top](https://github.com/simondlevy/Hackflight/blob/master/examples/motortest/motortest.ino#L24-L27) 
 of the sketch, you can spin each motor separately. 
