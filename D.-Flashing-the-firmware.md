@@ -43,7 +43,8 @@ the Hackflight repository, follow this
 [README](https://github.com/simondlevy/Hackflight/tree/master/extras/parser) to
 install MSPPG on your computer.  
 
-Then use your favorite Python IDE (we prefer IDLE, which comes bundled with Python) to open and run the <b>hackflight.py</b> script in <b>gcs/python</b>.  
+Then use your favorite Python IDE (we prefer IDLE, which comes bundled with
+Python) to open and run the <b>hackflight.py</b> script in <b>Hackflight/extras/gcs/python</b>.  
 
 <hr>
 
