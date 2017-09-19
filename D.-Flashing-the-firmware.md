@@ -47,5 +47,5 @@ Then use your favorite Python IDE (we prefer IDLE, which comes bundled with Pyth
 
 <hr>
 
-<b>Next</b>: [Motor connectors](https://github.com/simondlevy/Hackflight/wiki/D.-Motor-connectors)
+<b>Next</b>: [Motor connectors](https://github.com/simondlevy/Hackflight/wiki/E.-Motor-connectors)
 
