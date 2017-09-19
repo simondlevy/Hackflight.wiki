@@ -22,7 +22,7 @@ Once you've connected the battery to the LadybugFC and placed the vehicle on the
 in the most common way, by pushing the collective (left) stick to its extreme lower-right position.  The LED will turn on, indicating that the board is armed.  Disarm
 by moving the same stick to lower-left.  Flipping the auxiliary switch from its default position will put the vehicle
 into altitude-hold mode, which uses the barometer onboard the LadybugFC and the PID parameters defined 
-<a href="https://github.com/simondlevy/Hackflight/blob/master/src/models/3dfly.hpp#L109-L112">here</a>.
+<a href="https://github.com/simondlevy/Hackflight/blob/master/src/models/3dfly.hpp#L48-L51">here</a>.
 As we have not tested the altitude-hold feature, we suggest you use it with
 caution, staying alert to flip the switch back off quickly if the vehicle
 starts to climb or drop.
