@@ -5,7 +5,7 @@
 
 In the Arduino IDE, <b>File/Examples/Hackflight</b> contains example sketches
 ready to flash onto your LadybugFC. For example, 
-[3DFlyCPPM](https://github.com/simondlevy/Hackflight/blob/master/examples/3DFlyCPPM/3DFlyCPPM.ino)
+[ThreeDFlyCPPM](https://github.com/simondlevy/Hackflight/blob/master/examples/ThreeDFlyCPPM/ThreeDFlyCPPM.ino)
 is appropriate if you're using a CPPM receiver (like the FrSky Micro RX) and an airframe like the 3DFly.
 If everything's working, flashing one of these sketches onto your LadybugFC
 will cause the blue LED on the board to flash rapidly for a moment,
