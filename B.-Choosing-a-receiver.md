@@ -12,12 +12,13 @@ libraries folder:
 Receiver](https://www.amazon.com/gp/product/B00SUM3H6O/ref=oh_aui_search_detailpage?ie=UTF8&psc=1):
 use [SpektrumDSM](https://github.com/simondlevy/SpektrumDSM)
 
-2. CPPM protocol used in the FrSky-compatible [MicroFrX
+2. SBUS serial receiver protocol used in the 
+[FrSky XM SBUS Receiver](https://www.getfpv.com/frsky-xm-receiver.html?gclid=CjwKCAjwj8bPBRBiEiwASlFLFfyMip17lmdiJT4BskYb8G7f4PpzJ2PTm1pnQ4K3G6fUhPdPV75TuxoCtq4QAvD_BwE):
+use [SBUS](https://github.com/simondlevy/SBUS)
+
+3. CPPM protocol used in the FrSky-compatible [MicroFrX
 receiver](https://www.getfpv.com/microfrx-receiver-8-ch-ppm-receiver-for-frsky-accst.html):
 use [BreezyCPPM](https://github.com/simondlevy/BreezyCPPM)
-
-We are also looking into supporting the SBUS protocol used by another popular
-[micro-receiver](http://www.getfpv.com/frsky-xm-receiver.html).
 
 Later in this wiki we will show you how to wire up one of these receivers to your LadybugFC.  
 The point of cloning the repository now is to enable you to flash the Hackflight firmware in the next step.
