@@ -41,6 +41,10 @@ solder:
 
 <img src="images/rxsoldering.png"> 
 
+## SBUS
+
+<img src="images/sbuswires.png"> 
+
 ## CPPM
 
 Many modern CPPM receivers have a bind button you can hold down during power-up.  The FrSky Micro RX has a pair
