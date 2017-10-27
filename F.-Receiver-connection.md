@@ -80,6 +80,13 @@ right connections.
 
 <img src="images/sbuswires.png" width=500> 
 
+To bind the receiver to your Taranis transmitter, plug the LadybugFC into a powered USB cable,
+turn on the the Taranis, and follow the bind procedure shown in this 
+[video](https://www.youtube.com/watch?v=ZOBwwNpjNrY).  Although the power
+specification for this receiver is 3.5 - 10V, we've found that the 3.3V
+provided by the LadybugFC provides a clean signal (no dropped frames) with good
+range.
+
 ## Testing
 
 Once you've connected your receiver to the LadybugFC, you should run a test to make sure they're communicating
