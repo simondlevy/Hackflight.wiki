@@ -41,10 +41,6 @@ solder:
 
 <img src="images/rxsoldering.png"> 
 
-## SBUS
-
-<img src="images/sbuswires.png"> 
-
 ## CPPM
 
 Many modern CPPM receivers have a bind button you can hold down during power-up.  The FrSky Micro RX has a pair
@@ -71,6 +67,10 @@ but the process is identical).  After binding, desolder the bridge on the receiv
 (a 
 [solder sucker](https://www.amazon.com/gp/product/B003FHYL7I/ref=oh_aui_search_detailpage?ie=UTF8&psc=1)
 is your safest bet).
+
+## SBUS
+
+<img src="images/sbuswires.png"> 
 
 ## Testing
 
