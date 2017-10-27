@@ -1,4 +1,4 @@
-<img src="images/receivers.png">
+<img src="images/receivers.png" width=500>
 
 Through the virtual methods in its
 [Receiver](https://github.com/simondlevy/Hackflight/blob/master/src/receiver.hpp#L64-L67)
