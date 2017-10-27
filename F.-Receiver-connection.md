@@ -70,7 +70,7 @@ is your safest bet).
 
 ## SBUS
 
-<img src="images/sbuswires.png"> 
+<img src="images/sbuswires.png" width=500> 
 
 ## Testing
 
