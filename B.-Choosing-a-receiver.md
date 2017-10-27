@@ -13,7 +13,7 @@ Receiver](https://www.amazon.com/gp/product/B00SUM3H6O/ref=oh_aui_search_detailp
 use [SpektrumDSM](https://github.com/simondlevy/SpektrumDSM)
 
 2. SBUS serial receiver protocol used in the 
-[FrSky XM SBUS Receiver](https://www.getfpv.com/frsky-xm-receiver.html?gclid=CjwKCAjwj8bPBRBiEiwASlFLFfyMip17lmdiJT4BskYb8G7f4PpzJ2PTm1pnQ4K3G6fUhPdPV75TuxoCtq4QAvD_BwE):
+[FrSky XM SBUS Micro Receiver](https://www.getfpv.com/frsky-xm-receiver.html?gclid=CjwKCAjwj8bPBRBiEiwASlFLFfyMip17lmdiJT4BskYb8G7f4PpzJ2PTm1pnQ4K3G6fUhPdPV75TuxoCtq4QAvD_BwE):
 use [SBUS](https://github.com/simondlevy/SBUS)
 
 3. CPPM protocol used in the FrSky-compatible [MicroFrX
