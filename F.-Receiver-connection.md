@@ -70,6 +70,13 @@ is your safest bet).
 
 ## SBUS
 
+Wiring the FrSky XM SBUS micro receiver to the LadybugFC is straightforward: take a short length of wire for
+power, ground, and signal, pinch off the insulation at both ends, tin the ends, pass them through the holes
+in the LadybugFC and receiver, solder the connection firmly, and clip off any protruding soldered wire.
+As the picture below (taken from a completed build) shows, the only possible ``gotcha'' is that the order
+of the wires on the LadybugFC is <b>+</b>, <b>signal</b>, <b>gnd</b>, whereas the order on the FrSky XM is 
+<b>signal</b>, <b>+</b>, <b>gnd</b>.
+
 <img src="images/sbuswires.png" width=500> 
 
 ## Testing
