@@ -22,7 +22,7 @@ IDE](https://www.arduino.cc/en/Main/Software), you should do that now.  If you'r
 To get 32-bit Arduino support, go to <b>Tools/Board/Boards Manager ...</b> (top
 of the <b>Boards</b> menu), and select the box for <b>Arduino SAM Boards
 (32-bits ARM Cortex M3)</b>, and click the Install button.  Although the
-Ladybug is a ARM Cortex M4 board, this step will install the gnu-arm compiler
+Ladybug is an ARM Cortex M4 board, this step will install the gnu-arm compiler
 that will work with Ladybug and other ARM Cortex boards.
 
 If you haven't already cloned the Hackflight
