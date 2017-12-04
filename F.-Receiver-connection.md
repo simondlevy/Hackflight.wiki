@@ -87,12 +87,44 @@ specification for this receiver is 3.5 - 10V, we've found that the 3.3V
 provided by the LadybugFC provides a clean signal (no dropped frames) with good
 range.
 
-## Testing
+## Testing with Hackflight GCS
 
-Once you've connected your receiver to the LadybugFC, you should run a test to make sure they're communicating
-correctly.  As with the test for the EM7180 SENtral unit, we suggest using the Hackflight Ground Control Station
-to visualize what's going on.  Having connected your LadybugFC to your computer over USB, you can launch
-the GCS, click the Connect button, then click the <b>Receiver</b> button.  You should see something like this:
+<img src="images/gcs-imu.png">
+
+<p>
+
+Now that you've got your receiver set up, it would be nice to test the signals
+coming into it from your transmitter.  Although Hackflight was designed to be
+programmable entirely with Arduino, it is useful to get some visual feedback on
+signals like this, as well as IMU orientation.  Consistent with our minimalist
+approach, we've provided a simple "Ground Control Station"
+(GCS) to support this.  
+
+To run the GCS on Windows, download and unzip [this
+file](http://home.wlu.edu/~levys/hackflight-gcs.zip), open it, and click on
+<b>hackflight.exe</b>.  Windows will probably ask you if it's okay to run the
+program (<b>Windows protected your PC / More info / Run anyway</b>).  Choose
+the port on which you're connected to your LadybugFC, click <b>Connect</b>, and
+you should be able to manipulate the board and see the orientation of your
+hypothetical quadcopter.  Once that's working, you'll probably want to put a
+shortcut to hackflight.exe on your Desktop.
+
+For other operating systems (or to develop GCS yourself), you'll need to install:
+
+* Python 2.7 (We're working on a Python3 version!)
+
+* pySerial for Python 2.7
+
+* MSPPG, a parser generator for the Multiwii
+Serial Protocol (MSP) messages used by the Hackflight firmware.  After cloning
+the Hackflight repository, follow this
+[README](https://github.com/simondlevy/Hackflight/tree/master/extras/parser) to
+install MSPPG on your computer.  
+
+Then use your favorite Python IDE (we prefer IDLE, which comes bundled with
+Python) to open and run the <b>hackflight.py</b> script in <b>Hackflight/extras/gcs/python</b>.  
+
+Click the <b>Receiver</b> button.  You should see something like this:
 
 <img src="images/gcs-rx.png"> 
 
