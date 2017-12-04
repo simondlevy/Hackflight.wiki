@@ -11,7 +11,7 @@ understanding the basics of PID tuning.
 As as alternative or addition to using the trim tabs on our transmitters, we
 find it useful to be able to trim-out the vehicle with another set of
 parameters, which you can also
-[set](https://github.com/simondlevy/Hackflight/blob/master/src/model.hpp#L41-L42)
+[set](https://github.com/simondlevy/Hackflight/blob/master/src/model.hpp#L41-L45)
 to override their default of zero.
 
 <hr>
