@@ -35,14 +35,19 @@ install MSPPG on your computer.
 Then use your favorite Python IDE (we prefer IDLE, which comes bundled with
 Python) to open and run the <b>hackflight.py</b> script in <b>Hackflight/extras/gcs/python</b>.  
 
-Click the <b>Receiver</b> button.  You should see something like this:
+Whichever way you launch the GCS, you should see a quadcopter image like the one above.  
+Manipulating the board should move the image in the corresponding way.
+
+Now, having turned your transmitter on, click the <b>Receiver</b> button in the
+GCS.  You should see something like this:
 
 <img src="images/gcs-rx.png"> 
 
 <p>
 
-Moving the sticks and auxiliary switch on your transmitter should cause the corresponding channel-bars to move in the GCS.
-If the wrong bars are moving in the GCS, or you're not getting the full range of motion,
+Moving the sticks and auxiliary switch on your transmitter should cause the
+corresponding channel-bars to move in the GCS.  If the wrong bars are moving in
+the GCS, or you're not getting the full range of motion,
 you'll need to configure the mixer and/or servo setup on your transmitter.  For Spektrum transmitters
 we found [this video](https://www.youtube.com/watch?v=UAgq0ts0NWg) helpful.  For Taranis, we're using the latest Open-TX [firmware](http://downloads.open-tx.org/2.2/sdcard/), which defaults to the TAER (Throttle-Aileron-Elevator-Rudder) channel setup.  By clicking the <b>Menu</b> and then clicking the <b>Page</b> button five times, we can add a switch to the mix (we use SC, because it's convenient for right-handed access), yielding the following mix:
 
