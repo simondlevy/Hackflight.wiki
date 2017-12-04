@@ -1,5 +1,3 @@
-## Testing with Hackflight GCS
-
 <img src="images/gcs-imu.png">
 
 <p>
