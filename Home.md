@@ -1,7 +1,7 @@
 Welcome to the Hackflight wiki! Although the Hackflight [firmware](https://github.com/simondlevy/Hackflight/tree/master/src) is
 hardware-independent, our focus has shifted to the Arduino-compatible,
 STM32L4-based
-[Ladybug Flight Controller](http://diydrones.com/profiles/blogs/flight-of-the-ladybug).
+[Ladybug Flight Controller](https://www.tindie.com/products/TleraCorp/ladybug-flight-controller/).
 So getting up and flying with this controller will be the focus
 here.  
 
