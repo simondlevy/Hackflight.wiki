@@ -41,7 +41,30 @@ solder:
 
 <img src="images/rxsoldering.png"> 
 
+## SBUS
+
+Wiring the FrSky XM SBUS micro receiver to the LadybugFC is straightforward: take a short length of wire for
+power, ground, and signal, pinch off the insulation at both ends, tin the ends, pass them through the holes
+in the LadybugFC and receiver, solder the connection firmly, and clip off any protruding soldered wire.
+As the picture below (taken from a completed build) shows, the only possible &ldquo;gotcha&rdquo; is that the order
+of the wires on the LadybugFC is <b>power</b>, <b>ground</b>, <b>signal</b>, whereas the order on the FrSky XM is 
+<b>signal</b>, <b>power</b>, <b>ground</b>.  So you'll have to cross a pair of wires over each other to make the
+right connections.
+
+<img src="images/sbuswires.png" width=500> 
+
+To bind the receiver to your Taranis transmitter, plug the LadybugFC into a powered USB cable,
+turn on the the Taranis, and follow the bind procedure shown in this 
+[video](https://www.youtube.com/watch?v=ZOBwwNpjNrY).  Although the power
+specification for this receiver is 3.5 - 10V, we've found that the 3.3V
+provided by the LadybugFC provides a clean signal (no dropped frames) with good
+range.
+
+
 ## CPPM
+
+<b>Once more, please note that because of the decreasing popularity of CPPM receivers, we have not
+been able to maintain and test Hackflight with this kind of receiver.</b>
 
 Many modern CPPM receivers have a bind button you can hold down during power-up.  The FrSky Micro RX has a pair
 of pads on which you deliberately solder a bridge to put the receiver in bind mode:
@@ -68,25 +91,35 @@ but the process is identical).  After binding, desolder the bridge on the receiv
 [solder sucker](https://www.amazon.com/gp/product/B003FHYL7I/ref=oh_aui_search_detailpage?ie=UTF8&psc=1)
 is your safest bet).
 
-## SBUS
+## CPPM
 
-Wiring the FrSky XM SBUS micro receiver to the LadybugFC is straightforward: take a short length of wire for
-power, ground, and signal, pinch off the insulation at both ends, tin the ends, pass them through the holes
-in the LadybugFC and receiver, solder the connection firmly, and clip off any protruding soldered wire.
-As the picture below (taken from a completed build) shows, the only possible &ldquo;gotcha&rdquo; is that the order
-of the wires on the LadybugFC is <b>power</b>, <b>ground</b>, <b>signal</b>, whereas the order on the FrSky XM is 
-<b>signal</b>, <b>power</b>, <b>ground</b>.  So you'll have to cross a pair of wires over each other to make the
-right connections.
+<b>Once more, please note that because of the decreasing popularity of CPPM receivers, we have not
+been able to maintain and test Hackflight with this kind of receiver.</b>
 
-<img src="images/sbuswires.png" width=500> 
+Many modern CPPM receivers have a bind button you can hold down during power-up.  The FrSky Micro RX has a pair
+of pads on which you deliberately solder a bridge to put the receiver in bind mode:
+
+<img src="images/frskybind.png"> 
+
+<p>
+
+Taking the wires that came with the receiver, strip off a little insulation at the end by pinching, tin the
+exposed braid, and solder the tinned ends to the receiver:
+
+<img src="images/frskywires.png"> 
+
+<p>
+
+Then you can strip, tin, and solder the other end of the wires to the receiver as in the image for the
+DSMX receiver [above](https://raw.githubusercontent.com/wiki/simondlevy/Hackflight/images/rxsoldering.png).
 
 To bind the receiver to your Taranis transmitter, plug the LadybugFC into a powered USB cable,
 turn on the the Taranis, and follow the bind procedure shown in this 
-[video](https://www.youtube.com/watch?v=ZOBwwNpjNrY).  Although the power
-specification for this receiver is 3.5 - 10V, we've found that the 3.3V
-provided by the LadybugFC provides a clean signal (no dropped frames) with good
-range.
+[video](https://www.youtube.com/watch?v=IsVKLb29Xo8#t=01m36s).  (The receiver in the video is different,
+but the process is identical).  After binding, desolder the bridge on the receiver 
+(a 
+[solder sucker](https://www.amazon.com/gp/product/B003FHYL7I/ref=oh_aui_search_detailpage?ie=UTF8&psc=1)
+is your safest bet).
 
-<hr>
 
 <b>Next</b>: [Testing with Hackflight GCS](https://github.com/simondlevy/Hackflight/wiki/G.-Testing-with-GCS)
