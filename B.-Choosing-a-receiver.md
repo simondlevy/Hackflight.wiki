@@ -19,7 +19,7 @@ use [SBUS](https://github.com/simondlevy/SBUS)
 3. CPPM protocol used in the FrSky-compatible [MicroFrX
 receiver](https://www.getfpv.com/microfrx-receiver-8-ch-ppm-receiver-for-frsky-accst.html):
 use [BreezyCPPM](https://github.com/simondlevy/BreezyCPPM).  <b>NOTE: Because of the decreasing
-popularity of CPPM protocol, we have not had time to maintain and test Hackflight with this kind of 
+popularity of the CPPM protocol, we have not had time to maintain and test Hackflight with this kind of 
 receiver.</b>
 
 Later in this wiki we will show you how to wire up one of these receivers to your LadybugFC.  
