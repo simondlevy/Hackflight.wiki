@@ -3,7 +3,7 @@ Welcome to the Hackflight wiki! Although the Hackflight
 hardware-independent, our focus has shifted to the Arduino-compatible,
 STM32L4-based flight controllers: the [Ladybug Flight
 Controller](https://www.tindie.com/products/TleraCorp/ladybug-flight-controller/)
-and the (currently in development) Butterfly flight controllers So getting up
+and the (currently in development) Butterfly flight controller. So getting up
 and flying with this controller will be the focus here.  
 
 We suggest reading through the entire wiki first.  This will allow you
@@ -23,8 +23,8 @@ IDE](https://www.arduino.cc/en/Main/Software), you should do that now.  If you'r
 To get 32-bit Arduino support, go to <b>Tools/Board/Boards Manager ...</b> (top
 of the <b>Boards</b> menu), and select the box for <b>Arduino SAM Boards
 (32-bits ARM Cortex M3)</b>, and click the Install button.  Although the
-Ladybug is an ARM Cortex M4 board, this step will install the gnu-arm compiler
-that will work with Ladybug and other ARM Cortex boards.
+STM32L4 line are an ARM Cortex M4 boards, this step will install the gnu-arm compiler
+that will work with these and other ARM Cortex boards.
 
 If you haven't already cloned the Hackflight
 [repository](https://github.com/simondlevy/Hackflight) into your
@@ -36,7 +36,7 @@ persist after you download subsequent versions of the Arduino IDE.) Next, clone
 [this repository](https://github.com/simondlevy/grumpyoldpizza) into your
 <b>Arduino/hardware</b> folder. Launch the Arduino IDE and under
 <b>Tools/Boards</b> you should see several new boards toward the bottom of the
-menu, including <b>Ladybug-L432KC</b>.
+menu, including <b>Ladybug-L432KC</b> and <b>Butterfly-L433CC</b>.
 
 Finally, you're going to add some OS-specific support allowing your computer to talk to the STM32L4 boards:
 
