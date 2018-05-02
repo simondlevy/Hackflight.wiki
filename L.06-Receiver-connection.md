@@ -92,4 +92,4 @@ is your safest bet).
 
 <hr>
 
-<b>Next</b>: [Testing with Hackflight GCS](https://github.com/simondlevy/Hackflight/wiki/G.-Testing-with-GCS)
+<b>Next</b>: [Testing with Hackflight GCS](https://github.com/simondlevy/Hackflight/wiki/L.07-Testing-with-GCS)

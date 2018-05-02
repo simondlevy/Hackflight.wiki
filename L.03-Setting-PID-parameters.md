@@ -16,4 +16,4 @@ to override their default of zero.
 
 <hr>
 
-<b>Next</b>: [Flashing the firmware](https://github.com/simondlevy/Hackflight/wiki/D.-Flashing-the-firmware)
+<b>Next</b>: [Flashing the firmware](https://github.com/simondlevy/Hackflight/wiki/L.04-Flashing-the-firmware)

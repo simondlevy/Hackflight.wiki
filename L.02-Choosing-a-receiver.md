@@ -36,4 +36,4 @@ This design keeps the wiring clean, reduces weight, and saves the other pins for
 
 <hr>
 
-<b>Next</b>: [Setting PID parameters](https://github.com/simondlevy/Hackflight/wiki/C.-Setting-PID-parameters)
+<b>Next</b>: [Setting PID parameters](https://github.com/simondlevy/Hackflight/wiki/L.03-Setting-PID-parameters)

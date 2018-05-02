@@ -66,4 +66,4 @@ forget to go back and flash the Hackflight sketch again once you're done!
 
 <hr>
 
-<b>Next</b>: [Power connection](https://github.com/simondlevy/Hackflight/wiki/H.-Power-connection)
+<b>Next</b>: [Power connection](https://github.com/simondlevy/Hackflight/wiki/L.08-Power-connection)

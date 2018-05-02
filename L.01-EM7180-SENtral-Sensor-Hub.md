@@ -34,4 +34,4 @@ directions in the tutorial to complete the calibration.
 
 <hr>
 
-<b>Next</b>: [Choosing a Receiver](https://github.com/simondlevy/Hackflight/wiki/B.-Choosing-a-receiver)
+<b>Next</b>: [Choosing a Receiver](https://github.com/simondlevy/Hackflight/wiki/L.02-Choosing-a-receiver)

@@ -53,4 +53,4 @@ of the sketch, you can spin each motor separately.
 
 <hr>
 
-<b>Next</b>: [Maiden flight](https://github.com/simondlevy/Hackflight/wiki/I.-Maiden-flight)
+<b>Next</b>: [Maiden flight](https://github.com/simondlevy/Hackflight/wiki/L.09-Maiden-flight)

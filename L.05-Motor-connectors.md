@@ -58,4 +58,4 @@ connectors.  For a really big, blobby bridge you may be better off using a
 
 <hr>
 
-<b>Next</b>: [Receiver connection](https://github.com/simondlevy/Hackflight/wiki/F.-Receiver-connection)
+<b>Next</b>: [Receiver connection](https://github.com/simondlevy/Hackflight/wiki/L.05-Receiver-connection)

@@ -13,5 +13,5 @@ indicating its startup sequence.
 
 <hr>
 
-<b>Next</b>: [Motor connectors](https://github.com/simondlevy/Hackflight/wiki/E.-Motor-connectors)
+<b>Next</b>: [Motor connectors](https://github.com/simondlevy/Hackflight/wiki/L.05-Motor-connectors)
 
