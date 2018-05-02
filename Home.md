@@ -71,7 +71,9 @@ Finally, you're going to add some OS-specific support allowing your computer to 
 Of course, no Arduino setup can be complete until you test your board with the beloved
 Blink sketch! Having launched the Arduino IDE, under <b>Tools/Board</b> choose 
 <b>Ladybug-L432KC</b> or <b>Butterfly-L433CC</b> and under <b>Tools/Port</b> select the serial port on which your
-board is connected.  Under <b>File/Examples/01. Basics</b> chose <b>Blink</b>.  For the Butterfly board, you're good to
+board is connected.  
+
+Under <b>File/Examples/01. Basics</b> chose <b>Blink</b>.  For the Butterfly board, you're good to
 go without any modification to the sketch.  For the Ladybug, save
 a copy of this sketch in a temporary location (like your Desktop), and change all instances of ```LED_BUILTIN``` to
 ```A1```.
