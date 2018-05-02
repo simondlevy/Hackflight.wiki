@@ -85,8 +85,8 @@ reconnect it while holding down the Boot button (labeled <b>BTN</b>), and try ag
 ## Next steps
 
 This ends the general section of our tutorial.  From now on we will focus on a specific board.  Choose the appropriate link
-below.
+below to continue.
 
 <hr>
 
-<b>Next</b>: [EM7810 SENtral Sensor Hub](https://github.com/simondlevy/Hackflight/wiki/A.-EM7180-SENtral-Sensor-Hub)
+<b>Next</b>: Ladybug: [EM7810 SENtral Sensor Hub](https://github.com/simondlevy/Hackflight/wiki/A.-EM7180-SENtral-Sensor-Hub)
