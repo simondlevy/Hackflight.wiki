@@ -89,4 +89,4 @@ below to continue.
 
 <hr>
 
-<b>Next</b>: Ladybug: [EM7810 SENtral Sensor Hub](https://github.com/simondlevy/Hackflight/wiki/L.01-Ladybug-EM7180-SENtral-Sensor-Hub)
+<b>Next</b>: Ladybug: [EM7810 SENtral Sensor Hub](https://github.com/simondlevy/Hackflight/wiki/L.01-EM7180-SENtral-Sensor-Hub)
