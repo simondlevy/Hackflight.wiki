@@ -1,9 +1,10 @@
-Welcome to the Hackflight wiki! Although the Hackflight [firmware](https://github.com/simondlevy/Hackflight/tree/master/src) is
+Welcome to the Hackflight wiki! Although the Hackflight
+[firmware](https://github.com/simondlevy/Hackflight/tree/master/src) is
 hardware-independent, our focus has shifted to the Arduino-compatible,
-STM32L4-based
-[Ladybug Flight Controller](https://www.tindie.com/products/TleraCorp/ladybug-flight-controller/).
-So getting up and flying with this controller will be the focus
-here.  
+STM32L4-based flight controllers: the [Ladybug Flight
+Controller](https://www.tindie.com/products/TleraCorp/ladybug-flight-controller/)
+and the (currently in development) Butterfly flight controllers So getting up
+and flying with this controller will be the focus here.  
 
 We suggest reading through the entire wiki first.  This will allow you
 to see what kinds of skills are required (soldering, Arduino) and what kinds of
@@ -37,7 +38,7 @@ persist after you download subsequent versions of the Arduino IDE.) Next, clone
 <b>Tools/Boards</b> you should see several new boards toward the bottom of the
 menu, including <b>Ladybug-L432KC</b>.
 
-Finally, you're going to add some OS-specific support allowing your computer to talk to the LadybugFC:
+Finally, you're going to add some OS-specific support allowing your computer to talk to the STM32L4 boards:
 
 ##### Linux
 
