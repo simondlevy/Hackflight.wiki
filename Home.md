@@ -79,7 +79,7 @@ a copy of this sketch in a temporary location (like your Desktop), and change al
 ```A1```.
 
 Flash the Blink sketch, and the LED on the board should start blinking on and
-off.  If you can't flash the sketch (countdown <i>10 9 .. 1 FAIL</i>), disconnect the LadybugFC,
+off.  If you can't flash the sketch (countdown <i>10 9 .. 1 FAIL</i>), disconnect the board,
 reconnect it while holding down the Boot button (labeled <b>BTN</b>), and try again.
 
 <hr>
