@@ -3,8 +3,10 @@ Welcome to the Hackflight wiki! Although the Hackflight
 hardware-independent, our focus has shifted to the Arduino-compatible,
 STM32L4-based flight controllers: the [Ladybug Flight
 Controller](https://www.tindie.com/products/TleraCorp/ladybug-flight-controller/)
-and the (currently in development) Butterfly flight controller. So getting up
-and flying with this controller will be the focus here.  
+and the (currently in development) Butterfly flight controller, built with
+the [Butterfly STM32L433 Development Board](https://www.tindie.com/products/TleraCorp/butterfly-stm32l433-development-board/). 
+So getting up
+and flying with these controllers will be the focus here.  
 
 We suggest reading through the entire wiki first.  This will allow you
 to see what kinds of skills are required (soldering, Arduino) and what kinds of
