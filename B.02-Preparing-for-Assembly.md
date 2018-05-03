@@ -49,6 +49,9 @@ foam will not.  If you don't have any such foam on hand, you can purchase an ine
 [paint brush](https://www.walmart.com/ip/Nour-8500-D1-Paint-Brush-1-in-Foam-Polyester/23217901)
 from your local hardware store or Walmart for under a dollar.
 
+From your block of open-cell foam you, use a sharp pair of scissors or an X-Acto knife to cut off a very
+small (around 8&times;
+
 <hr>
 
 <b>Next</b>: [Assembling the Board](https://github.com/simondlevy/Hackflight/wiki/B.03-Assembling-the-Board)
