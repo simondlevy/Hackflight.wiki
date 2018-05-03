@@ -7,6 +7,7 @@ can load the firmware and test it.  The good news is, there are very few compone
 
 1. The [Butterfly STM32L433 Development Board](https://www.tindie.com/products/TleraCorp/butterfly-stm32l433-development-board/) itself.
 2. The [MPU9250 add-on shield](https://www.tindie.com/products/onehorse/mpu9250-teensy-3x-add-on-shields/), <b>Mini</b> version (not Micro!)
+Although originally designed for the Teensy board, this shield works just as well with the Butterfly.
 3. The [ButteflfyFC](https://oshpark.com/shared_projects/1HY8Qm8i) Printed Circuit Board
 4. [Breakaway header pins](https://www.sparkfun.com/products/116)
 
