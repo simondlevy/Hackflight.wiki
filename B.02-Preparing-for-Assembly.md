@@ -31,7 +31,7 @@ an excellent way of doing this.  As shown in the image below, you should attach 
 * MPU9250 SDA to Butterfly SDA (pin 20)
 * MPU9250 INT (interrupt) to Butterfly pin 8
 
-<img src="XXX">
+<img src="images/XXX">
 
 ## Protecting the barometer
 
@@ -39,7 +39,7 @@ In addition to the MPU9250 intertial measurement unit (IMU), the MPU92050 add-on
 which can be used to estimate altitude.  Because air current can affect the accuracy of the barometer's
 readings, it is a good idea to cover the barometer with some open-cell foam like the packing foam shown below:
 
-<img src="foam.jpg">
+<img src="images/foam.jpg">
 
 
 <hr>
