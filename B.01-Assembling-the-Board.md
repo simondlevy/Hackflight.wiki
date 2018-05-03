@@ -13,9 +13,14 @@ Although originally designed for the Teensy board, this shield works just as wel
 
 If you want to experiment with additional sensors, you might subsitute
 
-5. [long breakaway headers](https://www.sparkfun.com/products/12693) 
+5. [Long breakaway headers](https://www.sparkfun.com/products/12693) 
 
-for the normal-length ones.
+for the normal-length ones.  If you prefer to work with a DSMX-compatible receiver like the 
+[Lemon RX Satellite](https://www.amazon.com/gp/product/B00SUM3H6O/ref=oh_aui_search_detailpage?ie=UTF8&psc=1), 
+you might also want to order
+
+6. [JST B3B-ZR connectors](https://www.digikey.com/product-detail/en/jst-sales-america-inc/B3B-ZR(LF)(SN)/455-1658-ND/926565)
+
 <hr>
 
 <b>Next</b>: [](https://github.com/simondlevy/Hackflight/wiki/B.02-)
