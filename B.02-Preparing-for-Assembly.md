@@ -2,11 +2,16 @@
 
 ## Preparing for assembly
 
-Before assembling the parts, you'll want to take two preliminary steps
+Before assembling the parts, you'll want to take two preliminary steps.
 
 First, using some [.032" diameter solder](https://www.amazon.com/gp/product/B000G36BYU/ref=oh_aui_search_detailpage?ie=UTF8&psc=1), solder
 a bridge across the jumpers on top of the MPU9250 board, as shown below.  Doing this will allow you to use the internal I<sup>2</sup>C pull-up
-resistors on the Butterfly.
+resistors on the Butterfly.  To hold the board in place while you solder the connectors, you can use a 
+[Helping Hand](https://www.amazon.com/SE-MZ101B-Helping-Magnifying-Glass/dp/B000RB38X8/ref=sr_1_3?ie=UTF8&qid=1504559137&sr=8-3&keywords=helping+hands), but make sure to cushion the clip first with some 
+[heat-shrink tubing](https://www.amazon.com/gp/product/B00Q7V49RQ/ref=oh_aui_search_detailpage?ie=UTF8&psc=1),
+and make sure it isn't gripping the delicate MOSFETs on the bottom side of the board:
+
+
 
 <img src="images/mpu9250bridge.jpg">
 
