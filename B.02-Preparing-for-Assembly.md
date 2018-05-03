@@ -39,7 +39,7 @@ In addition to the MPU9250 intertial measurement unit (IMU), the MPU92050 add-on
 which can be used to estimate altitude.  Because air current can affect the accuracy of the barometer's
 readings, it is a good idea to cover the barometer with some open-cell foam like the packing foam shown below.
 This kind of foam will allow the barometer to &ldquo;breathe&rdquo; (sense pressure variations in the air),
-while dampening down rapid fluctuations to do propeller wash and the like.
+while dampening down rapid pressure fluctuations caused by propeller wash and the like.
 
 <img src="images/foam.jpg">
 
