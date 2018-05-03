@@ -17,6 +17,20 @@ you can use a [solder sucker](https://www.amazon.com/gp/product/B003FHYL7I/ref=o
 
 <img src="images/mpu9250bridge.jpg">
 
+## Testing the connection
+
+Although the boards we've ordered from Pesky Products and Tlera Corp have always worked as advertised, designer Kris Winer recommends
+testing the boards before soldering them together.  We've found [hook test leads](https://www.sparkfun.com/products/501) to be
+an excellent way of doing this.  As shown in the image below, you should attach the leads as follows:
+
+* MPU9250 GND to Butterfly GND
+* MPU9250 3.3V to Butterfly 3.3V
+* MPU9250 SCL to Butterfly SCL (pin 21)
+* MPU9250 SDA to Butterfly SDA (pin 20)
+* MPU9250 INT (interrupt) to Butterfly pin 8
+
+<img src="XXX">
+
 <hr>
 
 <b>Next</b>: [Assembling the Board](https://github.com/simondlevy/Hackflight/wiki/B.03-Assembling-the-Board)
