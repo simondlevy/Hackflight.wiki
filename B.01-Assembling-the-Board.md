@@ -6,7 +6,7 @@ Unlike the LadybugFC, which uses surface-mount components, the ButterflyFC curre
 can load the firmware and test it.  The good news is, there are very few components to order:
 
 1. The [Butterfly STM32L433 Development Board](https://www.tindie.com/products/TleraCorp/butterfly-stm32l433-development-board/) itself.
-2. The [MPU9250 add-on shield](https://www.tindie.com/products/onehorse/mpu9250-teensy-3x-add-on-shields/)
+2. The [MPU9250 add-on shield](https://www.tindie.com/products/onehorse/mpu9250-teensy-3x-add-on-shields/), <b>Mini</b> version (not Micro!)
 3. The [ButteflfyFC](https://oshpark.com/shared_projects/1HY8Qm8i) Printed Circuit Board
 
 <hr>
