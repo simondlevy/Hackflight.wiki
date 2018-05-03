@@ -1,7 +1,7 @@
 Welcome to the Hackflight wiki! Although the Hackflight
 [firmware](https://github.com/simondlevy/Hackflight/tree/master/src) is
 hardware-independent, our focus has shifted to the Arduino-compatible,
-STM32L4-based flight controllers: the [Ladybug Flight
+STM32L4-based boards from Tlera Corporation: the [Ladybug Flight
 Controller](https://www.tindie.com/products/TleraCorp/ladybug-flight-controller/)
 and the (currently in development) Butterfly flight controller, built with
 the [Butterfly STM32L433 Development Board](https://www.tindie.com/products/TleraCorp/butterfly-stm32l433-development-board/). 
