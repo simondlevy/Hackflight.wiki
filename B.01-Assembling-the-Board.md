@@ -2,6 +2,12 @@
 
 <p>
 
+Unlike the LadybugFC, which uses surface-mount components, the ButterflyFC currently must be assembled from components before you
+can load the firmware and test it.  The good news is, there are very few components to order:
+
+1. The [Butterfly STM32L433 Development Board](https://www.tindie.com/products/TleraCorp/butterfly-stm32l433-development-board/) itself.
+2. The MPU9250 add-on interial-measurement board
+
 <hr>
 
 <b>Next</b>: [](https://github.com/simondlevy/Hackflight/wiki/B.02-)
