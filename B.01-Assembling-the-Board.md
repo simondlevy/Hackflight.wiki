@@ -7,6 +7,7 @@ can load the firmware and test it.  The good news is, there are very few compone
 
 1. The [Butterfly STM32L433 Development Board](https://www.tindie.com/products/TleraCorp/butterfly-stm32l433-development-board/) itself.
 2. The MPU9250 add-on interial-measurement board
+3. The [ButteflfyFC](https://oshpark.com/shared_projects/1HY8Qm8i) Printed Circuit Board
 
 <hr>
 
