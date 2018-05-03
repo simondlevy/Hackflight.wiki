@@ -93,5 +93,5 @@ below to continue.
 
 <b>Next</b>: 
 <br>Ladybug: [EM7810 SENtral Sensor Hub](https://github.com/simondlevy/Hackflight/wiki/L.01-EM7180-SENtral-Sensor-Hub)
-<br>Butterfly: [Assembling the Board](https://github.com/simondlevy/Hackflight/wiki/B.01-Assembling-the-Board)
+<br>Butterfly: [Bill of Materials](https://github.com/simondlevy/Hackflight/wiki/B.01-Bill-of-Materials)
 
