@@ -1,5 +1,7 @@
 <img src="images/butterflyfc.png">
 
+<p>
+
 Before assembling the parts, you'll want to take a few preliminary steps.
 
 ## Soldering a jumper
