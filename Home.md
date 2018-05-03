@@ -90,6 +90,6 @@ below to continue.
 <hr>
 
 <b>Next</b>: 
-<p>Ladybug: [EM7810 SENtral Sensor Hub](https://github.com/simondlevy/Hackflight/wiki/L.01-EM7180-SENtral-Sensor-Hub)
-<p>Butterfly: [Assembling the Board](https://github.com/simondlevy/Hackflight/wiki/B.01-Assembling-the-Board)
+<br>Ladybug: [EM7810 SENtral Sensor Hub](https://github.com/simondlevy/Hackflight/wiki/L.01-EM7180-SENtral-Sensor-Hub)
+<br>Butterfly: [Assembling the Board](https://github.com/simondlevy/Hackflight/wiki/B.01-Assembling-the-Board)
 
