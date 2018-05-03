@@ -8,4 +8,6 @@ First, using some [.032" diameter solder](https://www.amazon.com/gp/product/B000
 a bridge across the jumpers on top of the MPU9250 board, as shown below.  Doing this will allow you to use the internal I<sup>2</sup>C pull-up
 resistors on the Butterfly.
 
+<hr>
+
 <b>Next</b>: [Assembling the Board](https://github.com/simondlevy/Hackflight/wiki/B.03-Assembling-the-Board)
