@@ -37,10 +37,17 @@ an excellent way of doing this.  As shown in the image below, you should attach 
 
 In addition to the MPU9250 intertial measurement unit (IMU), the MPU92050 add-on board also has a barometer,
 which can be used to estimate altitude.  Because air current can affect the accuracy of the barometer's
-readings, it is a good idea to cover the barometer with some open-cell foam like the packing foam shown below:
+readings, it is a good idea to cover the barometer with some open-cell foam like the packing foam shown below.
+This kind of foam will allow the barometer to &ldquo;breathe&rdquo; (sense pressure variations in the air),
+while dampening down rapid fluctuations to do propeller wash and the like.
 
 <img src="images/foam.jpg">
 
+If you have some foam material on hand and are not sure whether it's open-cell, an easy test is to put it
+to your lips and try to blow through it.  Open-cell foam will allow air to pass through, whereas closed-cell
+foam will not.  If you don't have any such foam on hand, you can purchase an inexpensive foam 
+[paint brush](https://www.walmart.com/ip/Nour-8500-D1-Paint-Brush-1-in-Foam-Polyester/23217901)
+from your local hardware store or Walmart for under a dollar.
 
 <hr>
 
