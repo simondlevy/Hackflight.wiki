@@ -21,4 +21,4 @@ you might also want to order
 which allow you to attach your receiver using these handy 
 [cables](https://micro-motor-warehouse.com/collections/flight-controllers/products/alien-receiver-cable).
 
-<b>Next</b>: [Preparing for Assembly](https://github.com/simondlevy/Hackflight/wiki/B.02-Preparing-for-Assembly.md)
+<b>Next</b>: [Preparing for Assembly](https://github.com/simondlevy/Hackflight/wiki/B.02-Preparing-for-Assembly)
