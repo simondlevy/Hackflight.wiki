@@ -19,8 +19,10 @@ you can use a [solder sucker](https://www.amazon.com/gp/product/B003FHYL7I/ref=o
 
 ## Testing the connection
 
-Although the boards we've ordered from Pesky Products and Tlera Corp have always worked as advertised, designer Kris Winer recommends
-testing the boards before soldering them together.  We've found [hook test leads](https://www.sparkfun.com/products/501) to be
+Although the boards we've ordered from Pesky Products and Tlera Corp have
+always worked as advertised, designer Kris Winer recommends testing the boards
+before soldering them together.  We've found [hook test
+leads](https://www.sparkfun.com/products/501) to be
 an excellent way of doing this.  As shown in the image below, you should attach the leads as follows:
 
 * MPU9250 GND to Butterfly GND
@@ -30,6 +32,15 @@ an excellent way of doing this.  As shown in the image below, you should attach 
 * MPU9250 INT (interrupt) to Butterfly pin 8
 
 <img src="XXX">
+
+## Protecting the barometer
+
+In addition to the MPU9250 intertial measurement unit (IMU), the MPU92050 add-on board also has a barometer,
+which can be used to estimate altitude.  Because air current can affect the accuracy of the barometer's
+readings, it is a good idea to cover the barometer with some open-cell foam like the packing foam shown below:
+
+<img src="foam.jpg">
+
 
 <hr>
 
