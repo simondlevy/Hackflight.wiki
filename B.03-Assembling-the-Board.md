@@ -17,8 +17,8 @@ small [vise](https://www.toolbarn.com/bessey-bv-vb.html/?utm_source=google&utm_t
 
 <img src="images/vise.jpg">  
 
-Once you've soldered both sides of the corners of the MPU9250 board (Butterfly
-pins 8, 12, 13, and 20 in the image above), you can remove the rubber band and solder the 
+Once you've soldered the corners of the MPU9250 board (Butterfly
+pins 8, 12, 13, and 20 in the image above) on both sides, you can remove the rubber band and solder the 
 two-pin header (3.3V and GND).  Finally, holding the assembly away from your
 eyes to avoid flying debris, (e.g., in a trash can), use a pair of 
 [diagonal micro-cutters](https://www.amazon.com/Hakko-CHP-170-Micro-Cutter/dp/B076M3ZHBV/ref=sr_1_3?ie=UTF8&qid=1525394324&sr=8-3&keywords=diagonal+cutters) to snip off the
