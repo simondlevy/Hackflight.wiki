@@ -50,7 +50,15 @@ foam will not.  If you don't have any such foam on hand, you can purchase an ine
 from your local hardware store or Walmart for under a dollar.
 
 From your block of open-cell foam you, use a sharp pair of scissors or an X-Acto knife to cut off a very
-small (around 8&times;
+small (around 8&times;6&times;5mm) block.  Then, using 
+[E6000](https://www.amazon.com/E6000-237032-Craft-Adhesive-Clear/dp/B004BPHQWU) or a similar
+non-conductive adhesive, glue this foam block as shown to the bottom of the
+Butterfly board:
+
+<img src="images/foamglued.jpg">
+
+Gluing the foam to the Butterfly, rather than to the MPU9250 add-on board, allows you avoid getting glue
+into the barometer.
 
 <hr>
 
