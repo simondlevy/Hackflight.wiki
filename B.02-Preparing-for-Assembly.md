@@ -31,7 +31,7 @@ an excellent way of doing this.  As shown in the image below, you should attach 
 * MPU9250 SDA to Butterfly SDA (pin 20)
 * MPU9250 INT (interrupt) to Butterfly pin 8
 
-<img src="images/XXX">
+<img src="images/hook_test.jpg">
 
 ## Protecting the barometer
 
