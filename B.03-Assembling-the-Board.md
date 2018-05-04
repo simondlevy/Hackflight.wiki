@@ -15,6 +15,7 @@ the boards and the plastic anchors on the headers.
 To solder the components together, we found it helpful to secure them (gently!) in a 
 small [vise](https://www.toolbarn.com/bessey-bv-vb.html/?utm_source=google&utm_term=&utm_campaign=CPCS+-+Shopping&utm_medium=cpc&utm_content=lyz9ef9r_pcrid_90615792974_pkw_PLA_pmt_b_pdv_c_) with rubber grips:
 
+<img src="images/vise.jpg">  
 
 <hr>
 
