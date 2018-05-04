@@ -17,8 +17,10 @@ small [vise](https://www.toolbarn.com/bessey-bv-vb.html/?utm_source=google&utm_t
 
 <img src="images/vise.jpg">  
 
-Having soldered the Butterfly + MPU9250 &ldquo;sandwich&rdquo; on both sides, remove the rubber band and snip off
-the protruding pins:
+Once you've soldered both sides of the corners of the MPU9250 board (Butterfly
+pins 8, 12, 13, and 20 in the image above), you can remove the rubber band and solder the 
+two-pin header (3.3V and GND).  Finally, strip off the protruing pins to complete this first half
+of the assembly:
 
 <img src="images/butterfly_with_mpu9250.jpg">
 
