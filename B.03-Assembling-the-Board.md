@@ -17,6 +17,11 @@ small [vise](https://www.toolbarn.com/bessey-bv-vb.html/?utm_source=google&utm_t
 
 <img src="images/vise.jpg">  
 
+Having soldered the Butterfly + MPU9250 &ldquo;sandwich&rdquo; on both sides, remove the rubber band and snip off
+the protruding pins:
+
+<img src="images/butterfly_with_mpu9250.jpg">
+
 <hr>
 
 <b>Next</b>: [](https://github.com/simondlevy/Hackflight/wiki/B.02-)
