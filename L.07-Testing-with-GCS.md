@@ -20,9 +20,9 @@ shortcut to hackflight.exe on your Desktop.
 
 For other operating systems (or to develop GCS yourself), you'll need to install:
 
-* Python 2.7 (We're working on a Python3 version!)
+* Python
 
-* pySerial for Python 2.7
+* pySerial
 
 * MSPPG, a parser generator for the Multiwii
 Serial Protocol (MSP) messages used by the Hackflight firmware.  After cloning
