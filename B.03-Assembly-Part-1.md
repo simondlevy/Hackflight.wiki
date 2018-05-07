@@ -27,4 +27,6 @@ protruing pins:
 <img src="images/butterfly_with_mpu9250.jpg">
 
 <hr>
-<b>Next</b>: [Assembling the Board, Part 2](https://github.com/simondlevy/Hackflight/wiki/B.04-Assembling-the-Board-Part-2)
+
+<b>Next</b>: [Assembling the Board, Part 2](https://github.com/simondlevy/Hackflight/wiki/B.04-Assembly-Part-2)
+

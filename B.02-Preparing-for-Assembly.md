@@ -62,4 +62,4 @@ into the barometer.
 
 <hr>
 
-<b>Next</b>: [Assembling the Board](https://github.com/simondlevy/Hackflight/wiki/B.03-Assembling-the-Board-Part-1)
+<b>Next</b>: [Assembling the Board](https://github.com/simondlevy/Hackflight/wiki/B.03-Assembly-Part-1)
