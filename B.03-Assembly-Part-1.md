@@ -28,5 +28,4 @@ protruing pins:
 
 <hr>
 
-<b>Next</b>: [Assembling the Board, Part 2](https://github.com/simondlevy/Hackflight/wiki/B.04-Assembly-Part-2)
-
+<b>Next</b>: [Assembly Part 2](https://github.com/simondlevy/Hackflight/wiki/B.04-Assembly-Part-2)
