@@ -6,7 +6,7 @@ version that does not have the <i>Butterfly Flight Controller</i> logo stencille
 To get the pin headers to fit onto the Butterfly dev board, we found it necessary to sand down the plastic mount
 at one end of each header 
 strip.  ([2000 Grit wet-or-dry sandpaper](https://www.amazon.com/3M-32044-Imperial-Wetordry-Sheet/dp/B0002MSY90) 
-worked well.) Then, inserting the end nearest the USB first, the headers fit snugly onto the
+worked well.) Then, inserting the end nearest the USB first, the headers snapped neatly onto the
 Butterfly:
 
 <img src="images/snapon.jpg">
