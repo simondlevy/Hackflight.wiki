@@ -22,7 +22,7 @@ pins 8, 12, 13, and 20 in the image above) on both sides, you can remove the rub
 two-pin header (3.3V and GND).  Finally, holding the assembly away from your
 eyes to avoid flying debris, (e.g., in a trash can), use a pair of 
 [diagonal micro-cutters](https://www.amazon.com/Hakko-CHP-170-Micro-Cutter/dp/B076M3ZHBV/ref=sr_1_3?ie=UTF8&qid=1525394324&sr=8-3&keywords=diagonal+cutters) to snip off the
-protruing pins:
+protruding pins:
 
 <img src="images/butterfly_with_mpu9250.jpg">
 
