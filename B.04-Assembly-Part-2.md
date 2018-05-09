@@ -13,6 +13,11 @@ that we attached to secure the Butterfly to the PCB:
 
 <img src="images/snapon-vhb.jpg">
 
+Once you've soldered the MPU9250 to the Butterfly, you can use the VHB tape to affix the MPU9250/Butterfly 
+sandwich to the PCB:
+
+<img src="images/together.mpg">
+
 <hr>
 
 <b>Next</b>: [](https://github.com/simondlevy/Hackflight/wiki/B.05-)
