@@ -20,6 +20,13 @@ sandwich to the PCB:
 
 <img src="images/together.jpg">
 
+All that remains to do is solder on the two-pin header for power, the four-pin header for the motors, and
+either a three-pin header for SBUS receivers or a
+[JST B3B-ZR connectors](https://www.digikey.com/product-detail/en/jst-sales-america-inc/B3B-ZR(LF)(SN)/455-1658-ND/926565)
+if you prefer to use a DSMX receiver.  In the image below we've chosen the SBUS option:
+
+<img src="images/completed.jpg">
+
 <hr>
 
 <b>Next</b>: [](https://github.com/simondlevy/Hackflight/wiki/B.05-)
