@@ -16,7 +16,7 @@ that we attached to secure the Butterfly to the PCB:
 Once you've soldered the MPU9250 to the Butterfly, you can use the VHB tape to affix the MPU9250/Butterfly 
 sandwich to the PCB:
 
-<img src="images/together.mpg">
+<img src="images/together.jpg">
 
 <hr>
 
