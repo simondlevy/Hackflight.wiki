@@ -33,11 +33,11 @@ an excellent way of doing this.  As shown in the image below, you should attach 
 
 <img src="images/hook_test.jpg">
 
-Before attempting to read data from the MPU9250, you should run an I<sup>2</sup>C scanning sketch like
+Before attempting to read data from the MPU9250 add-on board, you should run an I<sup>2</sup>C scanning sketch like
 [this one](https://github.com/simondlevy/Smart_I2C_Scanner) to make sure that the Butterfly is detecting
-the MPU9250.  If everything's working, running this sketch should show I<sup>2</sup>C the address 
+the devices on the board.  If everything's working, running this sketch should show I<sup>2</sup>C the address 
 <b>0x68</b> for the MPU9250 itself, and <b>0x76</b> for the MS5637 pressure sensor (a.k.a. barometer) that
-comes with the MPU9250 add-on board.
+comes with the board.
 
 Once you've successfully detected these two devices on the add-on board, you should close the Arduino IDE, download 
 [this library](https://github.com/simondlevy/MPU9250) into your Arduino libraries folder, re-open the IDE,
