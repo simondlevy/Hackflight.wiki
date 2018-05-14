@@ -25,13 +25,24 @@ before soldering them together.  We've found [hook test
 leads](https://www.sparkfun.com/products/501) to be
 an excellent way of doing this.  As shown in the image below, you should attach the leads as follows:
 
-* MPU9250 GND to Butterfly GND
-* MPU9250 3.3V to Butterfly 3.3V
-* MPU9250 SCL to Butterfly SCL (pin 21)
-* MPU9250 SDA to Butterfly SDA (pin 20)
-* MPU9250 INT (interrupt) to Butterfly pin 8
+* MPU9250 GND to Butterfly GND (black lead)
+* MPU9250 3.3V to Butterfly 3.3V (red lead)
+* MPU9250 SCL to Butterfly SCL (pin 21, yellow lead)
+* MPU9250 SDA to Butterfly SDA (pin 20, green lead)
+* MPU9250 INT (interrupt) to Butterfly pin 8 (blue lead)
 
 <img src="images/hook_test.jpg">
+
+Before attempting to read data from the MPU9250, you should run an I<sup>2</sup>C scanning sketch like
+[this one](https://github.com/simondlevy/Smart_I2C_Scanner) to make sure that the Butterfly is detecting
+the MPU9250.  If everything's working, running this sketch should show I<sup>2</sup>C the address 
+<b>0x68</b> for the MPU9250 itself, and <b>0x76</b> for the MS5637 pressure sensor (a.k.a. barometer) that
+comes with the MPU9250 add-on board.
+
+Once you've successfully detected these two devices on the add-on board, you should close the Arduino IDE, download 
+[this library](https://github.com/simondlevy/MPU9250) into your Arduino libraries folder, re-open the IDE,
+and upload the <b>File / Examples / MPU9250 / PassthruTest</b> sketch onto your Butterfly.  This sketch will allow
+you to calibrate the magenometer on the MPU9520 and will then report sensor readings at one-second intervals.
 
 ## Protecting the barometer
 
