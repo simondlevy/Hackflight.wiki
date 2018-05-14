@@ -20,12 +20,14 @@ sandwich to the PCB:
 
 <img src="images/together.jpg">
 
-All that remains to do is solder on the two-pin header for power, the four-pin header for the motors, and
-either a three-pin header for SBUS receivers or a
+All that remains to do is solder on the two-pin header for power, the four-pin
+header for the motors, and either a three-pin header for SBUS receivers or a
 [JST B3B-ZR connectors](https://www.digikey.com/product-detail/en/jst-sales-america-inc/B3B-ZR(LF)(SN)/455-1658-ND/926565)
-if you prefer to use a DSMX receiver.  In the image below we've chosen the SBUS option:
+if you prefer to use a DSMX receiver.  In the image below we've shown both receiver options.  Note the
+orientation of the the B3B-ZR connector, whose polarity you don't want to get backwards.  The two 
+little holes on the side of the connector should face outwards.
 
-<img src="images/completed.jpg">
+<img src="images/completed_dsmx.jpg">
 
 <hr>
 
