@@ -78,7 +78,7 @@ board is connected.
 Under <b>File/Examples/01. Basics</b> chose <b>Blink</b>.  For the Butterfly board, you're good to
 go without any modification to the sketch.  For the Ladybug, save
 a copy of this sketch in a temporary location (like your Desktop), and change all instances of ```LED_BUILTIN``` to
-```A1```.
+```A4```.
 
 Flash the Blink sketch, and the LED on the board should start blinking on and
 off.  If you can't flash the sketch (countdown <i>10 9 .. 1 FAIL</i>), disconnect the board,
