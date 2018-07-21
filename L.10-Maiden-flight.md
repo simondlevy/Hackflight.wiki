@@ -19,7 +19,4 @@ the pitch of each propeller: the <i>leading edge</i> (high edge of the blade) of
 direction it will spin to create lift.
 
 Once you've connected the battery to the LadybugFC and placed the vehicle on
-the ground, you can arm the board in the most common way, by pushing the
-collective (left) stick to its extreme lower-right position.  The LED will turn
-on, indicating that the board is armed.  Disarm by moving the same stick to
-lower-left.  
+the ground, you can arm the board by moving the throttle to its lowest position, then flipping down the Auxiliary Switch 2.  Disarming by flipping Aux2 back up.
