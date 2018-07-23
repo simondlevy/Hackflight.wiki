@@ -30,7 +30,8 @@ that will work with these and other ARM Cortex boards.
 
 If you haven't already cloned the Hackflight
 [repository](https://github.com/simondlevy/Hackflight) into your
-<b>Arduino/libraries</b> folder, do that now. (Typically, your <b>Arduino</b>
+<b>Arduino/libraries</b> folder, do that now.  You will also need to clone
+[this](https://github.com/simondlevy/CrossPlatformI2C) repository for sensor support. (Typically, your <b>Arduino</b>
 folder is in your <b>Documents</b> folder on Windows and OS X, and in your home
 folder on Linux.  Keeping your hardware support and libraries in this folder,
 instead of in the Arduino IDE installation folder, will ensure that they
