@@ -15,7 +15,7 @@ recommended are indicated with an asterisk.
 
 ## Arduino setup
 
-<img src="images/screenshot.png" width=500>
+<img src="images/screenshot2.png" width=500>
 
 <p>
 
@@ -39,7 +39,7 @@ persist after you download subsequent versions of the Arduino IDE.) Next, clone
 [this repository](https://github.com/simondlevy/grumpyoldpizza) into your
 <b>Arduino/hardware</b> folder. Launch the Arduino IDE and under
 <b>Tools/Boards</b> you should see several new boards toward the bottom of the
-menu, including <b>Ladybug-L432KC</b> and <b>Butterfly-L433CC</b>.
+menu, including <b>Ladybug Flight Controller</b> and <b>Butterfly-L433CC</b>.
 
 Finally, you're going to add some OS-specific support allowing your computer to talk to the STM32L4 boards:
 
