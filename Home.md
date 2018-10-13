@@ -1,12 +1,9 @@
 Welcome to the Hackflight wiki! Although the Hackflight
 [firmware](https://github.com/simondlevy/Hackflight/tree/master/src) is
 hardware-independent, our focus has shifted to the Arduino-compatible,
-STM32L4-based boards from Tlera Corporation: the [Ladybug Flight
-Controller](https://www.tindie.com/products/TleraCorp/ladybug-flight-controller/)
-and the (currently in development) Butterfly flight controller, built with
-the [Butterfly STM32L433 Development Board](https://www.tindie.com/products/TleraCorp/butterfly-stm32l433-development-board/). 
-So getting up
-and flying with these controllers will be the focus here.  
+STM32L4-based boards currently, the [Ladybug Flight
+Controller](https://www.tindie.com/products/TleraCorp/ladybug-flight-controller/).
+So getting up and flying with this controller will be the focus here.  
 
 We suggest reading through the entire wiki first.  This will allow you
 to see what kinds of skills are required (soldering, Arduino) and what kinds of
@@ -39,7 +36,7 @@ persist after you download subsequent versions of the Arduino IDE.) Next, clone
 [this repository](https://github.com/simondlevy/grumpyoldpizza) into your
 <b>Arduino/hardware</b> folder. Launch the Arduino IDE and under
 <b>Tools/Boards</b> you should see several new boards toward the bottom of the
-menu, including <b>Ladybug Flight Controller</b> and <b>Butterfly-L433CC</b>.
+menu, including <b>Ladybug Flight Controller</b>.
 
 Finally, you're going to add some OS-specific support allowing your computer to talk to the STM32L4 boards:
 
@@ -73,12 +70,11 @@ Finally, you're going to add some OS-specific support allowing your computer to 
 
 Of course, no Arduino setup can be complete until you test your board with the beloved
 Blink sketch! Having launched the Arduino IDE, under <b>Tools/Board</b> choose 
-<b>Ladybug-L432KC</b> or <b>Butterfly-L433CC</b> and under <b>Tools/Port</b> select the serial port on which your
+<b>Ladybug Flight Controller</b> and under <b>Tools/Port</b> select the serial port on which your
 board is connected.  
 
-Under <b>File/Examples/01. Basics</b> chose <b>Blink</b>.  For the Butterfly board, you're good to
-go without any modification to the sketch.  For the Ladybug, save
-a copy of this sketch in a temporary location (like your Desktop), and change all instances of ```LED_BUILTIN``` to
+Under <b>File/Examples/01. Basics</b> chose <b>Blink</b>.  
+Save a copy of this sketch in a temporary location (like your Desktop), and change all instances of ```LED_BUILTIN``` to
 ```A4```.
 
 Flash the Blink sketch, and the LED on the board should start blinking on and
@@ -93,6 +89,5 @@ below to continue.
 <hr>
 
 <b>Next</b>: 
-<br>Ladybug: [EM7810 SENtral Sensor Hub](https://github.com/simondlevy/Hackflight/wiki/L.01-EM7180-SENtral-Sensor-Hub)
-<br>Butterfly: [Bill of Materials](https://github.com/simondlevy/Hackflight/wiki/B.01-Bill-of-Materials)
+<br>[EM7810 SENtral Sensor Hub](https://github.com/simondlevy/Hackflight/wiki/L.01-EM7180-SENtral-Sensor-Hub)
 
