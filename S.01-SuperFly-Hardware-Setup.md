@@ -24,7 +24,7 @@ more clearance on the bottom for attaching the SuperFly to the airframe.
 
 Once you've got the pin headers and power connector soldered on, you're going to need a way of connecting the 
 pin headers to a [USB-to-TTL adapter](https://www.amazon.com/KNACRO-CP2102-Module-Download-Converter/dp/B0721B3HMD/)
-(commonly called an FTDI Adapter, after the company that makes several
+(commonly called an <i>FTDI Adapter</i>, after the company that makes several
 popular versions), so you can program and test your SuperFly on your computer. A set of 
 [https://www.adafruit.com/product/1919](Female-Female 2.54 to 2.0mm Jumper Wires) serves the purpose nicely.
 These wires come in pairs, so to ground out the SDA line for flashing the firmware onto the SuperFly,
