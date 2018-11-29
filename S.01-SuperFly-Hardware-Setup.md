@@ -6,7 +6,7 @@ Here's a photo of the SuperFly, with the
 [2mm-pitch break-apart male header pins](https://www.adafruit.com/product/2671)
 I used for the connection:
 
-<img src="images/2mm-headers.jpg">
+<img src="images/2mm_headers.jpg">
 
 <p>
 
