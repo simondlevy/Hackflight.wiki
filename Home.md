@@ -7,5 +7,6 @@ Tlera Corp., and the [SuperFly](https://www.tindie.com/products/onehorse/superfl
 Hackable ESP8266 Flight Controller from Pesky Products. So getting up and
 flying with those two boards will be the focus here.  
 
-For the Ladybug, begin [here](L.00-Arduino-Setup.md).  For the SuperFly, begin [here]().
+For the Ladybug, begin [here](https://github.com/simondlevy/Hackflight/wiki/L.00-Arduino-Setup).  For the SuperFly,
+begin [here]().
 
