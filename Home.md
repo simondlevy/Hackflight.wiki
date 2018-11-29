@@ -1,6 +1,6 @@
 Welcome to the Hackflight wiki! Although the Hackflight
 [firmware](https://github.com/simondlevy/Hackflight/tree/master/src) is
-hardware-independent, our focus has shifted to 32-bit Arduino-compatible
+hardware-independent, our focus has shifted to 32-bit Arduino-compatible flight-control
 boards: currently, the [Ladybug Flight
 Controller](https://www.tindie.com/products/TleraCorp/ladybug-flight-controller/) from
 Tlera Corp., and the [SuperFly](https://www.tindie.com/products/onehorse/superfly-hackable-esp8266-flight-controller/)
