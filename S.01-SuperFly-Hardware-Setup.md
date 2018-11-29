@@ -26,7 +26,7 @@ Once you've got the pin headers and power connector soldered on, you're going to
 pin headers to a [USB-to-TTL adapter](https://www.amazon.com/KNACRO-CP2102-Module-Download-Converter/dp/B0721B3HMD/)
 (commonly called an <i>FTDI Adapter</i>, after the company that makes several
 popular versions), so you can program and test your SuperFly on your computer. A set of 
-[https://www.adafruit.com/product/1919](Female-Female 2.54 to 2.0mm Jumper Wires) serves the purpose nicely.
+[Female-Female 2.54 to 2.0mm Jumper Wires](https://www.adafruit.com/product/1919) serves the purpose nicely.
 These wires come in pairs, so to ground out the SDA line for flashing the firmware onto the SuperFly,
 I soldered an additional 2.54mm wire to one of the pairs:
 
