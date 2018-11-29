@@ -9,5 +9,5 @@ flying with those two boards will be the focus here.
 
 For the Ladybug, begin [here](https://github.com/simondlevy/Hackflight/wiki/L.00-Arduino-Setup).  For the SuperFly,
 first set up [ESP8266 support](https://github.com/esp8266/Arduino) for Arduino; then, start 
-[here](https://github.com/simondlevy/Hackflight/wiki/S.01-Hardware-Setup).
+[here](https://github.com/simondlevy/Hackflight/wiki/S.01-SuperFly-Hardware-Setup).
 
