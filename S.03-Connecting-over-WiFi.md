@@ -24,6 +24,9 @@ you can run this program, you'll need to take the following additional steps:
 4. After plugging in your controller, run the <b>tester.py</b> script in the <b>PySticks</b> directory,
 to make sure that your controller is working correctly with PySticks.
 
+Now you're ready to connect to the SuperFly and do the first pre-flight check.  After connecting to the
+SuperFly wifi network from your computer, 
+
 <p>
 
 <b>Next</b>: [](https://github.com/simondlevy/Hackflight/wiki/S.04-)
