@@ -18,11 +18,18 @@ you can run this program, you'll need to take the following additional steps:
 
 2. Clone the [PySticks](https://github.com/simondlevy/PySticks) repository
 
-3. From a command (terminal) window, change to the <b>PySticks</b> directory and run the command
-<tt>python3 setup.py install</tt> (Windows) or <tt>sudo python3 setup.py install</tt> (Linux).
+3. From a command (terminal) window, change to the <b>PySticks</b> directory
+   and run the command <tt>python3 setup.py install</tt> (Windows) or <tt>sudo
+   python3 setup.py install</tt> (Linux).
 
-4. After plugging in your controller, run the <b>tester.py</b> script in the <b>PySticks</b> directory,
-to make sure that your controller is working correctly with PySticks.
+4. After plugging in your controller, run the <b>tester.py</b> script in the
+   <b>PySticks</b> directory, to make sure that your controller is working
+   correctly with PySticks.
+
+5. Install
+   [MSPPG](https://github.com/simondlevy/Hackflight/tree/master/extras/parser),
+   a parser generator for the Multiwii Serial Protocol (MSP) messages used by
+   the Hackflight firmware and the superfly.py script. 
 
 Finally run the <b>superfly.py</b> script.  You should see a scrolling output with the current stick
 demands, ranging betwee -1 and +1.
