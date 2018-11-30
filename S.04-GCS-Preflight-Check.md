@@ -53,7 +53,7 @@ GCS.  You should see something like this:
 
 Moving the sticks on your controller should cause the corresponding channel-bars to move in the GCS.  
 
-Because the SuperFly support is still under development, the the Aux1 (flight mode) switch is disabled,
+Because Hackflight support for SuperFly is still under development, the the Aux1 (flight mode) switch is disabled,
 and you are always flying in [self-level mode](https://oscarliang.com/rate-acro-horizon-flight-mode-level).
 The Aux2 switch is for arming: pull the right trigger to arm for takeoff, then pull again to disarm after landing.
 
