@@ -8,6 +8,12 @@ from the IMU (orientation angle) and receiver.  Consistent with our minimalist
 approach, we've provided a simple "Ground Control Station" (GCS) to support
 this kind of testing.  
 
+Now is a good time to remind you of the &ldquo;First Commandment&rdquo; of multirotors:
+<b>always test with the propellers off</b>.  Since we haven't gone over the connection
+and testing of motors yet, you probably don't have any motors connected to your SuperFly,
+let alone propellers, but I can't emphasize enough how vital it is to develop this
+important safety habit early on!
+
 To run the GCS on Windows, download and unzip [this
 file](http://home.wlu.edu/~levys/hackflight-gcs.zip), open it, and click on
 <b>hackflight.exe</b>.  Windows will probably ask you if it's okay to run the
