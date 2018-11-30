@@ -18,7 +18,7 @@ you can run this program, you'll need to take the following additional steps:
 
 2. Clone the [PySticks](https://github.com/simondlevy/PySticks) repository
 
-3. From command (terminal) window, change to the <b>PySticks</b> directory and run the command
+3. From a command (terminal) window, change to the <b>PySticks</b> directory and run the command
 <tt>python3 setup.py install</tt> (Windows) or <tt>sudo python3 setup.py install</tt> (Linux).
 
 4. After plugging in your controller, run the <b>tester.py</b> script in the <b>PySticks</b> directory,
