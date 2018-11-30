@@ -9,7 +9,7 @@ into your Arduino libraries folder:
 
 Next, launch the Arduino IDE and use the Tools menu to get the following configuration:
 
-<img src="images/superfly_arduino.png">
+<img src="images/superfly_arduino2.png">
 
 <p>
 
