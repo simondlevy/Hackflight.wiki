@@ -3,12 +3,12 @@ a WiFi network that you can connect to as you would with the WiFi network in you
 By default the network does not require a password, so if you are concerned about security, un-comment the
 <tt>/*, "Password" */</tt> code in the 
 [sketch](https://github.com/simondlevy/Hackflight/blob/master/examples/SuperFly/SuperFly.ino#L42) and
-replace <tt>"Password"</tt> with a password of your choice. So now would be a good time to check, using the
+replace <tt>"Password"</tt> with a password of your choice. Now would be a good time to check, using the
 WiFi settings on your computer (or cellphone or tablet) to make sure that you can see the <b>SuperFly</b> 
 wireless network.
 
 Once you're sure the network is available, you'll need a way to use it to send commands to your SuperFly.
-I found that the easiest way to do this was to write a little,
+I found that the easiest way to do this was to write a little
 [Python program](https://github.com/simondlevy/Hackflight/blob/master/extras/superfly/superfly.py)
 (included in the Hackflight repository that you cloned earlier), which reads commands from a game controller
 and sends them to the SuperFly. Before
