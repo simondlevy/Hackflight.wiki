@@ -3,7 +3,7 @@ a WiFi network that you can connect to as you would with the WiFi network in you
 By default the network does not require a password, so if you are concerned about security, un-comment the
 <tt>/*, "Password" */</tt> code in the 
 [sketch](https://github.com/simondlevy/Hackflight/blob/master/examples/SuperFly/SuperFly.ino#L42) and
-replace <tt>"Password"</tt> with a paswword of your choice.
+replace <tt>"Password"</tt> with a password of your choice.
 
 <p>
 
