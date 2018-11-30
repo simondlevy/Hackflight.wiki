@@ -1,4 +1,8 @@
+<p align="center"> 
 <img src="images/logo.png" width=400>
+<br><i>Hackflight logo by MC Greenleaf</i>
+</p>
+
 
 Welcome to the Hackflight wiki! Although the Hackflight
 [firmware](https://github.com/simondlevy/Hackflight/tree/master/src) is
