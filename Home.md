@@ -1,4 +1,4 @@
-<img src="images/logo.png">
+<img src="images/logo.png" width=400>
 
 Welcome to the Hackflight wiki! Although the Hackflight
 [firmware](https://github.com/simondlevy/Hackflight/tree/master/src) is
