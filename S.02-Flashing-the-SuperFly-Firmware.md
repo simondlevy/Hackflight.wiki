@@ -31,6 +31,8 @@ several seconds, a progression of <b>......</b> characters in the IDE, indicatin
 the upload. When it reaches 100%, the SuperFly's blue LED will flash quickly for a second or so, indicating
 that it is running the Hackflight firmware.
 
+Once you've successfully flashed the firmware, I recommend unplugging the FTDI adapter from the USB port/cable,
+removing the SDA-shorting (yellow) jumper, and reconnecting the other jumpers, before proceeding.
 
 <p>
 

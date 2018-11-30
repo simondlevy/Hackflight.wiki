@@ -51,8 +51,8 @@ GCS.  You should see something like this:
 
 <p>
 
-Moving the sticks and auxiliary switch on your transmitter should cause the
-corresponding channel-bars to move in the GCS.  
+Moving the sticks on your controller should cause the corresponding channel-bars to move in the GCS.  
+For the 
 
 <hr>
 
