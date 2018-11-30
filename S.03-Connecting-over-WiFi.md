@@ -21,6 +21,9 @@ you can run this program, you'll need to take the following additional steps:
 3. From command (terminal) window, change to the <b>PySticks</b> directory and run the command
 <tt>python3 setup.py install</tt> (Windows) or <tt>sudo python3 setup.py install</tt> (Linux).
 
+4. After plugging in your controller, run the <b>tester.py</b> script in the <b>PySticks</b> directory,
+to make sure that your controller is working correctly with PySticks.
+
 <p>
 
 <b>Next</b>: [](https://github.com/simondlevy/Hackflight/wiki/S.04-)
