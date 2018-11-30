@@ -1,3 +1,5 @@
+<img src="images/logo.png">
+
 Welcome to the Hackflight wiki! Although the Hackflight
 [firmware](https://github.com/simondlevy/Hackflight/tree/master/src) is
 hardware-independent, our focus has shifted to 32-bit Arduino-compatible flight-control
