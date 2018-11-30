@@ -26,7 +26,11 @@ new port that shows up. (On my Windows 10 computer this is <b>COM 6</b>, and on 
 it's <b>/dev/ttyUSB0</b>.)
 
 Back in the Arduino IDE, go to <b>File / Examples / Hackflight / SuperFly</b>, and click on the Upload
-(right-arrow) button to upload the firmware.  If you've set everything up right
+(right-arrow) button to upload the firmware.  If you've set everything up right, you should see, after
+several seconds, a progression of <b>......</b> characters in the IDE, indicating the progress of
+the upload. When it reaches 100%, the SuperFly's blue LED will flash quickly for a second or so, indicating
+that it is running the Hackflight firmware.
+
 
 <p>
 
