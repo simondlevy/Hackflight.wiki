@@ -57,8 +57,8 @@ Because Hackflight support for SuperFly is still under development, the the Aux1
 and you are always flying in [self-level mode](https://oscarliang.com/rate-acro-horizon-flight-mode-level).
 The Aux2 switch is for arming: pull the right trigger to arm for takeoff, then pull again to disarm after landing.
 
-Once you've succesfully pre-flight tested with GCS, it's time to attach the motors.
+Once you've succesfully pre-flight tested with GCS, it's time to connect the motors.
 
 <hr>
 
-<b>Next</b>: [Power connection](https://github.com/simondlevy/Hackflight/wiki/S.05-Motor-connection)
+<b>Next</b>: [Motor connection](https://github.com/simondlevy/Hackflight/wiki/S.05-Motor-connection)
