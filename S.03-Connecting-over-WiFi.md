@@ -1,5 +1,9 @@
 If you've successfully flashed the Hackflight firmware onto your SuperFly, the SuperFly will be serving up
 a WiFi network that you can connect to as you would with the WiFi network in your home, office, coffee shop, etc.
+By default the network does not require a password, so if you are concerned about security, un-comment the
+<tt>/*, "Password" */</tt> code in the 
+[sketch](https://github.com/simondlevy/Hackflight/blob/master/examples/SuperFly/SuperFly.ino#L42) and
+replace <tt>"Password"</tt> with a paswword of your choice.
 
 <p>
 
