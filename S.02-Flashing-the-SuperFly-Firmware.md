@@ -14,8 +14,8 @@ Then launch the Arduino IDE and use the Tools menu to get the following configur
 
 <img src="images/superfly_arduino2.png">
 
-Now you're ready to flash the firmware: as shown in the image below, before connecting the FTDI adapter
-to a USB port or extender cable, carefully connect the jumper wires from the
+Now you're ready to flash the firmware: <b>before connecting the FTDI adapter
+to a USB port or extender cable</b>, carefully connect the jumper wires from the
 adapter to the Arduino, making sure to connect the 3.3V jumper (red) to the 3.3V pin, the ground 
 jumper (brown) to GND, the TX jumper (green) to the RX pin, and the RX jumper (blue) to the TX pin.
 
