@@ -34,4 +34,4 @@ that it is running the Hackflight firmware.
 
 <p>
 
-<b>Next</b>: [](https://github.com/simondlevy/Hackflight/wiki/S.03-)
+<b>Next</b>: [Connecting over WiFi](https://github.com/simondlevy/Hackflight/wiki/S.03-Connecting-over-WiFi)
