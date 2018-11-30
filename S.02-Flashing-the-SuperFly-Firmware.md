@@ -14,6 +14,8 @@ Then launch the Arduino IDE and use the Tools menu to get the following configur
 
 <img src="images/superfly_arduino2.png">
 
+Now you're ready to flash the firmware: go to <sf>File / Examples / Hackflight / SuperFly</sf>
+
 <p>
 
 <b>Next</b>: [](https://github.com/simondlevy/Hackflight/wiki/S.03-)
