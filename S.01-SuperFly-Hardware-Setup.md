@@ -20,7 +20,7 @@ Here's the SuperFly with the Walkera connector soldered on:
 <img src="images/superfly_walkera.jpg">
 
 In retrospect, I should have soldered the connector through the top of the board instead of the bottom, to leave
-more clearance on the bottom for attaching the SuperFly to the airframe.
+more clearance on the bottom for attaching the SuperFly to the airframe!
 
 Once you've got the pin headers and power connector soldered on, you're going to need a way of connecting the 
 pin headers to a [USB-to-TTL adapter](https://www.amazon.com/KNACRO-CP2102-Module-Download-Converter/dp/B0721B3HMD/)
