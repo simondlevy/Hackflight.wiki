@@ -23,19 +23,8 @@ you should be able to manipulate the board and see the orientation of your
 hypothetical quadcopter.  Once that's working, you'll probably want to put a
 shortcut to hackflight.exe on your Desktop.
 
-For other operating systems (or to develop GCS yourself), you'll need to install:
-
-* Python
-
-* pySerial
-
-* MSPPG, a parser generator for the Multiwii
-Serial Protocol (MSP) messages used by the Hackflight firmware.  After cloning
-the Hackflight repository, follow this
-[README](https://github.com/simondlevy/Hackflight/tree/master/extras/parser) to
-install MSPPG on your computer.  
-
-Then use your favorite Python IDE (we prefer IDLE, which comes bundled with
+For other operating systems (or to develop GCS yourself), you'll also need to install
+pySerial.  Then use your favorite Python IDE (we prefer IDLE, which comes bundled with
 Python) to open and run the <b>hackflight.py</b> script in <b>Hackflight/extras/gcs/python</b>.  
 
 Whichever way you launch the GCS, you can use the com-ports menu next the the <b>Connect</b>
