@@ -9,7 +9,7 @@ approach, we've provided a simple "Ground Control Station" (GCS) to support
 this kind of testing.  
 
 Now is a good time to remind you of the &ldquo;First Commandment&rdquo; of multirotors:
-<b><font color="red">always test with the propellers off</font></b>.  Since we haven't gone over the connection
+<b>ALWAYS TEST WITH THE PROPELLERS REMOVED</b>.  Since we haven't gone over the connection
 and testing of motors yet, you probably don't have any motors connected to your SuperFly,
 let alone propellers, but I can't emphasize enough how vital it is to develop this
 important safety habit early on!
