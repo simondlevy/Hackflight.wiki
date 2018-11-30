@@ -2,10 +2,9 @@
 
 <p>
 
-Now that you've got your receiver set up, it would be nice to test the signals
-coming into it from your transmitter.  Although Hackflight was designed to be
-programmable entirely with Arduino, it is useful to get some visual feedback on
-signals like this, as well as IMU orientation.  Consistent with our minimalist
+Although Hackflight was designed to be
+programmable entirely with Arduino, it is useful to get some pre-flight visual feedback on
+from the IMU (orientation angle) and receiver.  Consistent with our minimalist
 approach, we've provided a simple "Ground Control Station" (GCS) to support
 this kind of testing.  
 
@@ -13,7 +12,7 @@ To run the GCS on Windows, download and unzip [this
 file](http://home.wlu.edu/~levys/hackflight-gcs.zip), open it, and click on
 <b>hackflight.exe</b>.  Windows will probably ask you if it's okay to run the
 program (<b>Windows protected your PC / More info / Run anyway</b>).  Choose
-the port on which you're connected to your LadybugFC, click <b>Connect</b>, and
+the port on which you're connected to your SuperFly, click <b>Connect</b>, and
 you should be able to manipulate the board and see the orientation of your
 hypothetical quadcopter.  Once that's working, you'll probably want to put a
 shortcut to hackflight.exe on your Desktop.
@@ -61,7 +60,7 @@ we found [this video](https://www.youtube.com/watch?v=UAgq0ts0NWg) helpful.  For
 If you don't want to use the GCS, you can flash one of the example sketches from the receiver library
 you downloaded [earlier](https://github.com/simondlevy/Hackflight/wiki/B:-Choosing-a-receiver): either
 <b>File/Examples/SpektrumDSM/ReadSpektrum</b> or <b>File/Examples/BreezyCPPM/RXTest</b>.  Then launch
-the serial monitor and move the transmitter sticks to see the channel values coming into your LadybugFC.  Don't 
+the serial monitor and move the transmitter sticks to see the channel values coming into your SuperFly.  Don't 
 forget to go back and flash the Hackflight sketch again once you're done!
 
 <hr>
