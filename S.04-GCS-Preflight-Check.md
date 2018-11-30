@@ -46,22 +46,7 @@ GCS.  You should see something like this:
 <p>
 
 Moving the sticks and auxiliary switch on your transmitter should cause the
-corresponding channel-bars to move in the GCS.  If the wrong bars are moving in
-the GCS, or you're not getting the full range of motion,
-you'll need to configure the mixer and/or servo setup on your transmitter.  For Spektrum transmitters
-we found [this video](https://www.youtube.com/watch?v=UAgq0ts0NWg) helpful.  For Taranis, we're using the latest Open-TX [firmware](http://downloads.open-tx.org/2.2/sdcard/), which defaults to the TAER (Throttle-Aileron-Elevator-Rudder) channel setup.  By clicking the <b>Menu</b> and then clicking the <b>Page</b> button five times, we can add a switch to the mix (we use SC, because it's convenient for right-handed access), yielding the following mix:
-
-* CH1 100 Thr
-* CH2 100 Ael
-* CH3 100 Ele
-* CH4 100 Rud
-* CH5 100 SC
-
-If you don't want to use the GCS, you can flash one of the example sketches from the receiver library
-you downloaded [earlier](https://github.com/simondlevy/Hackflight/wiki/B:-Choosing-a-receiver): either
-<b>File/Examples/SpektrumDSM/ReadSpektrum</b> or <b>File/Examples/BreezyCPPM/RXTest</b>.  Then launch
-the serial monitor and move the transmitter sticks to see the channel values coming into your SuperFly.  Don't 
-forget to go back and flash the Hackflight sketch again once you're done!
+corresponding channel-bars to move in the GCS.  
 
 <hr>
 
