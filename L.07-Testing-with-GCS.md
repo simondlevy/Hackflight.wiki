@@ -42,7 +42,7 @@ the image in the corresponding way.
 Now, having turned your transmitter on, click the <b>Receiver</b> button in the
 GCS.  You should see something like this:
 
-<img src="images/gcs-rx.png"> 
+<img src="images/gcs-rx2.png"> 
 
 <p>
 
