@@ -34,4 +34,4 @@ I soldered an additional 2.54mm wire to one of the pairs:
 
 <p>
 
-<b>Next</b>: [](https://github.com/simondlevy/Hackflight/wiki/S.02-)
+<b>Next</b>: [Flashing the Firmware](https://github.com/simondlevy/Hackflight/wiki/S.02-Flashing-the-SuperFly-Firmware)
