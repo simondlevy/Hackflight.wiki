@@ -26,4 +26,4 @@ As with the receiver wires, you should clip off the protruding segment on the bo
 
 <hr>
 
-<b>Next</b>: [Motor testing](https://github.com/simondlevy/Hackflight/wiki/L.08-Motor-testing)
+<b>Next</b>: [Motor testing](https://github.com/simondlevy/Hackflight/wiki/L.09-Motor-testing)
