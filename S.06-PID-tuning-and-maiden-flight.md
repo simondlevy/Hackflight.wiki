@@ -11,9 +11,13 @@ the constructor for the
 [Receiver](https://github.com/simondlevy/Hackflight/blob/master/src/receiver.hpp)
 class, which you can also set to override their default of zero.
 
-If you've made it this far, you're ready for your first fight with the SuperFly.  Attach the propellers
-(making sure they're [pitched](https://images-na.ssl-images-amazon.com/images/I/61yasO5d0OL._SL1492_.jpg)
-in the correction direction)
+If you've made it this far, you're ready for your first fight with the
+SuperFly.  Here's a little [video](https://www.youtube.com/watch?v=yZVsUrIpN7k)
+of me flying the Syma X5C + SuperFly with the <b>superfly.py</b> script in the
+correction transmitter, connected to my laptop via a mini USB cable.
+direction) on my laptop.  Because I prefer the feel of a traditional R/C
+transmitter to a game controller, I'm using a Taranis X9D transmitter,
+connected to my laptop via a mini USB cable.
 
 <hr>
 
