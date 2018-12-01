@@ -50,4 +50,4 @@ Once you've succesfully pre-flight tested with GCS, it's time to connect the mot
 
 <hr>
 
-<b>Next</b>: [Motor connection](https://github.com/simondlevy/Hackflight/wiki/S.05-Motor-connection)
+<b>Next</b>: [Motor connection](https://github.com/simondlevy/Hackflight/wiki/S.05-Motor-connection-and-testing)
