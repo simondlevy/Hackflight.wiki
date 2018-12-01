@@ -23,8 +23,8 @@ you can run this program, you'll need to take the following additional steps:
    correctly with PySticks.
 
 4. Install
-   [MSPPG](https://github.com/simondlevy/Hackflight/tree/master/extras/parser),
-   a parser generator for the Multiwii Serial Protocol (MSP) messages used by
+   [MSPPG](https://github.com/simondlevy/Hackflight/tree/master/extras/parser) (already downloaded as part of 
+   Hackflight), a parser generator for the Multiwii Serial Protocol (MSP) messages used by
    the Hackflight firmware and the superfly.py script. 
 
 Finally run the <b>superfly.py</b> script.  You should see a scrolling output with the current stick
