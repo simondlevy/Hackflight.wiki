@@ -1,7 +1,3 @@
-To make it easier to adapt the firmware to different vehicles, we've placed the
-PID parameter declarations in a C++
-[Rate](https://github.com/simondlevy/Hackflight/blob/master/src/pidcontrollers/rate.hpp)
-class, which you can subclass to 
 [set](https://github.com/simondlevy/Hackflight/blob/master/examples/LadybugDSMX/LadybugDSMX.ino#L35-L41)
 the actual values for a model (airframe)
 like the [3D Fly](https://www.thingiverse.com/thing:2519301).  We've found
