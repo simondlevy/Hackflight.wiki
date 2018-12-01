@@ -1,8 +1,6 @@
-<img src="images/pids.png" width=500>
-
-To make it easier to adapt the firmware to different vehicles, we've place the
+To make it easier to adapt the firmware to different vehicles, we've placed the
 PID parameter declarations in a C++
-[Stabilizer](https://github.com/simondlevy/Hackflight/blob/master/src/stabilizer.hpp)
+[Rate](https://github.com/simondlevy/Hackflight/blob/master/src/pidcontrollers/rate.hpp)
 class, which you can subclass to 
 [set](https://github.com/simondlevy/Hackflight/blob/master/examples/LadybugDSMX/LadybugDSMX.ino#L35-L41)
 the actual values for a model (airframe)
