@@ -18,11 +18,7 @@ you can run this program, you'll need to take the following additional steps:
 
 2. Install [PySticks](https://github.com/simondlevy/PySticks) 
 
-3. After plugging in your controller, run the <b>tester.py</b> script in the
-   <b>PySticks</b> directory, to make sure that your controller is working
-   correctly with PySticks.
-
-4. Install
+3. Install
    [MSPPG](https://github.com/simondlevy/Hackflight/tree/master/extras/parser) (already downloaded as part of 
    Hackflight), a parser generator for the Multiwii Serial Protocol (MSP) messages used by
    the Hackflight firmware and the superfly.py script. 
