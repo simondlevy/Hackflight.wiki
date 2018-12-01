@@ -19,7 +19,18 @@ actually needed additional 3D-printed shim to do this.)
 
 Finally &ndash; <b>with the propellers still off</b> &ndash; I connected the Syma's 3.7V battery to the 
 SuperFly battery connector, re-connected the FTDI adapter jumpers (omitting the grounded SDA jumper), launched
-Hackflight GCS, and clicked on the
+Hackflight GCS, selected the appropriate COM port, and clicked the <b>Connect</b> button. Then click the <b>Motors</b> 
+button.  Click the little checkbox to confirm that you've (wait for it ...) <b>REMOVED
+THE PROPELLERS</b>, and you'll see an image like this:
+
+<img src="images/gcs-motors.png">
+
+<p>
+
+Now you can click on the location of each motor and use the slider to run the motor from 0% through
+100% of its speed range (though there's probably no reason to go above 50%).  By placing your thumb
+on the motor shaft as it is spinning, you can ensure that the motor is spinning in the correct direction
+described above.
 
 <hr>
 
