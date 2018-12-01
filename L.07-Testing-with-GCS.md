@@ -35,7 +35,7 @@ Python) to open and run the <b>hackflight.py</b> script in <b>Hackflight/extras/
 
 Whichever way you launch the GCS, you can use the com-ports menu next the the <b>Connect</b>
 button to choose your com port (e.g., <b>COM11</b> for Windows, <b>/dev/ttyACM0</b> for Linux).
-Having chosen your com port, click on the <b>Connect</b> buton, and you should
+Having chosen your com port, click on the <b>Connect</b> button, and you should
 see a quadcopter image like the one above.  Manipulating the board should move
 the image in the corresponding way.
 

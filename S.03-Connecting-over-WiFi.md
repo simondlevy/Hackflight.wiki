@@ -28,7 +28,7 @@ you can run this program, you'll need to take the following additional steps:
    the Hackflight firmware and the superfly.py script. 
 
 Finally run the <b>superfly.py</b> script.  You should see a scrolling output with the current stick
-demands, ranging betwee -1 and +1.
+demands, ranging between -1 and +1.
 
 Now you're ready to connect to the SuperFly and do the first pre-flight check. 
 

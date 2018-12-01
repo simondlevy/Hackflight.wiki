@@ -29,7 +29,7 @@ Python) to open and run the <b>hackflight.py</b> script in <b>Hackflight/extras/
 
 Whichever way you launch the GCS, you can use the com-ports menu next the the <b>Connect</b>
 button to choose your com port (e.g., <b>COM11</b> for Windows, <b>/dev/ttyUSB0</b> for Linux).
-Having chosen your com port, click on the <b>Connect</b> buton, and you should
+Having chosen your com port, click on the <b>Connect</b> button, and you should
 see a quadcopter image like the one above.  Manipulating the board should move
 the image in the corresponding way.
 
@@ -46,7 +46,7 @@ Because Hackflight support for SuperFly is still under development, the the Aux1
 and you are always flying in [self-level mode](https://oscarliang.com/rate-acro-horizon-flight-mode-level).
 The Aux2 switch is for arming: pull the right trigger to arm for takeoff, then pull again to disarm after landing.
 
-Once you've succesfully pre-flight tested with GCS, it's time to connect the motors.
+Once you've successfully pre-flight tested with GCS, it's time to connect the motors.
 
 <hr>
 
