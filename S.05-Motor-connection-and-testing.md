@@ -1,5 +1,5 @@
 You probably purchased your SuperFly with a particular brushed-motor quadcopter build in mind.  Here, I will focus on
-a build using the inexpensive, popular Syma X5C quadcopter.  With its lightweight, crash-tolerant frame and gentle
+a build using the inexpensive, popular Syma X5C quadcopter.  Thanks to its lightweight, crash-tolerant frame and gentle
 flight characteristics, I've found this vehicle particularly well-suited for prototyping new flight-control hardware
 and firmware.
 
