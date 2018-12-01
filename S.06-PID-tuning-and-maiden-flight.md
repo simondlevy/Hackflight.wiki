@@ -14,12 +14,11 @@ class, which you can also set to override their default of zero.
 If you've made it this far, you're ready for your first fight with the
 SuperFly.  Here's a little [video](https://www.youtube.com/watch?v=yZVsUrIpN7k)
 of me flying the Syma X5C + SuperFly with the <b>superfly.py</b> script in the
-correction transmitter, connected to my laptop via a mini USB cable.
-direction) on my laptop.  Because I prefer the feel of a traditional R/C
-transmitter to a game controller, I'm using a Taranis X9D transmitter,
-connected to my laptop via a mini USB cable &ndash; one of several 
-kinds of wired controllers 
-[recognized](https://github.com/simondlevy/PySticks/blob/master/pysticks/__init__.py#L132-L147) 
+correction transmitter, connected to my laptop via a mini USB cable on my
+laptop.  Because I prefer the feel of a traditional R/C transmitter to a game
+controller, I'm using a Taranis X9D transmitter, connected to my laptop via a
+mini USB cable &ndash; one of several kinds of wired controllers
+[recognized](https://github.com/simondlevy/PySticks/blob/master/pysticks/__init__.py#L132-L147)
 by the PyStick library used by <b>superfly.py</b>.
 
 <hr>
