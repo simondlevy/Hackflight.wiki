@@ -16,17 +16,13 @@ you can run this program, you'll need to take the following additional steps:
 
 1. [Install pygame](https://www.pygame.org/wiki/GettingStarted) on your computer
 
-2. Clone the [PySticks](https://github.com/simondlevy/PySticks) repository
+2. Install [PySticks](https://github.com/simondlevy/PySticks) 
 
-3. From a command (terminal) window, change to the <b>PySticks</b> directory
-   and run the command <tt>python3 setup.py install</tt> (Windows) or <tt>sudo
-   python3 setup.py install</tt> (Linux).
-
-4. After plugging in your controller, run the <b>tester.py</b> script in the
+3. After plugging in your controller, run the <b>tester.py</b> script in the
    <b>PySticks</b> directory, to make sure that your controller is working
    correctly with PySticks.
 
-5. Install
+4. Install
    [MSPPG](https://github.com/simondlevy/Hackflight/tree/master/extras/parser),
    a parser generator for the Multiwii Serial Protocol (MSP) messages used by
    the Hackflight firmware and the superfly.py script. 
