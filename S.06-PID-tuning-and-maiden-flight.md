@@ -17,7 +17,10 @@ of me flying the Syma X5C + SuperFly with the <b>superfly.py</b> script in the
 correction transmitter, connected to my laptop via a mini USB cable.
 direction) on my laptop.  Because I prefer the feel of a traditional R/C
 transmitter to a game controller, I'm using a Taranis X9D transmitter,
-connected to my laptop via a mini USB cable.
+connected to my laptop via a mini USB cable &ndash; one of several 
+kinds of wired controllers 
+[recognized](https://github.com/simondlevy/PySticks/blob/master/pysticks/__init__.py#L132-L147) 
+by the PyStick library used by <b>superfly.py</b>.
 
 <hr>
 
