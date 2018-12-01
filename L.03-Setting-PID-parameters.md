@@ -10,8 +10,7 @@ find it useful to be able to trim-out the vehicle with a set of
 parameters passed to the constructor for the 
 [Receiver](https://github.com/simondlevy/Hackflight/blob/master/src/receiver.hpp)
 class, which you can also
-[set](https://github.com/simondlevy/Hackflight/blob/master/examples/LadybugDSMX/LadybugDSMX.ino#L28-L31)
-to override their default of zero.
+set to override their default of zero.
 
 <hr>
 
