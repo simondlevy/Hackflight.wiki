@@ -77,5 +77,5 @@ specific board.  Choose the appropriate link below to continue.
 <hr>
 
 <b>Next</b>: 
-<br>[Adding the EM7810 SENtral Sensor Hub](https://github.com/simondlevy/Hackflight/wiki/B.01-Adding-the-SENtral-Sensor-Hub)
+<br>[Adding the Ultimate Sensor Fusion Solution](https://github.com/simondlevy/Hackflight/wiki/B.01-Adding-the-USFS)
 
