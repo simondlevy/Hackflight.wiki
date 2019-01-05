@@ -69,11 +69,6 @@ can't flash the sketch (countdown <i>10 9 .. 1 FAIL</i>), disconnect the board,
 reconnect it while holding down the Boot button (labeled <b>BTN</b>), and try
 again.
 
-## Next steps
-
-This ends the general section of our tutorial.  From now on we will focus on a
-specific board.  Choose the appropriate link below to continue.
-
 <hr>
 
 <b>Next</b>: 
