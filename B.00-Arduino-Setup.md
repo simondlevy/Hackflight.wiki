@@ -77,5 +77,5 @@ specific board.  Choose the appropriate link below to continue.
 <hr>
 
 <b>Next</b>: 
-<br>[EM7810 SENtral Sensor Hub](https://github.com/simondlevy/Hackflight/wiki/L.01-EM7180-SENtral-Sensor-Hub)
+<br>[Adding the EM7810 SENtral Sensor Hub](https://github.com/simondlevy/Hackflight/wiki/B.01-EM7180-SENtral-Sensor-Hub)
 
