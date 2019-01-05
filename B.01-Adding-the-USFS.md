@@ -6,6 +6,8 @@ well-suited to the task, because they will protrude enough to allow you to
 attach jumper wires on top of the &ldquo;sandwich&rdquo; made by the two
 boards.
 
+<img src="images/butterfly_soldering.png">
+
 <hr>
 
 <b>Next</b>: [Testing the USFS](https://github.com/simondlevy/Hackflight/wiki/B.02-Testing-the-USFS)
