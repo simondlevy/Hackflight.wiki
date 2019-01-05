@@ -13,6 +13,8 @@ as shown here, making it easy to solder the headers onto the board:
 
 <img src="images/butterfly_soldering2.jpg">
 
+<br>
+
 Once you've soldered the headers onto the Butterfy, you can turn it over and solder the USFS on top, 
 as shown below.  Note that I've also soldered headers onto the remaining pins on the board, after
 pushing down the yellow brackets to even them up with the other headers:
