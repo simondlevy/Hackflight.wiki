@@ -30,7 +30,7 @@ persist after you download subsequent versions of the Arduino IDE.) Next, clone
 [this repository](https://github.com/simondlevy/grumpyoldpizza) into your
 <b>Arduino/hardware</b> folder. Launch the Arduino IDE and under
 <b>Tools/Boards</b> you should see several new boards toward the bottom of the
-menu, including <b>Ladybug Flight Controller</b>.
+menu, including <b>Butterfly-L433CC</b>.
 
 Finally, you're going to add some OS-specific support allowing your computer to talk to the STM32L4 boards:
 
@@ -64,21 +64,19 @@ Finally, you're going to add some OS-specific support allowing your computer to 
 
 Of course, no Arduino setup can be complete until you test your board with the beloved
 Blink sketch! Having launched the Arduino IDE, under <b>Tools/Board</b> choose 
-<b>Ladybug Flight Controller</b> and under <b>Tools/Port</b> select the serial port on which your
+<b>Butterfly-L433C</b> and under <b>Tools/Port</b> select the serial port on which your
 board is connected.  
 
-Under <b>File/Examples/01. Basics</b> chose <b>Blink</b>.  
-Save a copy of this sketch in a temporary location (like your Desktop), and change all instances of ```LED_BUILTIN``` to
-```A4```.
-
-Flash the Blink sketch, and the LED on the board should start blinking on and
-off.  If you can't flash the sketch (countdown <i>10 9 .. 1 FAIL</i>), disconnect the board,
-reconnect it while holding down the Boot button (labeled <b>BTN</b>), and try again.
+Under <b>File/Examples/01. Basics</b> chose <b>Blink</b>.  Flash the Blink
+sketch, and the LED on the board should start blinking on and off.  If you
+can't flash the sketch (countdown <i>10 9 .. 1 FAIL</i>), disconnect the board,
+reconnect it while holding down the Boot button (labeled <b>BTN</b>), and try
+again.
 
 ## Next steps
 
-This ends the general section of our tutorial.  From now on we will focus on a specific board.  Choose the appropriate link
-below to continue.
+This ends the general section of our tutorial.  From now on we will focus on a
+specific board.  Choose the appropriate link below to continue.
 
 <hr>
 
