@@ -13,7 +13,7 @@ you can clone into your Arduino libraries folder.  As usual with Arduino, you'll
 close and re-open the Arduino IDE to access the new library.  Under
 <b>File/Examples</b>, you should see a new menu <b>EM1780</b>. 
 
-In the Arduino IDE, use <b>Tools/Board</b> to select <b>Ladybug-LK432KC</b>,
+In the Arduino IDE, use <b>Tools/Board</b> to select <b>Ladybug Flight Controller</b>,
 and <b>Tools/Port</b> to choose the serial port on which you've connected the
 LadybugFC. Then flash the sketch in <b>File/Examples/EM7180/GetInfo</b> onto
 your LadybugFC.  In the Serial Monitor (<b>Tools/Serial Monitor</b>) you should
