@@ -58,10 +58,6 @@ Finally, you're going to add some OS-specific support allowing your computer to 
 
 ## Blinky
 
-<img src="images/blinky.png" width=500>
-
-<p>
-
 Of course, no Arduino setup can be complete until you test your board with the beloved
 Blink sketch! Having launched the Arduino IDE, under <b>Tools/Board</b> choose 
 <b>Butterfly-L433C</b> and under <b>Tools/Port</b> select the serial port on which your
