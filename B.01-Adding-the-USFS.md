@@ -1,4 +1,4 @@
-In addition to the Butterfly and Ultimate Sensor Fusion Solution boards, you
+In addition to the Butterfly and Ultimate Sensor Fusion Solution (USFS) boards, you
 will need a set of breakout pin headers to connect the two boards.  I found
 these 
 [extra-long headers](https://www.amazon.com/Gikfun-2-54mm-Single-Breakaway-Arduino/dp/B00U8OCENY)
