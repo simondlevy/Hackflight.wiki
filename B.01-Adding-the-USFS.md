@@ -22,7 +22,7 @@ pushing down the yellow brackets to even them up with the other headers:
 
 <img src="images/butterfly_fc.jpg">
 
-## EM7180 SENtral Sensor Hub calibration *
+## EM7180 SENtral Sensor Hub calibration
 
 Now would be a good time to calibrate the EM7180 SENtral Sensor Hub unit on the
 USFS, as described in this
