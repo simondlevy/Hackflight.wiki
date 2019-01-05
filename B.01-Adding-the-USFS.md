@@ -36,4 +36,4 @@ directions in the tutorial to complete the calibration.
 
 <hr>
 
-<b>Next</b>: [Testing the USFS](https://github.com/simondlevy/Hackflight/wiki/B.02-Testing-the-USFS)
+<b>Next</b>: [Powering the Butterfly](https://github.com/simondlevy/Hackflight/wiki/B.02-Powering-the-Butterfly)
