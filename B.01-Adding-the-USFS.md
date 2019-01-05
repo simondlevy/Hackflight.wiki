@@ -1,5 +1,7 @@
 In addition to the Butterfly and Ultimate Sensor Fusion Solution boards, you will need a set of breakout
-pin headers to connect the two boards.
+pin headers to connect the two boards.  I found these [extra-long headers](https://www.amazon.com/gp/product/B00U8OCENYA)
+well-suited to the task, because they will protrude enough to allow you to attach jumper wires on top of the 
+&ldquo;sandwich&rdquo; made by the two boards.
 
 <hr>
 
