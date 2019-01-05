@@ -2,16 +2,16 @@
 
 <p>
 
-The EM7180 SENtral Sensor Hub onboard your LadybugFC has already been flashed
-with its own firmware for fusing the the accelerometer, gyrometer, and
-magnetometer into a set of
+The EM7180 SENtral Sensor Hub has already been flashed with its own firmware
+for fusing the the accelerometer, gyrometer, and magnetometer into a set of
 [quaternion](http://www.chrobotics.com/library/understanding-quaternions)
 readings from which the vehicle's orientation (roll, pitch, yaw) will be
-computed. To get the EM7180 to talk to your LadybugFC (or other Arduino-compatible
-board), we've provided a [library](https://github.com/simondlevy/EM7180) that
-you can clone into your Arduino libraries folder.  As usual with Arduino, you'll need to
-close and re-open the Arduino IDE to access the new library.  Under
-<b>File/Examples</b>, you should see a new menu <b>EM1780</b>. 
+computed. To get the EM7180 to talk to your LadybugFC (or other
+Arduino-compatible board), we've provided a
+[library](https://github.com/simondlevy/EM7180) that you can clone into your
+Arduino libraries folder.  As usual with Arduino, you'll need to close and
+re-open the Arduino IDE to access the new library.  Under <b>File/Examples</b>,
+you should see a new menu <b>EM1780</b>. 
 
 In the Arduino IDE, use <b>Tools/Board</b> to select <b>Ladybug-LK432KC</b>,
 and <b>Tools/Port</b> to choose the serial port on which you've connected the
