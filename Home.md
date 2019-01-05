@@ -21,6 +21,7 @@ from Tlera the
 from Pesky.  So getting up and flying with those three boards will be the focus here.  
 
 For the Ladybug, begin [here](https://github.com/simondlevy/Hackflight/wiki/L.00-Arduino-Setup).  For the SuperFly,
-begin [here](https://github.com/simondlevy/Hackflight/wiki/S.01-SuperFly-Hardware-Setup).
+begin [here](https://github.com/simondlevy/Hackflight/wiki/S.01-SuperFly-Hardware-Setup). For the DIY controller,
+begin [here](https://github.com/simondlevy/Hackflight/wiki/B.00-Arduino-Setup).
 
 
