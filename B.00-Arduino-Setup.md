@@ -1,4 +1,4 @@
-## Ladybug Flight Controller: Arduino setup
+## Butterfly DIY Flight Controller: Arduino setup
 
 <img src="images/screenshot2.png" width=500>
 
