@@ -1,5 +1,4 @@
-In addition to the Butterfly and Ultimate Sensor Fusion Solution (USFS) boards, you
-will need a set of breakout pin headers to connect the two boards.  I found
+In addition to the Butterfly and Ultimate Sensor Fusion Solution (USFS) boards, you will need a set of breakout pin headers to connect the two boards.  I found
 these 
 [extra-long headers](https://www.amazon.com/Gikfun-2-54mm-Single-Breakaway-Arduino/dp/B00U8OCENY)
 well-suited to the task, because they will protrude enough to allow you to
@@ -22,6 +21,18 @@ Note that I've also soldered headers onto the remaining pins on the board, after
 pushing down the yellow brackets to even them up with the other headers:
 
 <img src="images/butterfly_fc.jpg">
+
+## EM7180 SENtral Sensor Hub calibration *
+
+Now would be a good time to calibrate the EM7180 SENtral Sensor Hub unit on the
+USFS, as described in this
+[tutorial](https://github.com/kriswiner/EM7180_SENtral_sensor_hub/wiki/F.--Magnetometer-and-Accelerometer-Calibration).
+Although your Butterfly controller will fly your vehicle pretty well without calibration,
+you'll want to calibrate it to get the full
+[advantage](https://github.com/kriswiner/EM7180_SENtral_sensor_hub/wiki/H.-Typical-Results-Using-the-SENtral)
+of accuracy provided by the EM7180.  Using the Arduino IDE, flash the sketch in
+<b>File/Examples/EM7180/WarmStartAccCal</b> onto your Butterfly.  Follow the
+directions in the tutorial to complete the calibration.
 
 <hr>
 
