@@ -1,4 +1,5 @@
-In addition to the Butterfly dev board and 
+In addition to the Butterfly and Ultimate Sensor Fusion Solution boards, you will need a set of breakout
+pin headers to connect the two boards.
 
 <hr>
 
