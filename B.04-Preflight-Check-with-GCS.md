@@ -83,3 +83,5 @@ Now you can click on the location of each motor and use the slider to run the mo
 on the motor shaft as it is spinning, you can ensure that the motor is spinning in the correct direction
 described above.
 
+If everything checks out, you're ready to <b>disconnect the battery</b>, mount the propellers, reconnect
+the battery, and take your maiden flight.  [Happy landings](https://www.youtube.com/watch?v=JFzX69fAZQ4)!
