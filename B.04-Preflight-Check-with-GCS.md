@@ -5,6 +5,7 @@
 Now that you've got your Butterfly mounted on your vehicle &ndash; <b>with the
 propellers removed</b> &ndash; it's time to flash the Hackflight firmware onto
 the Butterfly and make sure that everything works.  
+
 In the Arduino IDE, <b>File/Examples/Hackflight/Butterfly/DSMX</b> contains a sketch
 for flying the a brushless quadcopter like the Blackhawk using a DSMX receiver
 like the LemonRX.  (This sketch also depends on my [DSMRX](https://github.com/simondlevy/dsmrx) 
