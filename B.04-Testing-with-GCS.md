@@ -2,8 +2,8 @@
 
 <p>
 
-Now that you've got your Butterfly mounted on your vehicle &ndash; with the
-propellers removed &ndash; it would be nice to test to make sure everything
+Now that you've got your Butterfly mounted on your vehicle &ndash; <b>with the
+propellers removed</b> &ndash; it would be nice to test to make sure everything
 works.  Although Hackflight was designed to be programmable entirely with
 Arduino, it is useful to get some visual feedback during this process.
 Consistent with our minimalist approach, we've provided a simple "Ground
