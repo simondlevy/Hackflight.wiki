@@ -13,7 +13,7 @@ injury!</i>
 The image below shows the Butterfly controller mounted on the vehicle (using standard M3 nylon spacers and 
 nuts), along with color-coded labels for the wiring. The receiver (RX) I used for this project was
 a [Lemon RX DSMX Satellite Receiver](https://www.amazon.com/Lemon-RX-DSMX-Satellite-Receiver/dp/B00SUM3H6O),
-but Hackflight will also work with the popular SBUS protocol (see
+but Hackflight will also work with the an SBUS receiver, and the wiring will be the same (see
 [this page](https://github.com/simondlevy/Hackflight/wiki/L.02-Choosing-a-receiver) for details).
 
 <img src="images/butterfly_wiring2.png">
