@@ -26,4 +26,4 @@ for details).
 
 <hr>
 
-<b>Next</b>: [Testing with GCS](https://github.com/simondlevy/Hackflight/wiki/B.04-Testing-with-GCS)
+<b>Next</b>: [Testing with GCS](https://github.com/simondlevy/Hackflight/wiki/B.04-Preflight-Check-with-GCS)
