@@ -11,7 +11,7 @@ battery is plugged in &ndash; is a habit that will eventually lead to
 injury!</i>
 
 The image below shows the Butterfly controller mounted on the vehicle (using standard M3 nylon spacers and 
-nuts), along with color-coded labels for the wiring.
+nuts), along with color-coded labels for the wiring. The receiver (RX) 
 
 <img src="images/butterfly_wiring.png">
 
