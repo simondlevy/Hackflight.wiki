@@ -10,14 +10,20 @@ the maiden flight, working with the propellers on &ndash; whether or not the
 battery is plugged in &ndash; is a habit that will eventually lead to
 injury!</i>
 
-The image below shows the Butterfly controller mounted on the vehicle (using standard M3 nylon spacers and 
-nuts), along with color-coded labels for the wiring. The receiver (RX) I used for this project was
-a [Lemon RX DSMX Satellite Receiver](https://www.amazon.com/Lemon-RX-DSMX-Satellite-Receiver/dp/B00SUM3H6O),
-but Hackflight will also work with the an SBUS receiver, and the wiring will be the same (see
-[this page](https://github.com/simondlevy/Hackflight/wiki/L.02-Choosing-a-receiver) for details).
+The image below shows the Butterfly controller mounted on the vehicle (using
+standard M3 nylon spacers and nuts), along with color-coded labels for the
+wiring, using standard female jumper wires
+[these](https://www.adafruit.com/product/266), soldered to the PDB and the
+signal lines from the ESCs.  The receiver (RX) I used for this project was a
+[Lemon RX DSMX Satellite
+Receiver](https://www.amazon.com/Lemon-RX-DSMX-Satellite-Receiver/dp/B00SUM3H6O),
+but Hackflight will also work with the an SBUS receiver, and the wiring will be
+the same (see [this
+page](https://github.com/simondlevy/Hackflight/wiki/L.02-Choosing-a-receiver)
+for details).
 
 <img src="images/butterfly_wiring2.png">
 
 <hr>
 
-<b>Next</b>: [](https://github.com/simondlevy/Hackflight/wiki/B.04-)
+<b>Next</b>: [Testing with GCS](https://github.com/simondlevy/Hackflight/wiki/B.04-Testing-with-GCS)
