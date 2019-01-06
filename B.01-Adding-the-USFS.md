@@ -24,6 +24,9 @@ pushing down the yellow brackets to even them up with the other headers:
 
 <img src="images/butterfly_fc.jpg">
 
+Once you've got all the headers soldered on, you'll want to use a small diagonal cutter to snip off the pins
+protruding from the solder joints on the bottom.
+
 ## EM7180 SENtral Sensor Hub calibration
 
 Now would be a good time to calibrate the EM7180 SENtral Sensor Hub unit on the
