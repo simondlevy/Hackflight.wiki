@@ -1,6 +1,6 @@
 Like most microcontroller development boards, the Butterfly needs a regulated (steady) power source; attempting
 to power it directly from a battery can destroy the board (too much power) or cause &ldquo;brownouts&rdquo;
-(too little power).  Here you have three basic options:
+(too little power).  To provide regulated power you have three basic options:
 
 1. Power Distribution Board (PDB) with onboard Battery Eliminator Circuit (BEC)
 
