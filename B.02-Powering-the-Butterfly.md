@@ -19,6 +19,10 @@ BATTERY terminal with a 2S (7.4V) or 3S (11.1V) battery will produce a steady 5 
 
 <img src="images/butterfly_pdb.jpg">
 
+The remainder of this tutorial will show the Butterfly will the PDB from the image above, but will still be 
+applicable if you've taken one of the other two approaches.
+
+
 <hr>
 
 <b>Next</b>: [](https://github.com/simondlevy/Hackflight/wiki/B.03-)
