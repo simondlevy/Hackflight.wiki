@@ -5,9 +5,10 @@ trimmed to the width of the central piece on the mount, will keep the board in p
 vibration damping.
 
 <i>It is worth emphasizing at this point that <b>all this should be done with the propellers removed 
-from the vehicle</b>.  Until you've tested the vehicle (as described in the next page), working with
-the propellers on &ndash; whether or not the battery is plugged in &ndash; is a
-habit that will eventually lead to injury!</i>
+from the vehicle</b>.  Until you've tested the vehicle (as described in the next page) and are ready for 
+the maiden flight, working with the propellers on &ndash; whether or not the
+battery is plugged in &ndash; is a habit that will eventually lead to
+injury!</i>
 
 The image below shows the Butterfly controller mounted on the vehicle (using standard M3 nylon spacers and 
 nuts), along with color-coded labels for the wiring.
