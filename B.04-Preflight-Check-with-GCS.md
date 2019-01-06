@@ -3,11 +3,15 @@
 <p>
 
 Now that you've got your Butterfly mounted on your vehicle &ndash; <b>with the
-propellers removed</b> &ndash; it would be nice to test to make sure everything
-works.  Although Hackflight was designed to be programmable entirely with
-Arduino, it is useful to get some visual feedback during this process.
-Consistent with our minimalist approach, we've provided a simple "Ground
-Control Station" (GCS) to support this kind of testing.  
+propellers removed</b> &ndash; it's time to flash the Hackflight firmware onto
+the Butterfly and make sure that everything works.  
+In the Arduino IDE, <b>File/Examples/Hackflight/Butterfly/DSMX</b> contains a sketch
+for
+
+Although Hackflight was designed to be programmed and debugged entirely with
+Arduino, it is useful to get some visual feedback to make sure your sketch is
+working .  Consistent with our minimalist approach, we've provided a simple
+"Ground Control Station" (GCS) to support this kind of testing.  
 
 To run the GCS on Windows, download and unzip [this
 file](http://home.wlu.edu/~levys/hackflight-gcs.zip), open it, and click on

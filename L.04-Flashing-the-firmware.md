@@ -3,7 +3,7 @@
 <p>
 
 
-In the Arduino IDE, <b>File/Examples/Hackflight</b> contains example sketches
+In the Arduino IDE, <b>File/Examples/Hackflight/Ladybug</b> contains example sketches
 ready to flash onto your LadybugFC. For example, 
 [LadybugSBUS](https://github.com/simondlevy/Hackflight/blob/master/examples/LadybugSBUS/LadybugSBUS.ino)
 is appropriate if you're using an SBUS receiver (like the FrSky XM) and an airframe like the 3DFly.
