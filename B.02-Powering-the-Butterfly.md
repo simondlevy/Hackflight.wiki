@@ -9,9 +9,11 @@ to power it directly from a battery can destroy the board (too much power) or ca
 3. 4-in-1 Electronic Speed Controller (ESC) with onboard BEC.  Although usually the most expensive option, this
 solution means you don't have to buy a separate ESC for each motor, as you do with the first two options.
 
-A popular approach to solving this problem is a Power Distribution Board (PDB) that either
-has its own regulator, or &ndash; like the 
-I used in this project &ndash; has a place to mount a voltage regulator.  In the image below I show the PDB with the
+Because the
+[vehicle](https://altairaerial.com/products/altair-aerial-blackhawk) I was
+using for this project came with its own ESCs, I had to choose between options 1 and 2.  Thankfully, I found
+[this](https://www.getfpv.com/electronics/power-distribution-boards-pdb/lumenier-4power-mini-pdb.html) inexpensive PDB,
+which has a place to mount a voltage regulator.  In the image below I show the PDB with the
 [regulator](https://www.pololu.com/product/2843) soldered on.  Powering the PDB from the 
 BATTERY terminal with a 2S (7.4V) or 3S (11.1V) battery will produce a steady 5 Volts on AUX2.
 
