@@ -1,5 +1,5 @@
 Like most microcontroller development boards, the Butterfly needs a regulated (steady) power source; attempting
-to power it directly from a battery will can destroy the board (too much power) or cause &ldquo;brownouts&rdquo;
+to power it directly from a battery can destroy the board (too much power) or cause &ldquo;brownouts&rdquo;
 (too little power).  A popular approach to solving this problem is a Power Distribution Board (PDB) that either
 has its own regulator, or &ndash; like the 
 [PDB](https://www.getfpv.com/electronics/power-distribution-boards-pdb/lumenier-4power-mini-pdb.html)
