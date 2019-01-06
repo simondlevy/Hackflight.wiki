@@ -14,7 +14,7 @@ as shown here, making it easy to solder the headers onto the board:
 
 <br><br>
 
-Once you've soldered the headers onto the Butterfy, you can turn it over and solder the USFS on top, 
+Once you've soldered the headers onto the Butterfly, you can turn it over and solder the USFS on top, 
 as shown below.  <b>Be careful to note the position and orientation of the USFS with respect to the Butterfly: the
 SDA pin of the USFS should be correspond to location D7 on the Butterfly</b>. 
 (For the layout of the Butterfly board, see 
