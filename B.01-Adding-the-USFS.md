@@ -35,8 +35,14 @@ USFS, as described in this
 Although your Butterfly controller will fly your vehicle pretty well without calibration,
 you'll want to calibrate it to get the full
 [advantage](https://github.com/kriswiner/EM7180_SENtral_sensor_hub/wiki/H.-Typical-Results-Using-the-SENtral)
-of accuracy provided by the EM7180.  Using the Arduino IDE, flash the sketch in
-<b>File/Examples/EM7180/WarmStartAccCal</b> onto your Butterfly.  Follow the
+of accuracy provided by the EM7180.  
+
+First, you'll need to clone the [EM7180](https://github.com/simondlevy/EM7180) and
+[CrossPlatformDataBus](https://github.com/simondlevy/CrossPlatformDataBus) library into your 
+Arduino/libraries folder.  As usual with Arduino, you'll need to close and
+re-open the Arduino IDE to access the new libraries.  Under
+<b>File/Examples</b>, you should see a new menu <b>EM1780</b>. Flash
+<b>File/Examples/EM7180/WarmStartAccCal</b> onto your Butterfly and follow the
 directions in the tutorial to complete the calibration.
 
 <hr>

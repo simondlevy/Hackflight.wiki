@@ -9,9 +9,11 @@ magnetometer into a set of
 readings from which the vehicle's orientation (roll, pitch, yaw) will be
 computed. To get the EM7180 to talk to your LadybugFC (or other Arduino-compatible
 board), we've provided a [library](https://github.com/simondlevy/EM7180) that
-you can clone into your Arduino libraries folder.  As usual with Arduino, you'll need to
-close and re-open the Arduino IDE to access the new library.  Under
-<b>File/Examples</b>, you should see a new menu <b>EM1780</b>. 
+you should clone into your Arduino libraries folder, along with its 
+support [library](https://github.com/simondlevy/CrossPlatformDataBus).
+As usual with Arduino, you'll need to close and re-open the Arduino IDE to
+access the new libraries.  Under <b>File/Examples</b>, you should see a new
+menu <b>EM1780</b>. 
 
 In the Arduino IDE, use <b>Tools/Board</b> to select <b>Ladybug Flight Controller</b>,
 and <b>Tools/Port</b> to choose the serial port on which you've connected the
