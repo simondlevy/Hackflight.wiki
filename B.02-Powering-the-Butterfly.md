@@ -30,4 +30,4 @@ applicable if you've taken one of the other two approaches.
 
 <hr>
 
-<b>Next</b>: [Mounting the controller and testing with GCS](https://github.com/simondlevy/Hackflight/wiki/B.03-Mounting-and-Testing.md)
+<b>Next</b>: [Mounting the controller and testing with GCS](https://github.com/simondlevy/Hackflight/wiki/B.03-Mounting-and-Testing)
