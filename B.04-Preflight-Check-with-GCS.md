@@ -2,7 +2,7 @@
 
 <p>
 
-Now that you've got your Butterfly mounted on your vehicle &ndash; <b>with the
+Now that you've got your Butterfly controller mounted on your vehicle &ndash; <b>with the
 propellers removed</b> &ndash; it's time to flash the Hackflight firmware onto
 the Butterfly and make sure that everything works.  
 
