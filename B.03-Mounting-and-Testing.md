@@ -4,7 +4,13 @@ To attach the Butterfly using the standard 30.5mm mounting holes in the PDB, you
 trimmed to the width of the central piece on the mount, will keep the board in place and provide some
 vibration damping.
 
-The image below shows the 
+<i>It is worth emphasizing at this point that <b>all this should be done with the propellers removed 
+from the vehicle</b>.  Until you've tested the vehicle (as described in the next page), working with
+the propellers on &ndash; whether or not the battery is plugged in &ndash; is a
+habit that will eventually lead to injury!</i>
+
+The image below shows the Butterfly controller mounted on the vehicle (using standard M3 nylon spacers and 
+nuts), along with color-coded labels for the wiring.
 
 <img src="images/butterfly_wiring.png">
 
