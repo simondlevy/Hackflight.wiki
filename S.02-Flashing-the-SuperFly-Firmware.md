@@ -1,6 +1,6 @@
 Before flashing the Hackflight firmware sketch onto your SuperFly, you'll need to 
 prepare your Arduino to work with the ESP8266 chip onboard the SuperFly,
-by following the directions in this [repository](https://github.com/esp8266/Arduino) for Arduino.
+by following the directions [here](https://github.com/esp8266/Arduino#using-git-version-basic-instructions).
 
 Next, you'll need to clone a couple of github repositories into your Arduino libraries folder:
 
