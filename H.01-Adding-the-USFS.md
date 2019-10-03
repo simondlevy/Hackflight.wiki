@@ -34,4 +34,4 @@ directions in the tutorial to complete the calibration.
 
 <hr>
 
-<b>Next</b>: [Powering the Huzzah32](https://github.com/simondlevy/Hackflight/wiki/H.03-Powering-the-Butterfly)
+<b>Next</b>: [Powering the Huzzah32](https://github.com/simondlevy/Hackflight/wiki/H.02-Powering-the-Huzzah32)
