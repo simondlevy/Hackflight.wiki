@@ -6,10 +6,11 @@ protruding from the solder joints on the bottom.
 
 Next you'll want to add some
 [VHB tape](https://www.amazon.com/gp/product/B00XIMFZVQ/ref=oh_aui_search_detailpage?ie=UTF8&psc=1) on top of the 
-silver-colored WROOM-32 module to secure the USFS in place for soldering.  
-<b>Be careful to note the position and orientation of the USFS with respect to the Huzzah32: the
-SDA pin of the USFS should be correspond to the SDA pin (23) on the Huzzah32</b>. 
-(For the layout of the Huzzah32 board, see [this figure](https://docs.zerynth.com/latest/_images/adafruithuzzah32pin.jpg).)
+silver-colored WROOM-32 module to secure the USFS in place for soldering. <b>Be
+careful to note the position and orientation of the USFS with respect to the
+Huzzah32: the SDA pin of the USFS should be correspond to the SDA pin (23) on
+the Huzzah32</b>.  (For the layout of the Huzzah32 board, see
+[this figure](https://docs.zerynth.com/latest/_images/adafruithuzzah32pin.jpg).)
 
 <img src="images/esp32_sandwich.jpg">
 
