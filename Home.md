@@ -16,7 +16,7 @@ Begin [here](https://github.com/simondlevy/Hackflight/wiki/S.01-SuperFly-Hardwar
 
 * A DIY controller built from the
 [Butterfly Development Board](https://www.tindie.com/products/TleraCorp/butterfly-stm32l433-development-board/) 
-from Tlera the 
+from Tlera and the 
 [Ultimate Sensor Fusion Solution](https://www.tindie.com/products/onehorse/ultimate-sensor-fusion-solution-mpu9250/)
 from Pesky.  Begin [here](https://github.com/simondlevy/Hackflight/wiki/B.00-Arduino-Setup).
 
