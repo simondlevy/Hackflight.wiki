@@ -1,6 +1,6 @@
 ## Huzzah32 DIY Flight Controller: Arduino setup
 
-<img src="images/screenshot2.png" width=500>
+<img src="images/esp32feather.png" width=500>
 
 <p>
 
