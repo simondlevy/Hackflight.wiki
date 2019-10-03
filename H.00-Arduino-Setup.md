@@ -24,10 +24,6 @@ menu, including <b>Ladybug Flight Controller</b>.
 
 ## Blinky
 
-<img src="images/blinky.png" width=500>
-
-<p>
-
 Of course, no Arduino setup can be complete until you test your board with the beloved
 Blink sketch! Having launched the Arduino IDE, under <b>Tools/Board</b> choose 
 <b>Adafruit ESP32 Feather</b> and under <b>Tools/Port</b> select the serial port on which your
@@ -40,5 +36,5 @@ off.
 <hr>
 
 <b>Next</b>: 
-<br>[EM7810 SENtral Sensor Hub](https://github.com/simondlevy/Hackflight/wiki/L.01-EM7180-SENtral-Sensor-Hub)
+<br>[Adding the Ultimate Sensor Fusion Solution](https://github.com/simondlevy/Hackflight/wiki/H.01-Adding-the-USFS)
 
