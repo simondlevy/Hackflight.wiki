@@ -20,6 +20,11 @@ from Tlera and the
 [Ultimate Sensor Fusion Solution](https://www.tindie.com/products/onehorse/ultimate-sensor-fusion-solution-mpu9250/)
 from Pesky.  Begin [here](https://github.com/simondlevy/Hackflight/wiki/B.00-Arduino-Setup).
 
+* A DIY controller built from the
+[Huzzah32](https://www.adafruit.com/product/3405) ESP32 Feather Board from Adafruit, Inc. and the
+[Ultimate Sensor Fusion Solution](https://www.tindie.com/products/onehorse/ultimate-sensor-fusion-solution-mpu9250/)
+from Pesky.  Begin [here](https://github.com/simondlevy/Hackflight/wiki/H.00-Arduino-Setup).
+
 
 
 
