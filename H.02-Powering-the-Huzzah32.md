@@ -1,6 +1,5 @@
-Like most microcontroller development boards, the Huzzah32 needs a regulated (steady) power source; attempting
-to power it directly from a battery can destroy the board (too much power) or cause &ldquo;brownouts&rdquo;
-(too little power).  To provide regulated power you have three basic options:
+The Huzzah32 can be powered directly from a one-cell 3.7V lipo battery; however, for higher-voltage (multi-cell) batteries you'll
+want a power regulator.  Here you have three options:
 
 1. Power Distribution Board (PDB) with onboard Battery Eliminator Circuit (BEC)
 
