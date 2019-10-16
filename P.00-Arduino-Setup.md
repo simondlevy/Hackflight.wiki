@@ -31,7 +31,7 @@ Blink sketch! Having launched the Arduino IDE, under <b>Tools/Board</b> choose
 <b>TinyPICO</b> and under <b>Tools/Port</b> select the serial port on which your
 board is connected.  
 
-Under <b>File/Examples</b> choose <b>TinyPICO Helper Library / TinyPICO_Funky_LED</b>.  
+Under <b>File/Examples/Examples from Custom Libraries</b> choose <b>TinyPICO Helper Library / TinyPICO_Funky_LED</b>.  
 Flash the sketch, and the LED on the board should start cycling through its spectrum of colors.
 
 <hr>
