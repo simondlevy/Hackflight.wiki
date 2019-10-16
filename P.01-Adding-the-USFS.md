@@ -14,19 +14,6 @@ as shown here, making it easy to solder the headers onto the board:
 
 <br><br>
 
-Once you've soldered the headers onto the TinyPICO, you can turn it over and solder the USFS on top, 
-as shown below.  <b>Be careful to note the position and orientation of the USFS with respect to the TinyPICO: the
-SDA pin of the USFS should be correspond to location D7 on the TinyPICO</b>. 
-(For the layout of the TinyPICO board, see 
-[this figure](https://cdn.tindiemedia.com/images/resize/R--ljM0GyJIlPsCN0o3DMpooSEY=/p/full-fit-in/1782x1336/i/32456/products/2017-05-11T22%3A15%3A35.610Z-TinyPICOPinmap.png).)
-Note that I've also soldered headers onto the remaining pins on the board, after
-pushing down the yellow brackets to even them up with the other headers:
-
-<img src="images/butterfly_fc.jpg">
-
-Once you've got all the headers soldered on, you'll want to use a small diagonal cutter to snip off the pins
-protruding from the solder joints on the bottom.
-
 ## EM7180 SENtral Sensor Hub calibration
 
 Now would be a good time to calibrate the EM7180 SENtral Sensor Hub unit on the
