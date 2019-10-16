@@ -8,7 +8,7 @@ hardware-independent, our focus has shifted to 32-bit Arduino-compatible boards,
 
 * A DIY controller built from the
 [TinyPICO](https://www.crowdsupply.com/unexpected-maker/tinypico) ESP32 development board and the
-[Ultimate Sensor Fusion Solution](https://www.tindie.com/products/onehorse/ultimate-sensor-fusion-solution-mpu9250/)
+[Ultimate Sensor Fusion Solution](https://www.tindie.com/products/onehorse/ultimate-sensor-fusion-solution-lsm6dsm-lis2md/)
 from Pesky Products.  Begin [here](https://github.com/simondlevy/Hackflight/wiki/P.00-Arduino-Setup).
 
 * A DIY controller built from the
