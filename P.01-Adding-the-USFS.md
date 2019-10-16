@@ -15,7 +15,13 @@ as shown here, making it easy to solder the headers onto the board:
 Now that you've got the pins soldered onto the TinyPICO, it's time to mount the USFS.  Because we're interested
 only in the pins on the right-hand side of the USFS (SDA/SCL/3.3V/GND), it's easier to mount it on the bottom of the
 TinyPICO than the top, soldering only the right-side pins, and thereby leaving
-the other side of the TinyPICO free to use for other connections.
+the other side of the TinyPICO free to use for other connections.  As shown in
+the image below, it helps to use a couple of layers of [VHB
+tape](https://www.amazon.com/gp/product/B00XIMFZVQ/ref=oh_aui_search_detailpage?ie=UTF8&psc=1)
+on the bottom of the TinyPICO.  Note that we've also snipped off all but the five pins that we will use to talk to the
+USFS:
+
+<img src="images/tinypico_vhb.jpg">
 
 <br><br>
 
