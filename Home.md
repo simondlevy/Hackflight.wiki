@@ -22,6 +22,6 @@ Controller](https://www.tindie.com/products/TleraCorp/ladybug-flight-controller/
 Begin [here](https://github.com/simondlevy/Hackflight/wiki/L.00-Arduino-Setup). 
 
 * The [SuperFly](https://www.tindie.com/products/onehorse/superfly-hackable-esp8266-flight-controller/)
-Hackable ESP8266 Flight Controller from Pesky Products.
+Hackable ESP8266 Flight Controller from Pesky.
 Begin [here](https://github.com/simondlevy/Hackflight/wiki/S.01-SuperFly-Hardware-Setup).
 

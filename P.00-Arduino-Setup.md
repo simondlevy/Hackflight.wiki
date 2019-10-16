@@ -38,5 +38,5 @@ the sketch, and the LED on the board should start cycling through its spectrum o
 <hr>
 
 <b>Next</b>: 
-<br>[Adding the Ultimate Sensor Fusion Solution](https://github.com/simondlevy/Hackflight/wiki/H.01-Adding-the-USFS)
+<br>[Adding the Ultimate Sensor Fusion Solution](https://github.com/simondlevy/Hackflight/wiki/P.01-Adding-the-USFS)
 
