@@ -16,7 +16,7 @@ that will work with these and other ARM Cortex boards.
 If you haven't already cloned the Hackflight
 [repository](https://github.com/simondlevy/Hackflight) into your
 <b>Arduino/libraries</b> folder, do that now.  You will also need to clone
-[this](https://github.com/simondlevy/CrossPlatformI2C) repository for sensor support. (Typically, your <b>Arduino</b>
+[this](https://github.com/simondlevy/CrossPlatformDataBus) repository for sensor support. (Typically, your <b>Arduino</b>
 folder is in your <b>Documents</b> folder on Windows and OS X, and in your home
 folder on Linux.  Keeping your hardware support and libraries in this folder,
 instead of in the Arduino IDE installation folder, will ensure that they
@@ -61,7 +61,7 @@ Blink sketch! Having launched the Arduino IDE, under <b>Tools/Board</b> choose
 <b>Ladybug Flight Controller</b> and under <b>Tools/Port</b> select the serial port on which your
 board is connected.  
 
-Under <b>File/Examples/01. Basics</b> chose <b>Blink</b>.  
+Under <b>File/Examples/01. Basics</b> choose <b>Blink</b>.  
 Save a copy of this sketch in a temporary location (like your Desktop), and change all instances of ```LED_BUILTIN``` to
 ```A4```.
 

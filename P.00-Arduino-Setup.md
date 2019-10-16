@@ -1,4 +1,4 @@
-## Huzzah32 DIY Flight Controller: Arduino setup
+## TinyPICO DIY Flight Controller: Arduino setup
 
 <img src="images/esp32feather.png" width=500>
 
@@ -12,13 +12,15 @@ Next, follow this short [video](https://www.youtube.com/watch?v=mBaS3YnqDaU) to 
 If you haven't already cloned the Hackflight
 [repository](https://github.com/simondlevy/Hackflight) into your
 <b>Arduino/libraries</b> folder, do that now.  You will also need to clone
-[this](https://github.com/simondlevy/CrossPlatformI2C) repository for sensor support. (Typically, your <b>Arduino</b>
+[this](https://github.com/simondlevy/CrossPlatformDataBus)
+repository for sensor support. (Typically, your <b>Arduino</b>
 folder is in your <b>Documents</b> folder on Windows and OS X, and in your home
 folder on Linux.  Keeping your hardware support and libraries in this folder,
 instead of in the Arduino IDE installation folder, will ensure that they
 persist after you download subsequent versions of the Arduino IDE.) Next, clone
-[this repository](https://github.com/simondlevy/grumpyoldpizza) into your
-<b>Arduino/hardware</b> folder. Launch the Arduino IDE and under
+[this repository](https://github.com/plerup/espsoftwareserial) into your
+<b>Arduino/libraries</b> folder. (This repository will allow you to connect a
+serial RC receiver to the TinyPICO, which lacks pins for Serial1 and Serial2.) Launch the Arduino IDE and under
 <b>Tools/Boards</b> you should see several new boards toward the bottom of the
 menu, including <b>Ladybug Flight Controller</b>.
 
@@ -26,12 +28,11 @@ menu, including <b>Ladybug Flight Controller</b>.
 
 Of course, no Arduino setup can be complete until you test your board with the beloved
 Blink sketch! Having launched the Arduino IDE, under <b>Tools/Board</b> choose 
-<b>Adafruit ESP32 Feather</b> and under <b>Tools/Port</b> select the serial port on which your
+<b>TinyPICO</b> and under <b>Tools/Port</b> select the serial port on which your
 board is connected.  
 
-Under <b>File/Examples/01. Basics</b> chose <b>Blink</b>.  
-Flash the Blink sketch, and the LED on the board should start blinking on and
-off.  
+Under <b>File/Examples</b> choose <b>TinyPICO Helper Library / TinyPICO_Funky_LED</b>.  
+Flash the sketch, and the LED on the board should start cycling through its spectrum of colors.
 
 <hr>
 
