@@ -13,12 +13,12 @@ from Pesky Products.  Begin [here](https://github.com/simondlevy/Hackflight/wiki
 
 * A DIY controller built from the
 [Butterfly Development Board](https://www.tindie.com/products/TleraCorp/butterfly-stm32l433-development-board/) 
-from Tlera and the 
+from Tlera Corporation and the 
 [Ultimate Sensor Fusion Solution](https://www.tindie.com/products/onehorse/ultimate-sensor-fusion-solution-mpu9250/)
 from Pesky.  Begin [here](https://github.com/simondlevy/Hackflight/wiki/B.00-Arduino-Setup).
 
 * The [Ladybug Flight
-Controller](https://www.tindie.com/products/TleraCorp/ladybug-flight-controller/) from Tlera Corp.
+Controller](https://www.tindie.com/products/TleraCorp/ladybug-flight-controller/) from Tlera.
 Begin [here](https://github.com/simondlevy/Hackflight/wiki/L.00-Arduino-Setup). 
 
 * The [SuperFly](https://www.tindie.com/products/onehorse/superfly-hackable-esp8266-flight-controller/)
