@@ -12,6 +12,11 @@ as shown here, making it easy to solder the headers onto the board:
 
 <img src="images/tinypico_soldering.jpg">
 
+Now that you've got the pins soldered onto the TinyPICO, it's time to mount the USFS.  Because we're interested
+only in the pins on the right-hand side of the USFS (SDA/SCL/3.3V/GND), it's easier to mount it on the bottom of the
+TinyPICO than the top, soldering only the right-side pins, and thereby leaving
+the other side of the TinyPICO free to use for other connections.
+
 <br><br>
 
 ## EM7180 SENtral Sensor Hub calibration
