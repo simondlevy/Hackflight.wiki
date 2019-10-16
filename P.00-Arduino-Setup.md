@@ -27,7 +27,8 @@ menu, including <b>TinyPICO</b>.
 ## Blinky
 
 Of course, no Arduino setup can be complete until you test your board with the beloved
-Blink sketch! Having launched the Arduino IDE, under <b>Tools/Board</b> choose 
+LED Blink sketch! This is especially fun on the TinyPICO, thanks to its multi-color LED.
+Having launched the Arduino IDE, under <b>Tools/Board</b> choose 
 <b>TinyPICO</b> and under <b>Tools/Port</b> select the serial port on which your
 board is connected.  
 
