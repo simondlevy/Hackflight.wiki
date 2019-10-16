@@ -21,8 +21,8 @@ persist after you download subsequent versions of the Arduino IDE.) Next, clone
 [this repository](https://github.com/plerup/espsoftwareserial) into your
 <b>Arduino/libraries</b> folder. (This repository will allow you to connect a
 serial RC receiver to the TinyPICO, which lacks pins for Serial1 and Serial2.) Launch the Arduino IDE and under
-<b>Tools/Boards</b> you should see several new boards toward the bottom of the
-menu, including <b>Ladybug Flight Controller</b>.
+<b>Tools/Boards</b> you should see several new boards in a section <b>ESP32 Arduino</b>,
+menu, including <b>TinyPICO</b>.
 
 ## Blinky
 
