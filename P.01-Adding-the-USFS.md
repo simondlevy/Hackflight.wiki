@@ -23,6 +23,14 @@ USFS:
 
 <img src="images/tinypico_vhb.jpg">
 
+Here is the same view of the TinyPICO, after soldering on the USFS:
+
+<img src="images/tinypico_usfs_bottom.jpg">
+
+Here is a side view:
+
+<img src="images/tinypico_usfs_side.jpg">
+
 <br><br>
 
 ## EM7180 SENtral Sensor Hub calibration
