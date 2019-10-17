@@ -27,6 +27,7 @@ Here is the same view of the TinyPICO, after soldering on the USFS:
 
 <img src="images/tinypico_usfs_bottom.jpg">
 
+<br><br>
 Here is a side view:
 
 <img src="images/tinypico_usfs_side.jpg">
