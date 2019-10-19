@@ -8,7 +8,7 @@ Next, you'll need to clone a couple of github repositories into your Arduino lib
 
 * [CrossPlatformDataBus](https://github.com/simondlevy/CrossPlatformDataBus)
 
-* [EM7180](https://github.com/simondlevy/EM7180)
+* [USFS](https://github.com/simondlevy/USFS)
 
 Then launch the Arduino IDE and use the Tools menu to get the following configuration:
 

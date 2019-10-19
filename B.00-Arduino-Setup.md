@@ -22,7 +22,7 @@ that will work with these and other ARM Cortex boards.
 If you haven't already cloned the Hackflight
 [repository](https://github.com/simondlevy/Hackflight) into your
 <b>Arduino/libraries</b> folder, do that now.  You will also need to clone the
-[EM7180](https://github.com/simondlevy/EM7180) repository and the
+[USFS](https://github.com/simondlevy/USFS) repository and the
 [CrossPlatformDataBus](https://github.com/simondlevy/CrossPlatformDataBus) repository to 
 support the Ulimate Sensor Fusion Solution (USFS) board. (Typically, your <b>Arduino</b>
 folder is in your <b>Documents</b> folder on Windows and OS X, and in your home

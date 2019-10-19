@@ -43,7 +43,7 @@ you'll want to calibrate it to get the full
 [advantage](https://github.com/kriswiner/EM7180_SENtral_sensor_hub/wiki/H.-Typical-Results-Using-the-SENtral)
 of accuracy provided by the EM7180.  
 
-Assuming you successfully cloned the [EM7180](https://github.com/simondlevy/EM7180) and
+Assuming you successfully cloned the [USFS](https://github.com/simondlevy/USFS) and
 [CrossPlatformDataBus](https://github.com/simondlevy/CrossPlatformDataBus) libraries into your 
 Arduino/libraries folder in the previous step, you should be able to open the calibration sketch in
 <b>File/Examples/Hackflight/TinyPICO/TinyPicoWarmStartAndAccelCal</b>.  Flash this sketch onto your TinyPICO and follow the
