@@ -51,4 +51,4 @@ directions in the tutorial to complete the calibration.
 
 <hr>
 
-<b>Next</b>: [Powering the TinyPICO](https://github.com/simondlevy/Hackflight/wiki/B.02-Powering-the-TinyPICO)
+<b>Next</b>: [Powering the TinyPICO](https://github.com/simondlevy/Hackflight/wiki/P.02-Powering-the-TinyPICO)
