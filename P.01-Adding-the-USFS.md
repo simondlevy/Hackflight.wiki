@@ -38,17 +38,15 @@ USFS:
 Now would be a good time to calibrate the EM7180 SENtral Sensor Hub unit on the
 USFS, as described in this
 [tutorial](https://github.com/kriswiner/EM7180_SENtral_sensor_hub/wiki/F.--Magnetometer-and-Accelerometer-Calibration).
-Although your TinyPICO controller will fly your vehicle pretty well without calibration,
+Although your Butterfly controller will fly your vehicle pretty well without calibration,
 you'll want to calibrate it to get the full
 [advantage](https://github.com/kriswiner/EM7180_SENtral_sensor_hub/wiki/H.-Typical-Results-Using-the-SENtral)
 of accuracy provided by the EM7180.  
 
-First, you'll need to clone the [EM7180](https://github.com/simondlevy/EM7180) and
-[CrossPlatformDataBus](https://github.com/simondlevy/CrossPlatformDataBus) library into your 
-Arduino/libraries folder.  As usual with Arduino, you'll need to close and
-re-open the Arduino IDE to access the new libraries.  Under
-<b>File/Examples</b>, you should see a new menu <b>EM1780</b>. Flash
-<b>File/Examples/EM7180/WarmStartAccCal</b> onto your TinyPICO and follow the
+Assuming you successfully cloned the [EM7180](https://github.com/simondlevy/EM7180) and
+[CrossPlatformDataBus](https://github.com/simondlevy/CrossPlatformDataBus) libraries into your 
+Arduino/libraries folder in the previous step, you should be able to open the calibration sketch in
+<b>File/Examples/Hackflight/TinyPICO/TinyPicoWarmStartAndAccelCal</b>.  Flash this sketch onto your Butterfly and follow the
 directions in the tutorial to complete the calibration.
 
 <hr>

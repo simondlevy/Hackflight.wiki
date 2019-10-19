@@ -40,7 +40,7 @@ of accuracy provided by the EM7180.
 Assuming you successfully cloned the [EM7180](https://github.com/simondlevy/EM7180) and
 [CrossPlatformDataBus](https://github.com/simondlevy/CrossPlatformDataBus) libraries into your 
 Arduino/libraries folder in the previous step, you should be able to open the calibration sketch in
-<b>File/Examples/EM7180/WarmStartAccCal</b>.  Flash this sketch onto your Butterfly and follow the
+<b>File/Examples/Hackflight/Butterfly/ButterflyWarmStartAndAccelCal</b>.  Flash this sketch onto your Butterfly and follow the
 directions in the tutorial to complete the calibration.
 
 <hr>
