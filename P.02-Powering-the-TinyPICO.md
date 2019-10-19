@@ -1,4 +1,4 @@
-Like most microcontroller development boards, the Butterfly needs a regulated (steady) power source; attempting
+Like most microcontroller development boards, the TinyPICO needs a regulated (steady) power source; attempting
 to power it directly from a battery can destroy the board (too much power) or cause &ldquo;brownouts&rdquo;
 (too little power).  To provide regulated power you have three basic options:
 
@@ -25,7 +25,7 @@ that came with the vehicle (for details, see this [blog post](https://diydrones.
 
 <img src="images/butterfly_pdb_mounted.jpg">
 
-The remainder of this tutorial will show the Butterfly with the PDB from the image above, but will still be 
+The remainder of this tutorial will show the TinyPICO with the PDB from the image above, but will still be 
 applicable if you've taken one of the other two approaches.
 
 <hr>
