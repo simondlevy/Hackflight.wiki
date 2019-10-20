@@ -18,12 +18,9 @@ support the Ulimate Sensor Fusion Solution (USFS) board. (Typically, your <b>Ard
 folder is in your <b>Documents</b> folder on Windows and OS X, and in your home
 folder on Linux.  Keeping your hardware support and libraries in this folder,
 instead of in the Arduino IDE installation folder, will ensure that they
-persist after you download subsequent versions of the Arduino IDE.) Next, clone
-[this repository](https://github.com/plerup/espsoftwareserial) into your
-<b>Arduino/libraries</b> folder. (This repository will allow you to connect a
-serial RC receiver to the TinyPICO, which lacks pins for Serial1 and Serial2.) Launch the Arduino IDE and under
-<b>Tools/Boards</b> you should see several new boards in a section <b>ESP32 Arduino</b>,
-menu, including <b>TinyPICO</b>.
+persist after you download subsequent versions of the Arduino IDE.) Launch the
+Arduino IDE and under <b>Tools/Boards</b> you should see several new boards in
+a section <b>ESP32 Arduino</b>, menu, including <b>TinyPICO</b>.
 
 ## Blinky
 
