@@ -31,4 +31,4 @@ connected only to a single-cell (3.7V) lipo battery.
 
 <hr>
 
-<b>Next</b>: [Preflight Check with GCS](https://github.com/simondlevy/Hackflight/wiki/B.04-Preflight-Check-with-GCS)
+<b>Next</b>: [Preflight Check with GCS](https://github.com/simondlevy/Hackflight/wiki/P.04-Preflight-Check-with-GCS)
