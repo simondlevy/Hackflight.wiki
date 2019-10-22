@@ -13,8 +13,8 @@ battery is plugged in &ndash; is a habit that will eventually lead to
 injury!</i>
 
 The image below shows the TinyPICO controller mounted on the vehicle (using
-standard M3 nylon spacers and nuts), along with color-coded labels for the
-wiring, using standard [female jumper wires](https://www.adafruit.com/product/266), soldered to the PDB and the
+M3 nylon spacers and nuts), along with color-coded labels for the
+wiring, using [female jumper wires](https://www.adafruit.com/product/266), soldered to the PDB and the
 signal lines from the ESCs.  The receiver (RX) I used for this project was a
 [Lemon RX DSMX Satellite
 Receiver](https://www.amazon.com/Lemon-RX-DSMX-Satellite-Receiver/dp/B00SUM3H6O),
