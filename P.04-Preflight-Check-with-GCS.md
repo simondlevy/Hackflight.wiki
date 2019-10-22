@@ -75,6 +75,8 @@ and test the motors.  Because the battery will supplying power to the TinyPICO v
 
 <img src="images/usbli.jpg"> 
 
+<p>
+
 After clicking <b>Connect</b>, click the <b>Motors</b>
 button.  Click the little checkbox to confirm that you've (wait for it ...)
 <b>REMOVED THE PROPELLERS</b>, and you'll see an image like this:
@@ -89,4 +91,4 @@ on the motor shaft as it is spinning, you can ensure that the motor is spinning 
 described above.
 
 If everything checks out, you're ready to <b>disconnect the battery</b>, mount the propellers, reconnect
-the battery, and take your maiden flight.  [Happy landings](https://www.youtube.com/watch?v=JFzX69fAZQ4)!
+the battery, and take your maiden flight.  [Happy landings](https://www.youtube.com/watch?v=5Tj6VXEVXMg)!
