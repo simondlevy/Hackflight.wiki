@@ -70,7 +70,12 @@ we found [this video](https://www.youtube.com/watch?v=UAgq0ts0NWg) helpful.  For
 * CH5 100 SC
 
 Finally, with <b>with the propellers removed</b>, you can plug in the battery
-and test the motors.  After clicking <b>Connect</b>, click the <b>Motors</b>
+and test the motors.  Because the battery will supplying power to the TinyPICO via the
+5V regulator from the PDB, you'll want a USB cable with the 5V (red) line cut, like this one:
+
+<img src="images/usbli.jpg"> 
+
+After clicking <b>Connect</b>, click the <b>Motors</b>
 button.  Click the little checkbox to confirm that you've (wait for it ...)
 <b>REMOVED THE PROPELLERS</b>, and you'll see an image like this:
 
