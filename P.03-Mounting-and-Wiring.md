@@ -25,7 +25,7 @@ for details).  The ESP32 supports using any pair of GPIO pins as a UART (serial
 i/o); here, I've arbitrarily chosen pin 32 for the serial signal from the receiver.
 Note that the regulated 5V output from the PDB is conneected to the 5V pin on the TinyPICO, 
 and not to the TinyPICO's battery input, as the latter contains a charging circuit that should be
-connected only to a single-cell (3.7) lipo battery.  
+connected only to a single-cell (3.7V) lipo battery.  
 
 <img src="images/TinyPICO_wiring.png">
 
