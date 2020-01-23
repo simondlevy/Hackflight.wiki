@@ -10,10 +10,7 @@ In the Arduino IDE, <b>File/Examples/Hackflight/Butterfly/DSMX</b> contains a sk
 for flying the a brushless quadcopter like the Blackhawk using a DSMX receiver
 like the LemonRX.  (This sketch also depends on my [DSMRX](https://github.com/simondlevy/dsmrx) 
 library, which you should clone before trying to run the sketch.)   If you have an SBUS
-receiver, take a look at 
-[this sketch](https://github.com/simondlevy/Hackflight/blob/master/examples/Bonadrone/SBUSLevelSimon/SBUSLevelSimon.ino),
-which shows how easy it is to swap in the code for SBUS (after cloning my 
-[SBUSRX](https://github.com/simondlevy/SBUSRX) library.)
+receiver, you should instead clone Bolderflight's [SBUS](https://github.com/bolderflight/SBUS) library.
 
 Although Hackflight was designed to be programmed and debugged entirely with
 Arduino, it is useful to get some visual feedback to make sure your sketch is
