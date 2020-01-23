@@ -14,7 +14,7 @@ use [SpektrumDSM](https://github.com/simondlevy/SpektrumDSM)
 
 2. SBUS serial receiver protocol used in the 
 [FrSky XM SBUS Micro Receiver](https://www.getfpv.com/frsky-xm-receiver.html?gclid=CjwKCAjwj8bPBRBiEiwASlFLFfyMip17lmdiJT4BskYb8G7f4PpzJ2PTm1pnQ4K3G6fUhPdPV75TuxoCtq4QAvD_BwE):
-use [SBUS](https://github.com/simondlevy/SBUS)
+use Bolderflight's [SBUS](https://github.com/bolderflight/SBUS) library.
 
 Later in this wiki we will show you how to wire up one of these receivers to your LadybugFC.  
 The point of cloning the repository now is to enable you to flash the Hackflight firmware in the next step.
