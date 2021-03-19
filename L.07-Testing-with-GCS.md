@@ -9,9 +9,9 @@ signals like this, as well as IMU orientation.  Consistent with our minimalist
 approach, we've provided a simple "Ground Control Station" (GCS) to support
 this kind of testing.  
 
-To run the GCS on Windows, download and unzip [this
-file](https://simondlevy.academic.wlu.edu/files/software/hackflight-gcs.zip), open it, and click on
-<b>hackflight.exe</b>.  Windows will probably ask you if it's okay to run the
+To run the GCS on Windows, clone the
+[HackflightGCS](https://github.com/simondlevy/HackflightGCS) repository, and
+double-click on <b>hackflight.exe</b>.  Windows will probably ask you if it's okay to run the
 program (<b>Windows protected your PC / More info / Run anyway</b>).  Choose
 the port on which you're connected to your LadybugFC, click <b>Connect</b>, and
 you should be able to manipulate the board and see the orientation of your
