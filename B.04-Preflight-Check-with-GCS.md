@@ -19,12 +19,12 @@ working .  Consistent with our minimalist approach, we've provided a simple
 
 To run the GCS on Windows, clone the
 [HackflightGCS](https://github.com/simondlevy/HackflightGCS) repository, and
-double-click on <b>hackflight.exe</b>.  Windows will probably ask you if
+double-click on <b>gcs.exe</b>.  Windows will probably ask you if
 it's okay to run the program (<b>Windows protected your PC / More info / Run
 anyway</b>).  Choose the port on which you're connected to your Butterfly,
 click <b>Connect</b>, and you should be able to manipulate the board and see
 the orientation of your hypothetical quadcopter.  Once that's working, you'll
-probably want to put a shortcut to hackflight.exe on your Desktop.
+probably want to put a shortcut to gcs.exe on your Desktop.
 
 For other operating systems (or to develop GCS yourself), you'll need to install:
 
