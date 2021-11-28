@@ -13,7 +13,7 @@ the Unreal Engine game development platform:
 
 I'm currently developing Hackflight on an HP Z440 workstation with 32GB RAM and
 NVIDIA GeForce GTX 1080 Ti, running Windows 10.  Because Hackflight relies heavily on 
-Makefiles, and Haskell is easiest to install on Linux, I'm running [Ubuntu under
+Makefiles, and Haskell is easiest to install on Linux, I'm running [Ubuntu on
 Windows Subsystem for Linux](https://ubuntu.com/wsl).
 
 For both real flying and simulation you'll need to
