@@ -19,4 +19,6 @@ Windows Subsystem for Linux](https://ubuntu.com/wsl).
 For both real flying and simulation you'll need to
 [install Haskell](https://www.haskell.org/platform/)
 on your computer.  Then you'll need to install the Haskell
-[Copilot DSL](https://copilot-language.github.io/download.html).
+[Copilot DSL](https://copilot-language.github.io/download.html).  For simulation
+you'll also need to install
+[Unreal Engine 4](https://www.unrealengine.com/en-US/download).
