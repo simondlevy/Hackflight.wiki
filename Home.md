@@ -3,9 +3,9 @@
 </p>
 
 Welcome to the Hackflight wiki! Although the Hackflight
-[firmware](https://github.com/simondlevy/Hackflight/tree/haskell) is
+[firmware](https://github.com/simondlevy/Hackflight/tree/master/haskell) is
 platform-independent, our focus has shifted to 32-bit Arduino-compatible boards and
-the Unreal Engine:
+the Unreal Engine game development platform:
 
 * The [Ladybug Flight Controller](https://www.tindie.com/products/TleraCorp/ladybug-flight-controller/) from Tlera.
 Begin [here](https://github.com/simondlevy/Hackflight/wiki/L.00-Arduino-Setup). 
