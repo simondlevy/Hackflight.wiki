@@ -10,5 +10,5 @@ the Unreal Engine game development platform:
 * The [Ladybug Flight Controller](https://www.tindie.com/products/TleraCorp/ladybug-flight-controller/) from Tlera.
 Begin [here](https://github.com/simondlevy/Hackflight/wiki/L.00-Arduino-Setup). 
 
-* The [HackflightSim](https://www.github.com/simondlevy/Hackflight/tree/sim/) simulator.
+* The [HackflightSim](https://www.github.com/simondlevy/Hackflight/tree/master/sim/) simulator.
 Begin [here](https://github.com/simondlevy/Hackflight/wiki/S.00-Simulator-Setup). 
