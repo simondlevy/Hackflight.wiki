@@ -11,6 +11,12 @@ the Unreal Engine game development platform:
 
 * The [HackflightSim](https://www.github.com/simondlevy/Hackflight/tree/master/sim/) simulator.
 
-For both real flying and simulation you'll need to [install Haskell](https://www.haskell.org/platform/)
+I'm currently developing Hackflight on an HP Z440 workstation with 32GB RAM and
+NVIDIA GeForce GTX 1080 Ti, running Windows 10.  Because Hackflight relies heavily on 
+Makefiles, and Haskell is easiest to install on Linux, I'm running [Ubuntu under
+Windows Subsystem for Linux](https://ubuntu.com/wsl).
+
+For both real flying and simulation you'll need to
+[install Haskell](https://www.haskell.org/platform/)
 on your computer.  Then you'll need to install the Haskell
 [Copilot DSL](https://copilot-language.github.io/download.html).
