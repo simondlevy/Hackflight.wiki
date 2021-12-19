@@ -1,5 +1,5 @@
 As we described [earlier](https://github.com/simondlevy/HackflightCPP/wiki/B.-Choosing-a-receiver), 
-the LadybugFC has a dedicated set of pins for connecting to a DSMX, SBUS, or CPPM receiver:
+the LadybugFC has a dedicated set of pins for connecting to a DSMX or SBUS:
 
 <img src="images/rxpins.png">
 
@@ -59,36 +59,6 @@ turn on the the Taranis, and follow the bind procedure shown in this
 specification for this receiver is 3.5 - 10V, we've found that the 3.3V
 provided by the LadybugFC provides a clean signal (no dropped frames) with good
 range.
-
-## CPPM
-
-<b>Once more, please note that because of the decreasing popularity of CPPM receivers, we have not
-been able to maintain and test Hackflight with this kind of receiver.</b>
-
-Many modern CPPM receivers have a bind button you can hold down during power-up.  The FrSky Micro RX has a pair
-of pads on which you deliberately solder a bridge to put the receiver in bind mode:
-
-<img src="images/frskybind.png"> 
-
-<p>
-
-Taking the wires that came with the receiver, strip off a little insulation at the end by pinching, tin the
-exposed braid, and solder the tinned ends to the receiver:
-
-<img src="images/frskywires.png"> 
-
-<p>
-
-Then you can strip, tin, and solder the other end of the wires to the receiver as in the image for the
-DSMX receiver [above](https://raw.githubusercontent.com/wiki/simondlevy/HackflightCPP/images/rxsoldering.png).
-
-To bind the receiver to your Taranis transmitter, plug the LadybugFC into a powered USB cable,
-turn on the the Taranis, and follow the bind procedure shown in this 
-[video](https://www.youtube.com/watch?v=IsVKLb29Xo8#t=01m36s).  (The receiver in the video is different,
-but the process is identical).  After binding, desolder the bridge on the receiver 
-(a 
-[solder sucker](https://www.amazon.com/gp/product/B003FHYL7I/ref=oh_aui_search_detailpage?ie=UTF8&psc=1)
-is your safest bet).
 
 <hr>
 
