@@ -1,8 +1,6 @@
 <img src="images/receivers2.png" width=500>
 
-Through the virtual methods in its
-[Receiver](https://github.com/simondlevy/LadybugFC/blob/master/src/receiver.hpp#L50-L56)
-class, Hackflight allows you to use different kinds of R/C
+Hackflight allows you to use different kinds of R/C
 receivers (and potentially other kinds of wireless controllers).  Currently, we
 are supporting the protocols used in the two most popular micro-copter receivers: 
 Futaba/FrSky SBUS protocol and Spektrum DSMX.
