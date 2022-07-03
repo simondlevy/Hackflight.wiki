@@ -7,4 +7,4 @@ for understanding the basics of PID tuning.
 
 <hr>
 
-<b>Next</b>: [Flashing the firmware](https://github.com/simondlevy/LadybugFC/wiki/L.04-Flashing-the-firmware)
+<b>Next</b>: [Flashing the firmware](https://github.com/simondlevy/Hackflight/wiki/L.04-Flashing-the-firmware)

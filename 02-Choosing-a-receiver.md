@@ -16,4 +16,4 @@ The point of cloning the repository now is to enable you to flash the Hackflight
 
 <hr>
 
-<b>Next</b>: [Setting PID parameters](https://github.com/simondlevy/LadybugFC/wiki/L.03-Setting-PID-parameters)
+<b>Next</b>: [Setting PID parameters](https://github.com/simondlevy/Hackflight/wiki/L.03-Setting-PID-parameters)
