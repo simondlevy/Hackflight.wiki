@@ -9,8 +9,7 @@ magnetometer into a set of
 readings from which the vehicle's orientation (roll, pitch, yaw) will be
 computed. To get the EM7180 to talk to your LadybugFC (or other Arduino-compatible
 board), we've provided a [library](https://github.com/simondlevy/USFS) that
-you should clone into your Arduino libraries folder, along with its 
-support [library](https://github.com/simondlevy/CrossPlatformDataBus).
+you should clone into your Arduino libraries folder.
 As usual with Arduino, you'll need to close and re-open the Arduino IDE to
 access the new libraries.  Under <b>File/Examples</b>, you should see a new
 menu <b>EM1780</b>. 
