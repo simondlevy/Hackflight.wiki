@@ -72,5 +72,5 @@ reconnect it while holding down the Boot button (labeled <b>BTN</b>), and try ag
 <hr>
 
 <b>Next</b>: 
-<br>[EM7810 SENtral Sensor Hub](https://github.com/simondlevy/Hackflight/wiki/L.01-EM7180-SENtral-Sensor-Hub)
+<br>[EM7810 SENtral Sensor Hub](https://github.com/simondlevy/Hackflight/wiki/01-EM7180-SENtral-Sensor-Hub)
 
