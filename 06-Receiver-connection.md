@@ -1,4 +1,4 @@
-As we described [earlier](https://github.com/simondlevy/LadybugFC/wiki/B.-Choosing-a-receiver), 
+As we described [earlier](https://github.com/simondlevy/Hackflight/wiki/B.-Choosing-a-receiver), 
 the LadybugFC has a dedicated set of pins for connecting to a DSMX, SBUS, or CPPM receiver:
 
 <img src="images/rxpins.png">

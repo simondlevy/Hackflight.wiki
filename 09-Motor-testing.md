@@ -16,7 +16,7 @@ providing enough clearance to plug in your USB cable.  This frame is made for th
 used in the Hubsan X4 and similar entry-level vehicles.  Like the higher-performance brushed DC
 [motors](https://micro-motor-warehouse.com/collections/all-motors) available today,
 these motors have a connector that will plug into the Molex connectors that we soldered onto the
-LadybugFC [earlier](https://github.com/simondlevy/LadybugFC/wiki/D:-Motor-connectors).
+LadybugFC [earlier](https://github.com/simondlevy/Hackflight/wiki/D:-Motor-connectors).
 
 Here is the frame with the LadybugFC and motors attached, ready for testing:
 
